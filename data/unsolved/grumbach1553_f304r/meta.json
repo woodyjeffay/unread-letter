@@ -1,0 +1,36 @@
+{
+  "id": "grumbach1553_f304r",
+  "title": "Fully enciphered letter in the Grumbach file, f. 304r",
+  "date": "1553-03-03 (\"Datum 3. Martij Anno 1553\", clear)",
+  "sender": "unknown (Grumbach circle)",
+  "recipient": "unknown; faint address on f. 304v (\"Peter? von Guns?\", \"a pierre de B..oire?\")",
+  "archive": "Sächsisches Hauptstaatsarchiv Dresden",
+  "shelfmark": "10024 Geheimer Rat, Loc. 4414/04, f. 304r (scan 0377)",
+  "probable_language": "German (hand cribs give und, -en, machen, sachen, knecht)",
+  "language_confidence": "med",
+  "n_tokens": 333,
+  "n_distinct": 44,
+  "tokens_per_symbol": 7.57,
+  "n_unknown_slots": 0,
+  "n_singletons": 14,
+  "transcription_by": "cyphersolver pass 2 (26 Oct 2026), from 2.5x crops",
+  "transcription_checked_against_images": "true: from the full-size scan",
+  "uncertain_tokens": {
+    "description": "Greek-like sign labels (see header of source.txt); doubtful signs; quoted Latin-script words treated as clear and replaced by \"|\"; source word divisions \"|\" written \"/\"",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://www.archiv.sachsen.de/digitalisate/cbd4a68c-53bf-4264-bd5a-0fd788bbe769/fullsize/0377.jpg",
+  "image_licence": "unknown",
+  "prior_attempts": "Key A and the Baumgartner key of the same file failed; annealing on German 1500s scored -2.9/char (real German -1.1 to -1.8); a hand-crib core of 14 values is unconfirmed.",
+  "possible_earlier_solution": "none found; Ortloff paraphrases the file but not this letter's plaintext",
+  "system_guess": "simple substitution with word breaks, homophones, two-digit code numbers and special signs",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/grumbach1564/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/grumbach1564/f304r_transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "word_divider": "/"
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

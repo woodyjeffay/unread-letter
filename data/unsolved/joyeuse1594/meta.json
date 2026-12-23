@@ -1,0 +1,37 @@
+{
+  "id": "joyeuse1594",
+  "title": "Cardinal de Joyeuse to Villars, admiral de France",
+  "date": "1594-02-15",
+  "sender": "Cardinal François de Joyeuse (Rome)",
+  "recipient": "Villars, admiral de France",
+  "archive": "Bibliothèque nationale de France",
+  "shelfmark": "500 de Colbert 33 f. 539",
+  "probable_language": "French",
+  "language_confidence": "med",
+  "n_tokens": 358,
+  "n_distinct": 146,
+  "tokens_per_symbol": 2.45,
+  "n_unknown_slots": 0,
+  "n_singletons": 69,
+  "transcription_by": "cyphersolver (single reader, glyph level, Sept 2026) with five corrections from a contributor",
+  "transcription_checked_against_images": "true: from the Gallica full-resolution IIIF image (canvas 544)",
+  "uncertain_tokens": {
+    "description": "single-reader provisional glyph labels; source \"|\" line breaks written as new lines",
+    "marked_with_question_mark": [
+      "?blot"
+    ]
+  },
+  "image_url": "https://gallica.bnf.fr/ark:/12148/btv1b10033958p/f544.item",
+  "image_licence": "not checked directly; Gallica conditions of use apply",
+  "prior_attempts": "Tomokiyo (viete.htm): left undeciphered by Viète; different from the f. 530 alphabet. Cyphersolver letter-layer attack failed against matched controls.",
+  "possible_earlier_solution": "none found",
+  "system_guess": "symbol cipher with figures (nomenclator)",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/viete.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/joyeuse/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/joyeuse/ct_f539.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "birago1571",
+  "title": "Lodovico Birago to the Duke of Nevers, numeric cipher paragraph",
+  "date": "1571-11-13",
+  "sender": "Lodovico Birago (Saluzzo)",
+  "recipient": "Duke of Nevers",
+  "archive": "Bibliothèque nationale de France",
+  "shelfmark": "Français 3251 f. 119",
+  "probable_language": "Italian (the clear letter is Italian)",
+  "language_confidence": "high",
+  "n_tokens": 507,
+  "n_distinct": 30,
+  "tokens_per_symbol": 16.9,
+  "n_unknown_slots": 0,
+  "n_singletons": 12,
+  "transcription_by": "Daniel Bourdeau (cyphersolver ct2.txt, glyph-level digits); Tomokiyo gives an inline transcription on Cryptiana",
+  "transcription_checked_against_images": "true: cyphersolver NOTES say the digit stream was checked against the Gallica image (f120); 16 marked digits and 9 wavy signs recorded",
+  "uncertain_tokens": {
+    "description": "tokenisation is unknown: the stream is digits, and how they pair into code groups is not settled (75 pairings tried). The wavy sign written \"|\" in ct2.txt is written \"%\" in ct.txt. Single letters (n, f, m, a, c, l) may be nulls. Marked digits (- : % + prefixes) are kept as written.",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://gallica.bnf.fr/ark:/12148/btv1b9060248g/f120.item",
+  "image_licence": "not checked directly; cyphersolver README says crops of BnF photographs are used with attribution (Gallica conditions of use apply)",
+  "prior_attempts": "Tomokiyo (2024) calls it a variable-length figure cipher. Bourdeau (Sept 2026) narrowed the two-digit design but the 228 letter tokens were below what his annealer solves on matched controls.",
+  "possible_earlier_solution": "Possible: the Ceppo-Nevers key that read the 5 April 1571 Birago-Nevers sibling (BnF fr. 3252, 87.2%, Lasry Oct 2026) has not been tried on this letter.",
+  "system_guess": "figure cipher, probably 1-2 digit homophonic with nulls",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/unsolved.htm",
+    "https://cryptiana.web.fc2.com/code/nevers.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/birago/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/birago/ct2.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

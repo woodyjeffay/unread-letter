@@ -1,0 +1,66 @@
+{
+  "id": "cistarelli1520",
+  "title": "Alfonso Cistarelli (Eger) to Cardinal Ippolito d'Este, p. 2",
+  "date": "1520-07-25",
+  "sender": "Alfonso Cistarelli",
+  "recipient": "Cardinal Ippolito d'Este",
+  "archive": "Archivio di Stato di Modena",
+  "shelfmark": "Ambasciatori, Ungheria b. 4 (DECODE R1137)",
+  "probable_language": "Italian",
+  "language_confidence": "high",
+  "n_tokens": 667,
+  "n_distinct": 57,
+  "tokens_per_symbol": 11.7,
+  "n_unknown_slots": 1,
+  "n_singletons": 17,
+  "transcription_by": "cyphersolver (Claude agents), from the DECODE image",
+  "transcription_checked_against_images": "true: transcribed from the one DECODE image; NOTES say the image does not settle some digits; pages P1, P3, P4 not checked for cipher",
+  "uncertain_tokens": {
+    "description": "digits marked \"?\" (e.g. 55?, 99, 97); \"#\" illegible written \"?\"; single digits 0/5/9/6/3 may be split halves of groups",
+    "marked_with_question_mark": [
+      "0?",
+      "20?",
+      "25?",
+      "35?",
+      "3?",
+      "40?",
+      "55?",
+      "5?",
+      "65?",
+      "6?",
+      "70?",
+      "86?",
+      "97?",
+      "99?",
+      "9?",
+      "b?",
+      "c?",
+      "f?",
+      "g?",
+      "gl?",
+      "k?",
+      "m?",
+      "n?",
+      "ny?",
+      "x?",
+      "z?"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/1137",
+  "image_licence": "\"not in the public domain ... permission of the archive\" (ASMo, as quoted in cyphersolver notes)",
+  "prior_attempts": "Closed unread Oct 2026; Orakwue (Nov 2026) step-of-five table values 675/708 tokens; Dudout (Dec 2026) read P2 in part: 86 of 162 cipher words sure (53.1%).",
+  "possible_earlier_solution": "YES, partial: read in part with a key recovered from the ciphertext (cyphersolver docs/cistarelli1520.html). Key in hand.",
+  "system_guess": "two-digit figure substitution (numbers in steps of five) with some letters",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cistarelli1520/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cistarelli1520/r1137_transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "non_clear_bracket_notes_dropped": [
+      "[rest lost at torn edge]",
+      "[struck out: #]"
+    ]
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

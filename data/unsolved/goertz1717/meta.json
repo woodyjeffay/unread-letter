@@ -1,0 +1,42 @@
+{
+  "id": "goertz1717",
+  "title": "Görtz memorandum on a Northern War peace, cipher passages",
+  "date": "1717",
+  "sender": "Georg Heinrich von Görtz (or someone near him)",
+  "recipient": "unknown (probably Charles XII)",
+  "archive": "Kungliga biblioteket, Stockholm",
+  "shelfmark": "I.g.18 (Murberg collection; DECODE R4350)",
+  "probable_language": "German",
+  "language_confidence": "high",
+  "n_tokens": 817,
+  "n_distinct": 183,
+  "tokens_per_symbol": 4.46,
+  "n_unknown_slots": 15,
+  "n_singletons": 72,
+  "transcription_by": "cyphersolver (Sept 2026)",
+  "transcription_checked_against_images": "true: from DECODE images",
+  "uncertain_tokens": {
+    "description": "\"?\" groups lost in the gutter (unknown slots); groups with \"?\" suffix; [und] clear words replaced by \"|\"",
+    "marked_with_question_mark": [
+      "23?",
+      "52?",
+      "68?",
+      "6?",
+      "73?",
+      "78?",
+      "?2"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/4350",
+  "image_licence": "unknown",
+  "prior_attempts": "Cyphersolver: 809-group German nomenclator, no key on DECODE or in print; ciphertext-only attack below solvability; synthetic control failed.",
+  "possible_earlier_solution": "none found (BL Add MS 32287 keys tried)",
+  "system_guess": "numeric code / nomenclator (1-848)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/goertz1717/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/goertz1717/transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

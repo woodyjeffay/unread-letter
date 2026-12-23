@@ -1,0 +1,34 @@
+{
+  "id": "stepney1702",
+  "title": "George Stepney to the Earl of Manchester",
+  "date": "1702-03-23",
+  "sender": "George Stepney (Vienna)",
+  "recipient": "Earl of Manchester",
+  "archive": "Yale University, Beinecke Library",
+  "shelfmark": "OSB MSS fc37, Box 8, folder 40",
+  "probable_language": "English",
+  "language_confidence": "high",
+  "n_tokens": 24,
+  "n_distinct": 23,
+  "tokens_per_symbol": 1.04,
+  "n_unknown_slots": 0,
+  "n_singletons": 22,
+  "transcription_by": "cyphersolver",
+  "transcription_checked_against_images": "true: from Yale IIIF images",
+  "uncertain_tokens": {
+    "description": "none marked",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://collections.library.yale.edu/iiif/2/16601263/full/full/0/default.jpg",
+  "image_licence": "unknown",
+  "prior_attempts": "Cyphersolver: the Manchester THE=454 key is excluded; 24 groups of an unknown two-part nomenclator cannot be broken.",
+  "possible_earlier_solution": "Possible: key or plaintext likely in TNA SP 105/106 or BL Add MSS 7058-7078 (not online).",
+  "system_guess": "two-part nomenclator (24 groups)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/stepney/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/stepney/ciphertext.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,65 @@
+{
+ "_order": ["capilupi1546_X", "sforza1597_R5420", "birago1571", "sforza1597_R5441", "grumbach1553_f304r"],
+ "capilupi1546_X": {
+  "title": "Ippolito Capilupi to Ferrante Gonzaga",
+  "date": "May 1546",
+  "meta": "Biblioteca Estense, Modena, Autografoteca Campori. Italian clear text around passages in a figure cipher (\"system X\"). 1,410 signs, 33 different. Transcribed by two independent AI readers from Brice Dudout's screenshots; they agree on 1,400 of 1,408 signs.",
+  "summary": "PENDING",
+  "prior": "Searched cyphersolver issues and pull requests, Zenodo, Cryptiana and the web (23 Dec 2026). Other Capilupi letters of 1545-46 were read in November 2026 with keys for a different system (\"Y\"). For this system X, a key proposed by cyphersolver contributors failed their own held-out test, and a keyless attack by another contributor was negative. No reading has been published.",
+  "variants": {
+   "slash_drop": "separator strokes ignored, doubtful signs read as their plain form",
+   "slash_break": "separator strokes treated as gaps between words",
+   "doubt_keep": "doubtful signs kept as separate symbols"
+  }
+ },
+ "sforza1597_R5420": {
+  "title": "Sforza chancery cipher letter, cart. 1597 no. 120",
+  "date": "undated (proposed winter 1479-80)",
+  "meta": "Archivio di Stato di Milano, Carteggio Sforzesco (DECODE R5420). Probably Italian. 734 signs, 31 different, with word divisions. First-pass transcription by Jakub Frąckiewicz with an AI assistant.",
+  "summary": "PENDING",
+  "prior": "Frąckiewicz proposed a 54-sign key (December 2026). The cyphersolver maintainers rated it hypothetical, because 22 of its signs were split from context, and he withdrew it. A sibling letter in the same sign family (R5466) is read in part. This attack used only the 31-sign first pass and never looked at his key during the search.",
+  "variants": {
+   "slash_drop": "word divisions ignored",
+   "slash_break": "word divisions treated as gaps"
+  }
+ },
+ "birago1571": {
+  "title": "Lodovico Birago to the Duke of Nevers",
+  "date": "13 November 1571",
+  "meta": "BnF Français 3251 f. 119 (Gallica). Italian letter ending in a paragraph of 483 digits written without breaks. Transcription by Daniel Bourdeau, checked against the Gallica image; line 1 was rechecked here and agrees.",
+  "summary": "PENDING",
+  "prior": "Tomokiyo published the transcription in 2024 and noted that the solver must first find how the digits group into symbols. Lasry lists it as undeciphered. Bourdeau tried 75 groupings in September 2026 without a reading. A sibling letter of 5 April 1571 was read by Lasry with the Ceppo-Nevers key, but that letter uses letter-like signs, not digits.",
+  "variants": {
+   "single_signs": "every digit one symbol; marked digits and letters kept as their own symbols",
+   "single_no_letters": "every digit one symbol; the letters n, f, m, a, c, l dropped as possible nulls",
+   "pairs_offset0": "digits read in pairs from the start of each run",
+   "pairs_offset1": "digits read in pairs from the second digit",
+   "one_opens_pair": "a 1 opens a two-digit figure, other digits stand alone (the rule found for a 1592 Nevers digit cipher)",
+   "one_two_open_pair": "1 or 2 opens a two-digit figure, other digits stand alone"
+  }
+ },
+ "sforza1597_R5441": {
+  "title": "Sforza chancery cipher letter, cart. 1597 no. 141",
+  "date": "undated",
+  "meta": "Archivio di Stato di Milano, Carteggio Sforzesco (DECODE R5441). Probably Italian. 436 signs, 28 different. Preliminary transcription by Jakub Frąckiewicz with an AI assistant, incomplete in the clear passages.",
+  "summary": "PENDING",
+  "prior": "No earlier decipherment attempt was found. It belongs to the same sign family as R5420 and R5466.",
+  "variants": {
+   "slash_drop": "word divisions ignored"
+  }
+ },
+ "grumbach1553_f304r": {
+  "title": "Letter in the Grumbach file, f. 304r",
+  "date": "3 March 1553",
+  "meta": "Sächsisches Hauptstaatsarchiv Dresden, 10024 Geheimer Rat, Loc. 4414/04. Probably German. 333 signs, 44 different, including two-digit code numbers. Transcribed by cyphersolver from the full-size scan.",
+  "summary": "PENDING",
+  "prior": "Two keys from the same file failed (cyphersolver). An earlier annealing run in early-modern German scored far below real text, and a hand-built core of 14 values is unconfirmed. The printed history of the Grumbach affair paraphrases the file but not this letter.",
+  "variants": {
+   "codes_break": "two-digit code numbers treated as whole words (gaps for the letter solver)",
+   "codes_symbols": "two-digit code numbers kept as symbols"
+  }
+ },
+ "_test_notes": {},
+ "_images": {},
+ "_image_credits": ""
+}

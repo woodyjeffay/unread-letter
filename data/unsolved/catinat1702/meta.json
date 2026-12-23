@@ -1,0 +1,35 @@
+{
+  "id": "catinat1702",
+  "title": "Maréchal de Catinat, camp of \"Ingleshem\", cipher letter",
+  "date": "1702-09-15",
+  "sender": "Nicolas de Catinat",
+  "recipient": "unknown (\"Monsieur\"; Zurlauben papers)",
+  "archive": "Aargauer Kantonsbibliothek, Aarau, Zurlauben archive (Acta Helvetica)",
+  "shelfmark": "leaf \"Dup.ta\", \"Nr. 93\", f. 238 (volume not confirmed; probably AH 167)",
+  "probable_language": "French (clear heading and closing are French)",
+  "language_confidence": "high",
+  "n_tokens": 591,
+  "n_distinct": 185,
+  "tokens_per_symbol": 3.19,
+  "n_unknown_slots": 0,
+  "n_singletons": 63,
+  "transcription_by": "cyphersolver sessions (Claude models), 28 Oct 2026",
+  "transcription_checked_against_images": "true: NOTES say all 47 lines were checked against the images on 28 Oct 2026 (two corrections)",
+  "uncertain_tokens": {
+    "description": "doubtful groups listed in the header of the source file (see source.txt)",
+    "marked_with_question_mark": []
+  },
+  "image_url": "unknown (cyphersolver used three page images; Cryptoole record XX1702-1)",
+  "image_licence": "unknown; NOTES say Aargau scans are \"study only until we ask about display\"",
+  "prior_attempts": "Cyphersolver (Oct 2026): petit chiffre 1690, 8B and other known French army codes do not fit; no key, no reading.",
+  "possible_earlier_solution": "Possible: the minute or a decipherment may survive at the Service historique de la Défense (not checked online).",
+  "system_guess": "code / nomenclator (591 numbers 3-464, 185 distinct, 63 singletons)",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/unsolved.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/catinat1702/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/catinat1702/ciphertext.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "capilupi1546_X",
+  "title": "Ippolito Capilupi to Ferrante Gonzaga, system X passages (images 03r = f. 107, 09r = f. 112)",
+  "date": "May [1546]",
+  "sender": "Ippolito Capilupi",
+  "recipient": "Ferrante Gonzaga",
+  "archive": "Biblioteca Estense Universitaria, Modena, Autografoteca Campori",
+  "shelfmark": "Capilupi letters, cc. 80a-80h (images 03r, 09r)",
+  "probable_language": "Italian (interleaved clear words are Italian)",
+  "language_confidence": "high",
+  "n_tokens": 1410,
+  "n_distinct": 33,
+  "tokens_per_symbol": 42.73,
+  "n_unknown_slots": 3,
+  "n_singletons": 7,
+  "transcription_by": "two blind AI readers (Claude Opus) on screenshots by Brice Dudout; reader B adopted (cyphersolver, 23 Dec 2026)",
+  "transcription_checked_against_images": "true (by AI readers only): 1,400 of 1,408 signs agree between two independent readers; no human second reading",
+  "uncertain_tokens": {
+    "description": "the 8 reader disagreements (crossed or overlined 2 and 3, blots); tokens marked \"?\"; blots \"#\" are written \"?\". Second-hand superscript small letters (^x glosses) were stripped from tokens (count in meta.parse_notes); separator strokes \"|\" are written \"/\".",
+    "marked_with_question_mark": [
+      "1?",
+      "2x?",
+      "2z?",
+      "3x?",
+      "8?",
+      "8z?",
+      "[3/9]z?"
+    ]
+  },
+  "image_url": "https://edl.cultura.gov.it/ (Estense Digital Library; exact item URL not in sources)",
+  "image_licence": "CC BY-NC-SA (Estense Digital Library, as stated in cyphersolver notes)",
+  "prior_attempts": "Merchant (Dec 2026) keyless attack negative; cyphersolver attempts (Nov 2026) failed; a key proposed on 03r failed its held-out test on 09r (M 0.563 vs bar 0.60). Decoded, not read.",
+  "possible_earlier_solution": "Partial: a proposed key exists (not validated); superscript glosses by a second hand suggest someone deciphered parts historically.",
+  "system_guess": "substitution of 1-2 digit codes (system Y of the same letters is read with such a key)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/capilupi1546/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/capilupi1546/system_x_2312/README.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/capilupi1546/system_x_2312/transcription_X.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "superscript_glosses_stripped": 36
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

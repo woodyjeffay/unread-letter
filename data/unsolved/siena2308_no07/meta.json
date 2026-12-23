@@ -1,0 +1,44 @@
+{
+  "id": "siena2308_no07",
+  "title": "Sienese orator at Milan to the Officials of the Balìa",
+  "date": "1450s (date line torn)",
+  "sender": "unknown",
+  "recipient": "Siena government (Concistoro / Balìa)",
+  "archive": "Archivio di Stato di Siena",
+  "shelfmark": "Concistoro 2308, fasc. 2, no. 7 (DECODE R4796)",
+  "probable_language": "Italian (clear text Italian)",
+  "language_confidence": "high",
+  "n_tokens": 365,
+  "n_distinct": 55,
+  "tokens_per_symbol": 6.64,
+  "n_unknown_slots": 0,
+  "n_singletons": 19,
+  "transcription_by": "cyphersolver agent J (Sept 2026), from the DECODE photograph",
+  "transcription_checked_against_images": "true (AI only): from the photograph at 3-5x; single reader",
+  "uncertain_tokens": {
+    "description": "tokens marked \"?\"; {gloss} notes dropped; dots \".\" and \"/\" separators dropped from tokens; sign labels such as TRI, SI, LAM, DIA are descriptive",
+    "marked_with_question_mark": [
+      "4?",
+      "5?",
+      "6~?",
+      "V?",
+      "a?",
+      "m?",
+      "o?",
+      "r?",
+      "sl?"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/4796",
+  "image_licence": "unknown",
+  "prior_attempts": "Cyphersolver: key unknown; no filed key fits (Lasry report: one key per letter); nine values from the letter's own interlinear gloss.",
+  "possible_earlier_solution": "Partial: interlinear gloss gives nine values",
+  "system_guess": "symbol substitution with code signs",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/siena7/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/siena7/transcripts/no07.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

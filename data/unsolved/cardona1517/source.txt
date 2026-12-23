@@ -1,0 +1,133 @@
+##### FILE: targets/cardona1517/transcription/a_transcription.txt (commit 8510d647ed703a6c658b5900052a164baa47a98e) #####
+# cardona1517 block A: /1 (Naples, 5 Oct 1517) image 2 (f. 3v-4r spread), right page, cipher lines A01-A18 (line centres
+# y 297..1073), continued on image 3 left page top (A19-A22). Read from 1.9x crops in two halves per line.
+# Groups are separated as the scribe spaces them. Labels (provisional):
+#   lower-case 2-4 letter groups = written letters as seen (code words such as tum, fid, mik; and runs like "ratio")
+#   X#  = the sign X with a double bar through or after it (o#, m#, L#, e#, n#, P#, 5#; # alone = the free-standing
+#         double-barred cross)
+#   L = angle sign; o = small circle; O = circle with a dot; z = the 3/ʒ-shaped sign (also in groups: zis, zok);
+#   c) = reversed c; % = the b-like sign with a crossbar; = = the two-bar sign; S = long s; S° = long s with a small o above; & = et sign; A, D, T as written; r+ = r with a cross; t- = t with a bar; ¶ = the opening flourish
+#   ? = unsure; [x] = struck or damaged; ^X = X written above the line (insertion)
+# Revised 4 Nov 2026 after comparison with the Lannoy alphabet (Kolosova 2017) and checks on the image:
+#   Lo = the angle with a small loop at its foot, one sign (was "L o"); L alone = the plain angle
+#   EO = E written tight against a circled dot, one sign (was "E O"); % and O stay two signs
+#   gto = a letter sign, not a code word; fax was read "far" (the final is the x of sox/fux)
+#   Pre-revision copies: [abcd]_transcription.v1.txt
+A01 ¶ ratio D P# tum gto o# m# ef fid 5# p tef & Lo z c) A O r+ zis tof mik
+A02 L# gnc nek #o # meg e# fed L# + gif gto #o a ef fid sox tif L# n+ Lo o+ 7
+A03 A ll. h zis L# T sol a# zus p# m# t# zis q tin mok zok z#o pul sol g# o 5# z
+A04 z# -oo- Po miz S° roq mik tum gto c) tim tue tum zih fed ef e# EO sol oo
+A05 g# o L fed L# sam zen fus fax e# rop d# m# q 5# p tue? zih fed ef m#
+A06 z c) L# m# Lo p# 7 gap m# zok tif mok m# fed L# 5# tep EO rio
+A07 soc zes fup & m# % o g# c) ll. % ll° nag tan mo mok & z o 5# m#. gap L
+A08 fed mok po Lo mif EO rio nes = L# S° man m# fed mok zok nom mok
+A09 nek tum sak & O 5# L -o- q m# zig E p m# E c) d# m# Lo tum tip L#
+A10 mog L# mok mik EO g# c) d# m# sam m# fup r+ p e# mik z#o tue +
+A11 zoq er S. res nis mik pul L m# sam zok fax e# zis Po top # & O L g# Tb
+A12 d# zus mif nez ef fed L# mog ef mo mok tep + & Lo z O gnc sox mok
+A13 nek tum tak sak t o# c) nek tin mik tep rio r+ zme? 7+ mif z#o gto p fup
+A14 L# rio r+ m# sol tan e# 5# tip gto o L q Tb faq g# z e# 5# m# z -oo-
+A15 fup tum gto L m# mok z# ^L# tak sak m# q 5# p z c) O L ll. sol fid rit mok
+A16 roq fek = S°. man m# fed mok zok nom mok t z c) nek ton mok
+A17 fid gip tue r+ m# o gto # nik a# c) ll- 7 ton mif ref mok fid ef sob L#
+A18 tue zok nag tep m# L gto c) ff z fed na tum sab mik pul z zes gaq zes T
+# A19-A22: image 3 (f. 4v), left page, lines 1-4 (y 177, 224, 269, 314); clear text follows ("lo que vra mag. ...")
+A19 tus mik tue fip mok fup & m# Lo g# zis mok mik gto tum zes gnc + r+ zme
+A20 EO ff ll. fed tue ter gnc tue gee mod e# z zos mok roq fux pul e# zes go tu?
+A21 m# mok z# r+ # ef gto p mik pul q tue L# & o 5# c) z# oo fed ef g# c) q ff z
+A22 tum gto m# piq ef mok rep mik & z nek o L p q = L# S° D
+##### FILE: targets/cardona1517/transcription/b_transcription.txt (commit 8510d647ed703a6c658b5900052a164baa47a98e) #####
+# cardona1517 block B: /1 (Naples, 5 Oct 1517) image 6 (spread), in two pieces separated by clear text:
+#   B01-B03 left page, bottom (line centres y about 978-1068 at the left edge; the lines slope down about 35 px
+#           across the page), after *...ser pagada / yo no veo*; followed by the clear postscript-like line
+#           *Despues de scripto lo susodicho he recebido cartas de roma...*
+#   B04-B10 right page, bottom (y about 852-1102 at the left edge, sloping down about 35 px), after the clear text
+#           ending *...esto quanto importa*; the X over this piece hides no sign.
+#   B11     top line of image 7, left page (y 167), which ends the block with D.
+# Read from 2.4-3.2x crops in three columns per line, the crop windows shifted down to follow the slope.
+# Labels as in a_transcription.txt and c_transcription.txt; new: ⊥ = an inverted T (B01).
+#   [[...]] = clear text
+B01 [[...ser pagada / yo no veo]] S° mok pul q- ⊥ z 7 gto m# 5# p fid g# m# % ff g?
+B02 P# m# tue tum g# c) #o # tef gao e# O g# pul 5# p fid nag tep mig
+B03 nek q- tud gie sol mok oo m# r+ # L mik P# S°
+B04 [[...esto quanto importa]] P# e# fid c) q- oo p nek d# c) z# 7 5# m# z# mok pul T
+B05 mo gnc tul gto tum O L fid tek fe e# tum 5# m# fux mok goe + tep sam
+B06 m# E c) d# m# 5# c) r+ p mif oo z# c) ff p m# zok fao p# m# + tue toq L
+B07 fid gie mok tum nez zad tue gto tum Tb° L sol tan ef e# tue 5# p + tue -oo-
+B08 sam pul q- tue mik L oo m# r+ Lo sox n+ z tin fed L# tak ef til tin e# tum
+B09 zue 5# -oo- q- o+ r+ p fux g# z L m# % # q- nek fux tue tep oo fid g# O
+B10 d# p L# rio gao e# O g# pul % tum fum m# fux tue mif top 5# p T oo p
+B11 q- O L fed tun tum tue zok P# S° P# D
+##### FILE: targets/cardona1517/transcription/c_transcription.txt (commit 8510d647ed703a6c658b5900052a164baa47a98e) #####
+# cardona1517 block C: /1 (Naples, 5 Oct 1517) image 7 (spread), left page C01-C14 (line centres y 565..1120,
+# x 190..1050), right page C15-C28 (y 189..743, x 1160..2030). Read from 2.6-3.2x crops in three columns per line.
+# Labels as in a_transcription.txt, with these additions and clarifications (4 Nov 2026):
+#   p   = the descending stroke with a loop at the top left, after 5# (A's "5# p") and alone; it is not the letter p
+#         of code words such as pul, gap, top
+#   ef  = barred o followed by that stroke (A's "ef"); a sign pair, not a code word
+#   -oo- = the double circle with a stroke through it (also written o-o); oo = the double circle without the stroke
+#   -o- = a single circle with a stroke through it
+#   q-  = q with a bar through the descender; o+ = o with a cross-stroke above; c)# = reversed c with a double bar
+#   Lo / L o = angle sign followed by small o; S° also for the long s with a dot (C10 end)
+#   [[...]] = clear text
+# The far/fax and roq/roj readings are as in block A (final x and q/j are alike in this hand).
+#
+# The top line of the left page (y 167) is the end of block B: see b_transcription.txt, B11.
+C01 [[...zada no se lo que en esto se podra acabar]] S° e# m# fup c) z e# oo zis fux
+C02 g# Lo p mok tum gao pul r+ m# sal ga P# e# oo z tin fid tek fe zog -oo-
+C03 ff z EO fao nag tan soe sal ef fid oo L r fao % m# mok man fem oo L tip
+C04 po % O n+ p nek d# z#o zen fus #o m# + tue gap L tum fid pe mok mik pr
+C05 tue tul gto tum Tb° L fid tek fe oo z tin zok x# O Tb° mok rop fux pul e# mj
+C06 fux mj mok fux gto tum zos sol mok oo m# r+ # L z# tin fux tin nek fux
+C07 tue L# gto L z zus tum mig S° tum mik r+ zme 5# p mok nek zok pul tue
+C08 tul gto tum Tb° L fid tin roq tud g tin mok tep mj mok top + 5# p -oo- ff z
+C09 ef -o- L# foy pul L m# + nek fux tue L# sol sim ef zes ff p L 5# m# +
+C10 z# -oo- zok tue tul gto tum O L fed L# tin gec EO 5# z -oo- zus fed L# S° L
+C11 mj ef S° tin m# zme sim q- z fao L p mok m# zok oo m# Lo g# c) O
+C12 % O e# mok mik m# + gto rio tin fed ef mok mok tud tum mok mik m# +
+C13 mo gnc mik L z zus 5# p + tue zen fus fed L# tum d# zes Lo ras tip fux
+C14 mik goe p# o+ c) roq tep nek + oo m# r+ # L fed L# P# S° = mj fid sob
+C15 mok #o # L -oo- c) A m# fao gto % m# t# p tue zok x# c)? nez fed mok zen
+C16 fus fax zig 5# c) t# O mik tue mif mod rio #o # r+ gnc a# c) ff p d# z L
+C17 r+ tin tue oo Tb° gto L z ff c) L# nag fid L# sal ef tue nac e# feg mok mik
+C18 q z o+ p L# m# g# Lo 5# p fid sub z#o tum d# c) O m# A # p# Lo L e# z# Tb°
+C19 5# c) t# Tb° fed mok zok fao tin g# Lo o+ zes T fed mok fem fao -oo-
+C20 g# z E zis mo mok z# tak p# # r+ gnc c)# z g# p d# z L r+ tin mok 5#
+C21 m# mik ef m# gto c) L# top sam fed mok 5# p faq e# mo fux L# rio zus
+C22 tof gie e# fax fup tum gto -o- tue zok e# mik r+ z zus tum nez T mj
+C23 nez tum giz L tue zen fus nag mif L# sal ef oo z tin mif tue mik p ton o+ c)
+C24 z zus e# p# p L zus tue d# m# t# p tof oo L p gto O ff zis + tue zen fus
+C25 sam mif n+ m# 5# L Tb° e# fed L# mif zis fed pul z zes + top 5# p nef
+C26 tue mif g# p L -o- q- m# e# oo z tin sol fid oo Lo mik + gto O zig sob mif
+C27 zes mo zok fux gto O L + O tum top gae mok tic nek fux EO fup gto
+C28 zus fao m# ten S° D = [[de napoles a v de otubre de M D xvij]]
+##### FILE: targets/cardona1517/transcription/d_transcription.txt (commit 8510d647ed703a6c658b5900052a164baa47a98e) #####
+# cardona1517 block D: /4 (Naples, 18 Jun 1520), in two pieces:
+#   D01-D12 image 3 left page (line centres about y 315-760), after the clear paragraph ending *...a v.al.*; two
+#           paragraphs (D01-D05, opening with *ratio* as block A does, and D06-D12), ending *D P#* before the clear
+#           text resumes. The lines slope slightly down to the right.
+#   D13-D19 image 4 right page, top (y about 110-370), opening with the two-bar sign and ending *S° P#* before the
+#           clear paragraph *Lo que vuestra magestad ha parecido bien...*; the lines slope slightly up to the right.
+# Read from 2.45-3.2x crops in three columns per line. Diagonal strokes cross both pieces; they hide no sign.
+# Labels as in a_transcription.txt, b_transcription.txt and c_transcription.txt; new: c# = plain c with a double bar;
+# ε = rounded epsilon (D08, D11), distinct from the capital E (checked on image 3, 4 Nov 2026).
+#   [[...]] = clear text
+D01 = ratio S° tim tum oo q O c) gto -oo- mok a# L # + g# 7 L ef ff p tue fel p noy sol
+D02 fid sot L# m# tue gto ll. E m# fup zig mik n+ % p g# O tue L m# tum fid sif
+D03 sam zok fax e# ref tue oo L p + z q- ff zes % tum fid sif mik tud m# mif rel
+D04 m# zen fus mok z# tak c)# L m# q- g# c) L# ff p fel p gnc fed L# z# top rio
+D05 zue q- mie tuf P#
+D06 fid S° D sob mo mok mik x# O m# fid per tef gnd tue m# d# % z ff p tul
+D07 -oo- gto p c# L ll. 5# # g# Lo % m# ff c p fed e# zis pul q- rio c)# p q- L# p tue nek q zig
+D08 q- ll. miz T mj mok tum tep nep tef n+ m# % fid fao q- ε p fup tin roq mok
+D09 mik oo L p g# O 5# m# tum ten mj fed mok z# sot tue gto O % fao q- tin n+ Lo
+D10 gto tum tue tum tum tak gnd fao pul n+ # % O g# c) 5# -oo- gto tum O L fid not
+D11 e# po d# Lo 5# p + tum tak n+ # % fid fao q- ε p toq Lo m# zok nez fed mok nag
+D12 tip fao p g# z E Tb° D P#
+D13 = P# zis nis mok 5# p m# z c) L# m# z# -oo- tif mok zok fao nom nag tum c# c) zis
+D14 tue zis pul q- n+ m# z fed d# m# A p q- e# zis pul q- z L nek fup mok mik pul q- zag
+D15 m# tep mig T tof pe mok zen fus nom fao r+ p zih q- m# % O sol tan L# e# sol
+D16 nez ef fed ef gif mok x# c) gnc Tb° L tum z# top fip tum c# 7 zis tef tak zis
+D17 pul q- n+ m# z fed x# zos mok m# mif n+ m# 5# L ll. pul q- tue r+ p A m# 5# p
+D18 tum moq c Tb° p e# 5# p tic mok mik mel zus m# zok tif mok fem mif n+ c) Tb°
+D19 % O tuf tud Tb° rel m# zen fus S° P#

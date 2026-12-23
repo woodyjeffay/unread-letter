@@ -1,0 +1,51 @@
+{
+  "id": "dacolle1491",
+  "title": "Ser Antonio da Colle to Niccolò Michelozzi, three letters from Rome",
+  "date": "1491-01-27; 25 Feb 1491 Florentine style (probably 1492); 1491",
+  "sender": "Ser Antonio da Colle",
+  "recipient": "Niccolò Michelozzi",
+  "archive": "Biblioteca Nazionale Centrale di Firenze",
+  "shelfmark": "Ginori Conti 29.91.d cc. 40r, 41r, 44r",
+  "probable_language": "Italian",
+  "language_confidence": "high",
+  "n_tokens": 257,
+  "n_distinct": 45,
+  "tokens_per_symbol": 5.71,
+  "n_unknown_slots": 1,
+  "n_singletons": 16,
+  "transcription_by": "AI readers (Claude agents; pass A, and blind reader A for c. 44r)",
+  "transcription_checked_against_images": "true (AI only): transcribed from enlarged crops of the Teca BNCF images; no human check",
+  "uncertain_tokens": {
+    "description": "tokens marked \"?\"; \"UNK\" (unreadable) written as unknown slots; signs b, +, 4, f, e, y and a barred two-dot sign are not in the glossed Medici key",
+    "marked_with_question_mark": [
+      "+?",
+      "4?",
+      "6?",
+      "b?",
+      "i?",
+      "o?",
+      "q?",
+      "r?"
+    ]
+  },
+  "image_url": "Teca digitale BNCF idr BNCF0003832102 (seq. 79, 81)",
+  "image_licence": "unknown",
+  "prior_attempts": "The key of Lorenzo de' Medici's letters to Michelozzi (michelozzi1490) failed a frozen test on these letters (coverage 0.742, z 1.73). Decoded in part only; not read.",
+  "possible_earlier_solution": "Partial: michelozzi1490 key gives Italian phrases but failed the pre-set bar.",
+  "system_guess": "symbol substitution with some code signs (Medici-circle cipher)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/dacolle1491/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/dacolle1491/transcription_A.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/dacolle1491/tokens_c44r.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "sections": [
+      "c. 40r (27 Jan 1491)",
+      "c. 41r (25 Feb 1491/92)",
+      "c. 44r (1491)"
+    ],
+    "note": "clear runs {..} replaced by \"|\"; \"|\" also separates the three letters"
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ginori1488_c16r",
+  "title": "Medici-circle letter on the Baglioni of Perugia, two cipher runs",
+  "date": "about 1488-89",
+  "sender": "unknown",
+  "recipient": "unknown (Michelozzi papers)",
+  "archive": "Biblioteca Nazionale Centrale di Firenze",
+  "shelfmark": "Ginori Conti 29.137 c. 16r",
+  "probable_language": "Italian",
+  "language_confidence": "high",
+  "n_tokens": 50,
+  "n_distinct": 23,
+  "tokens_per_symbol": 2.17,
+  "n_unknown_slots": 0,
+  "n_singletons": 12,
+  "transcription_by": "AI readers (Claude agents, pass A)",
+  "transcription_checked_against_images": "true (AI only), from Teca BNCF image idr BNCF0003827870 seq. 31",
+  "uncertain_tokens": {
+    "description": "tokens marked \"?\"",
+    "marked_with_question_mark": [
+      "L?",
+      "th?"
+    ]
+  },
+  "image_url": "Teca digitale BNCF idr BNCF0003827870 (seq. 31)",
+  "image_licence": "unknown",
+  "prior_attempts": "In the michelozzi1490 key test it ranked 1 of 2001 against controls (z 2.3-2.5) but the result is information only, not a reading.",
+  "possible_earlier_solution": "Partial: may be the Lorenzo-Michelozzi key; unconfirmed.",
+  "system_guess": "symbol substitution (Medici circle)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/dacolle1491/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/dacolle1491/transcription_A.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "cardona1517",
+  "title": "Ramón de Cardona, viceroy of Naples, to Charles I, cipher blocks A-D",
+  "date": "1517-10-05 (blocks A-C); 1520-06-18 (block D)",
+  "sender": "Ramón de Cardona",
+  "recipient": "Charles I (V)",
+  "archive": "Biblioteca Nacional de España",
+  "shelfmark": "MSS/20210/11/1 and /4",
+  "probable_language": "Spanish",
+  "language_confidence": "high",
+  "n_tokens": 1663,
+  "n_distinct": 198,
+  "tokens_per_symbol": 8.4,
+  "n_unknown_slots": 0,
+  "n_singletons": 62,
+  "transcription_by": "cyphersolver contributors (sign-level)",
+  "transcription_checked_against_images": "true: transcribed from BNE Digital images",
+  "uncertain_tokens": {
+    "description": "tokens marked \"?\"",
+    "marked_with_question_mark": [
+      "c)?",
+      "g?",
+      "tu?",
+      "tue?",
+      "zme?"
+    ]
+  },
+  "image_url": "https://bnedigital.bne.es/bd/es/card?oid=0000173169",
+  "image_licence": "public domain (BNE Digital, as stated in cyphersolver notes)",
+  "prior_attempts": "Brackx (Nov 2026) recovered a key ciphertext-only; about 75% of plaintext letters read as sense, about half of the sentences without a hole; filed \"decoded, not read\".",
+  "possible_earlier_solution": "YES, partial: a ciphertext-only key with two historical confirmations exists (cyphersolver write-up cardona1517.html). Treat as key in hand, not an open letter.",
+  "system_guess": "nomenclator: sign alphabet plus code groups",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cardona1517/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cardona1517/transcription/a_transcription.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cardona1517/transcription/b_transcription.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cardona1517/transcription/c_transcription.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cardona1517/transcription/d_transcription.txt",
+    "https://dbourdeau.github.io/cyphersolver/cardona1517.html"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "sections": [
+      "MSS/20210/11/1 blocks A, B, C (5 Oct 1517)",
+      "MSS/20210/11/4 block D (18 Jun 1520)"
+    ],
+    "note": "[[...]] clear text replaced by \"|\""
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "throck1559margin",
+  "title": "Marginal word-sign code on Throckmorton's leaf",
+  "date": "1559 (leaf dated 10 July 1559)",
+  "sender": "unknown",
+  "recipient": "unknown",
+  "archive": "British Library",
+  "shelfmark": "Add MS 4136 f. 32 (DECODE R2988)",
+  "probable_language": "unknown (not stated in sources; the leaf is an English diplomatic letter)",
+  "language_confidence": "low",
+  "n_tokens": 224,
+  "n_distinct": 143,
+  "tokens_per_symbol": 1.57,
+  "n_unknown_slots": 0,
+  "n_singletons": 115,
+  "transcription_by": "cyphersolver first pass, crops at 2.5x",
+  "transcription_checked_against_images": "true: from DECODE images, first pass, \"many signs uncertain\"",
+  "uncertain_tokens": {
+    "description": "first-pass inventory; \"+\" joins signs inside a group; boxed groups [..] unboxed; struck and interlinear notes {..} dropped",
+    "marked_with_question_mark": [
+      "a+r+a?",
+      "d?",
+      "d^?",
+      "h+-?",
+      "i^6?",
+      "o+i?",
+      "o+z^?",
+      "y+y+d^?"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/2988",
+  "image_licence": "unknown (BL via DECODE)",
+  "prior_attempts": "Closed unread Sept 2026: a word-sign code with half its tokens used once; no key or crib.",
+  "possible_earlier_solution": "none found",
+  "system_guess": "word-sign code (groups of 1-6 signs)",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/unsolved.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/throck1559margin/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/throck1559margin/margin_transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

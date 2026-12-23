@@ -1,0 +1,37 @@
+{
+  "id": "sforza1597_R5420",
+  "title": "Sforza chancery cipher letter, cart. 1597 no. 120 (sign family B)",
+  "date": "unknown (proposal: winter 1479-80)",
+  "sender": "unknown (proposal: Pietro da Gallarate and Giovanni Angelo Talenti at Naples)",
+  "recipient": "Sforza chancery, Milan (unknown)",
+  "archive": "Archivio di Stato di Milano",
+  "shelfmark": "Carteggio Sforzesco cart. 1597 no. 120 (DECODE R5420)",
+  "probable_language": "Italian",
+  "language_confidence": "med",
+  "n_tokens": 734,
+  "n_distinct": 31,
+  "tokens_per_symbol": 23.68,
+  "n_unknown_slots": 2,
+  "n_singletons": 1,
+  "transcription_by": "Jakub Frąckiewicz with OpenAI Codex (first-pass 32-class stream)",
+  "transcription_checked_against_images": "true (AI-assisted, no independent human second reading): from DECODE scans",
+  "uncertain_tokens": {
+    "description": "first-pass classes; a withdrawn 54-label reading split 22 labels from context; \"/\" are word divisions",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/5420",
+  "image_licence": "DECODE images not republishable (cyphersolver notes)",
+  "prior_attempts": "Frąckiewicz submitted a hypothetical 54-label key, then withdrew it; 73 word slots and 91 holes in 164.",
+  "possible_earlier_solution": "Possible: family B sibling R5466 decoded in part (82 of 110 words) with a working key.",
+  "system_guess": "symbol substitution with word divisions (family B)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/sforza1597/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/sforza1597/outside_KubaFracek_2026-12-18/README.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/sforza1597/outside_KubaFracek_2026-12-18/r5420/first_pass.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "word_divider": "/"
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "carre1742",
+  "title": "Three intercepted letters to \"Mr Carré, Pall Mall\"",
+  "date": "1742-1745",
+  "sender": "unknown",
+  "recipient": "Mr Carré, Pall Mall",
+  "archive": "British Library",
+  "shelfmark": "Add MS 32305 ff. 11-12, 14-17, 22-23 (DECODE R2968, R2970, R2972)",
+  "probable_language": "unknown (not stated in sources)",
+  "language_confidence": "low",
+  "n_tokens": 1324,
+  "n_distinct": 426,
+  "tokens_per_symbol": 3.11,
+  "n_unknown_slots": 0,
+  "n_singletons": 186,
+  "transcription_by": "cyphersolver (Sept-Oct 2026)",
+  "transcription_checked_against_images": "true: from DECODE images",
+  "uncertain_tokens": {
+    "description": "groups marked \"?\"; underline \"_\" and superscript \"^\" marks kept as in source",
+    "marked_with_question_mark": [
+      "208?",
+      "222?",
+      "27?",
+      "340?",
+      "363?",
+      "381?",
+      "431?",
+      "451_[b?]",
+      "451_[e?]",
+      "520?",
+      "594?",
+      "600?",
+      "600_[r?]",
+      "703?",
+      "707_[d?]"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/2968",
+  "image_licence": "unknown (BL images via DECODE; not committed by cyphersolver)",
+  "prior_attempts": "Cyphersolver (Sept 2026): two-part code of about 800 entries; 0 of 1,323 groups deciphered; no gloss, no crib, no key.",
+  "possible_earlier_solution": "none; R2969 in the same volume is the decipherer's frequency count, not a key",
+  "system_guess": "two-part code (~800 three-figure groups)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/carre1742/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/carre1742/carre/transcription_R2968.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/carre1742/carre/transcription_R2970.txt",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/carre1742/carre/transcription_R2972.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "sections": [
+      {
+        "letter": "R2968",
+        "ct_lines": [
+          1,
+          31
+        ]
+      },
+      {
+        "letter": "R2970",
+        "ct_lines": [
+          32,
+          76
+        ]
+      },
+      {
+        "letter": "R2972",
+        "ct_lines": [
+          77,
+          119
+        ]
+      }
+    ]
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

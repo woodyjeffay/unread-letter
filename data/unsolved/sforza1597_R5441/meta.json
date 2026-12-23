@@ -1,0 +1,34 @@
+{
+  "id": "sforza1597_R5441",
+  "title": "Sforza chancery cipher letter, cart. 1597 no. 141 (sign family B)",
+  "date": "unknown",
+  "sender": "unknown",
+  "recipient": "unknown",
+  "archive": "Archivio di Stato di Milano",
+  "shelfmark": "Carteggio Sforzesco cart. 1597 no. 141 (DECODE R5441)",
+  "probable_language": "Italian",
+  "language_confidence": "med",
+  "n_tokens": 436,
+  "n_distinct": 28,
+  "tokens_per_symbol": 15.57,
+  "n_unknown_slots": 0,
+  "n_singletons": 7,
+  "transcription_by": "Jakub Frąckiewicz with OpenAI Codex (preliminary)",
+  "transcription_checked_against_images": "true (AI-assisted, preliminary, \"incomplete, especially for clear passages\")",
+  "uncertain_tokens": {
+    "description": "whole transcription preliminary; \"|\" in source (clear passages) written as clear-run lines",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/5441",
+  "image_licence": "DECODE images not republishable (cyphersolver notes)",
+  "prior_attempts": "No decipherment attempted (transcription only).",
+  "possible_earlier_solution": "Possible: family B sibling R5466 decoded in part.",
+  "system_guess": "symbol substitution (family B)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/sforza1597/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/sforza1597/outside_KubaFracek_2026-12-18/r5441/transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

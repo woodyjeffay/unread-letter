@@ -1,0 +1,36 @@
+{
+  "id": "cobham1588",
+  "title": "Lord Cobham to Walsingham, cipher words in four letters",
+  "date": "1588-05/06",
+  "sender": "Lord Cobham",
+  "recipient": "Sir Francis Walsingham",
+  "archive": "British Library",
+  "shelfmark": "Harley MS 287 (DECODE R8490, R8492, R8495, R8496)",
+  "probable_language": "English",
+  "language_confidence": "high",
+  "n_tokens": 257,
+  "n_distinct": 28,
+  "tokens_per_symbol": 9.18,
+  "n_unknown_slots": 10,
+  "n_singletons": 7,
+  "transcription_by": "cyphersolver (sign level, from 7200 px images)",
+  "transcription_checked_against_images": "true: runs re-checked on full-resolution DECODE images",
+  "uncertain_tokens": {
+    "description": "\"?\" unidentified signs; polyphonic signs (a sign may stand for several letters); \"[..]\" code signs; \"[struck]\" notes dropped. Word divisions written \"/\".",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/8490",
+  "image_licence": "\"BL images, not in the public domain\" (cyphersolver notes)",
+  "prior_attempts": "Cyphersolver: partial key from interlinear glosses (signs.tsv); reading audit Oct 2026: decoded, not read.",
+  "possible_earlier_solution": "YES, partial: a partial key exists from period glosses. Key in hand.",
+  "system_guess": "polyphonic substitution with code signs",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cobham1588/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/cobham1588/texts/runs_corrected.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {
+    "word_divider": "/"
+  },
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

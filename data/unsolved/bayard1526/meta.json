@@ -1,0 +1,35 @@
+{
+  "id": "bayard1526",
+  "title": "Gilbert Bayard (Toledo) to Anne de Montmorency, three cipher lines",
+  "date": "1526-01-05",
+  "sender": "Gilbert Bayard",
+  "recipient": "Anne de Montmorency",
+  "archive": "Bibliothèque nationale de France",
+  "shelfmark": "Clairambault 325 f. 84 (17th-century copy)",
+  "probable_language": "French",
+  "language_confidence": "med",
+  "n_tokens": 56,
+  "n_distinct": 29,
+  "tokens_per_symbol": 1.93,
+  "n_unknown_slots": 0,
+  "n_singletons": 14,
+  "transcription_by": "cyphersolver (Sept 2026), sign labels",
+  "transcription_checked_against_images": "true: transcribed from the Gallica / DECODE images; but the manuscript is a 17th-century copy whose copyist imitated the signs",
+  "uncertain_tokens": {
+    "description": "all signs: copyist imitation may have merged or split original signs",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://gallica.bnf.fr/ark:/12148/btv1b90006916",
+  "image_licence": "not checked directly; Gallica conditions of use apply (DECODE images R2285 not republishable)",
+  "prior_attempts": "Cyphersolver (Sept 2026): Calvimont and Raince keys do not fit; 56 signs too short for ciphertext-only. Champollion-Figeac 1847 prints the letter but omits the cipher.",
+  "possible_earlier_solution": "none found",
+  "system_guess": "symbol substitution (56 signs, 29 kinds)",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/unsolved.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/bayard1526/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/bayard1526/ct.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "garcilaso1498",
+  "title": "Ferdinand II to Garcilaso de la Vega, passages in Garcilaso's cipher",
+  "date": "1498-08-31",
+  "sender": "Ferdinand II of Aragon",
+  "recipient": "Garcilaso de la Vega (ambassador in Rome)",
+  "archive": "Arxiu de la Corona d'Aragó, Barcelona",
+  "shelfmark": "Diversos, Sástago 193 (Lío B), nº 79/83 (DECODE R10180)",
+  "probable_language": "Spanish",
+  "language_confidence": "high",
+  "n_tokens": 315,
+  "n_distinct": 79,
+  "tokens_per_symbol": 3.99,
+  "n_unknown_slots": 3,
+  "n_singletons": 35,
+  "transcription_by": "cyphersolver, checked sign by sign by Brice Dudout (29 Oct 2026)",
+  "transcription_checked_against_images": "true: on the full-resolution DECODE images",
+  "uncertain_tokens": {
+    "description": "superscript-letter signs (x^y) kept as written; tokens marked \"?\"",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/10180",
+  "image_licence": "DECODE images \"not public domain\" (cyphersolver notes); ACA terms unknown",
+  "prior_attempts": "Parisi 2004 edition left these passages unread; cyphersolver tested every key reachable online and excluded them.",
+  "possible_earlier_solution": "Possible: the key is likely in RAH Colección Salazar y Castro A-11 (not digitised).",
+  "system_guess": "nomenclator (\"fourth variant\" of Garcilaso's cipher)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/garcilaso1498/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/garcilaso1498/ct.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

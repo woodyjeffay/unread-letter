@@ -1,0 +1,35 @@
+{
+  "id": "wod1568",
+  "title": "John Wood to Cecil, cipher line",
+  "date": "1568-09-06",
+  "sender": "John Wood",
+  "recipient": "William Cecil",
+  "archive": "British Library",
+  "shelfmark": "Add MS 4136 f. 33 (DECODE R2989)",
+  "probable_language": "English (Scots)",
+  "language_confidence": "med",
+  "n_tokens": 39,
+  "n_distinct": 16,
+  "tokens_per_symbol": 2.44,
+  "n_unknown_slots": 0,
+  "n_singletons": 7,
+  "transcription_by": "cyphersolver",
+  "transcription_checked_against_images": "true: from DECODE images",
+  "uncertain_tokens": {
+    "description": "variant labels (x2, r3, ob)",
+    "marked_with_question_mark": []
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/2989",
+  "image_licence": "unknown (BL via DECODE)",
+  "prior_attempts": "Closed unread Sept 2026: 39-40 symbols, no unique solution; Tomokiyo ciphers 1-3, Smith 1563, Cecil-Norris and Moray-Wood keys tried.",
+  "possible_earlier_solution": "Possible: same sign family as the Moray-Wood cipher; NOTES say the true crib is at Hatfield.",
+  "system_guess": "symbol substitution (Moray-Wood family)",
+  "sources": [
+    "https://cryptiana.web.fc2.com/code/unsolved.htm",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/wod1568/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/wod1568/wood_line.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

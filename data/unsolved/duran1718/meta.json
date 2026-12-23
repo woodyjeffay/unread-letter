@@ -1,0 +1,49 @@
+{
+  "id": "duran1718",
+  "title": "Miguel Fernández Durán to the marqués de San Felipe, El Pardo",
+  "date": "1718-11-01 (page 1 and closing; the closing in the transcription reads \"30 de Nov.e\", see source)",
+  "sender": "Miguel Fernández Durán",
+  "recipient": "marqués de San Felipe",
+  "archive": "Arxiu de la Corona d'Aragó, Barcelona",
+  "shelfmark": "Diversos, Legación en Génova y Turín, Cajón 1, leg. 22, doc. 67 (DECODE R10181)",
+  "probable_language": "Spanish",
+  "language_confidence": "high",
+  "n_tokens": 520,
+  "n_distinct": 185,
+  "tokens_per_symbol": 2.81,
+  "n_unknown_slots": 0,
+  "n_singletons": 93,
+  "transcription_by": "cmerchant98 and NoAutopilot (cyphersolver issues), merged and checked by cyphersolver",
+  "transcription_checked_against_images": "true: NOTES say checked on the DECODE images, page P4 line by line; 22 differences between transcribers resolved",
+  "uncertain_tokens": {
+    "description": "groups marked \"?\" in the transcription",
+    "marked_with_question_mark": [
+      "163?",
+      "168?",
+      "216?",
+      "263?",
+      "274?",
+      "377?",
+      "477?",
+      "495?",
+      "549?",
+      "596?",
+      "597?",
+      "821?",
+      "822?",
+      "877?"
+    ]
+  },
+  "image_url": "https://de-crypt.org/decrypt-web/RecordsView/10181",
+  "image_licence": "unknown (DECODE record \"public access\"; ACA terms not stated)",
+  "prior_attempts": "Johansson (Dec 2026) recovered a 122-entry key ciphertext-only: 457 of 520 groups (87.9%) into coherent Spanish about arms in Sicily; NOT confirmed, held-out run did not converge.",
+  "possible_earlier_solution": "YES, unconfirmed: a ciphertext-only key (issue #2537). Treat as needing verification, not open.",
+  "system_guess": "code / nomenclator (520 groups, 10-877)",
+  "sources": [
+    "dbourdeau/cyphersolver@8510d647ed70:targets/duran1718/NOTES.md",
+    "dbourdeau/cyphersolver@8510d647ed70:targets/duran1718/transcription.txt"
+  ],
+  "ct_conventions": "tokens space-separated; a line holding only \"|\" = cleartext run; \"?\" alone = unknown/illegible slot (excluded from counts); \"/\" = word or group divider (excluded from counts); other \"?\" inside a token = doubtful reading kept as given",
+  "parse_notes": {},
+  "compiled": "2026-12-23, data gathering only; no solver run"
+}

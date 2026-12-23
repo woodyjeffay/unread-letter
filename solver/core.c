@@ -32,6 +32,13 @@ static inline uint64_t rnext(uint64_t *s) {
 static inline double runif(uint64_t *s) { return (rnext(s) >> 11) * (1.0 / 9007199254740992.0); }
 static inline int rint_(uint64_t *s, int n) { return (int)(rnext(s) % (uint64_t)n); }
 
+/* optional trace for visualisation: snapshots of the current key every trace_every iterations */
+static int32_t *trace_buf = 0;
+static int trace_cap = 0, trace_len = 0;
+static long trace_every = 0;
+void set_trace(int32_t *buf, int cap, long every) { trace_buf = buf; trace_cap = cap; trace_every = every; trace_len = 0; }
+int get_trace_len(void) { return trace_len; }
+
 typedef struct {
     int n, K, A, N, M, W;
     const int32_t *ct;
@@ -157,6 +164,10 @@ double anneal(const int32_t *ct, int n, int K, int Kx, int A, int N,
 
     for (long it = 0; it < iters; it++) {
         double T = T0 * exp(lr * it);
+        if (trace_buf && trace_every > 0 && it % trace_every == 0 && trace_len < trace_cap) {
+            for (int s2 = 0; s2 < K; s2++) trace_buf[(long)trace_len * K + s2] = cur[s2];
+            trace_len++;
+        }
         int s, t = -1, a, b = -1;
         if (mode == 1 && runif(&rs) < 0.8) {
             s = rint_(&rs, K);

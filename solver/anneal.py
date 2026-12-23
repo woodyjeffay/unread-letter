@@ -31,7 +31,33 @@ def _lib():
     lib.score_text.restype = ctypes.c_double
     lib.score_text.argtypes = [P(np.int32), ctypes.c_int, ctypes.c_int, ctypes.c_int, P(np.float32),
                                ctypes.POINTER(ctypes.c_int)]
+    lib.set_trace.restype = None
+    lib.set_trace.argtypes = [P(np.int32), ctypes.c_int, ctypes.c_long]
+    lib.get_trace_len.restype = ctypes.c_int
     return lib
+
+
+def trace_run(tokens, lang, frames=120, iters=None, seed=1, T0=None, beta=None):
+    """One single-threaded restart that records the key as it evolves (for the website)."""
+    ct, syms = symbolize(tokens)
+    K, A = len(syms), LMmod.A
+    n_letters = int((ct >= 0).sum())
+    iters = iters or int(4 * max(200_000, 2_000 * K + 300 * n_letters))
+    m = LMmod.load(lang)
+    lib = _lib()
+    buf = np.zeros(frames * K, dtype=np.int32)
+    lib.set_trace(buf, frames, max(1, iters // frames))
+    rng = np.random.default_rng(seed)
+    q = np.exp(m.logq); q /= q.sum()
+    key = rng.choice(A, size=K, p=q).astype(np.int32)
+    out = np.zeros(3)
+    lib.anneal(ct, len(ct), K, K, A, 5, m.table, np.ascontiguousarray(m.logq, dtype=np.float64), key, iters,
+               DEFAULTS['T0'] if T0 is None else T0, DEFAULTS['T1'], DEFAULTS['beta'] if beta is None else beta, 1, seed, out)
+    n = lib.get_trace_len()
+    lib.set_trace(np.zeros(1, dtype=np.int32), 0, 0)
+    snaps = buf[:n * K].reshape(n, K)
+    return {'symbols': syms, 'frames': [[LMmod.ALPHA[v] for v in row] for row in snaps] + [[LMmod.ALPHA[v] for v in key]],
+            'final_key': {syms[i]: LMmod.ALPHA[key[i]] for i in range(K)}, 'per_char': float(out[0] / max(out[2], 1))}
 
 
 DEFAULTS = dict(iters=None, T0=10.0, T1=0.05, beta=3.0, restarts=16)   # tuned on synthetic ciphers only (notes/tuning.md)

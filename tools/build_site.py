@@ -28,11 +28,22 @@ def frame_scores(tokens, syms, frames, lang):
     return out
 
 
+def thin(frames, keep=90):
+    """Keep the snapshots where the key changed (the search settles early, so most later snapshots
+    repeat), then take at most `keep` of them, evenly spaced, always including the last."""
+    d = [frames[0]] + [f for a, f in zip(frames, frames[1:]) if f != a]
+    if len(d) <= keep:
+        return d
+    idx = sorted({round(i * (len(d) - 1) / (keep - 1)) for i in range(keep)})
+    return [d[i] for i in idx]
+
+
 def best_trace(tokens, lang, target_pc, seeds=range(1, 9)):
     """Trace single restarts until one ends within 0.03 of the full solver's score."""
     best = None
     for s in seeds:
-        tr = trace_run(tokens, lang, frames=90, seed=s)
+        tr = trace_run(tokens, lang, frames=600, seed=s)
+        tr['frames'] = thin(tr['frames'])
         pc = analyze.per_char_with_key(tokens, tr['final_key'], lang)[0]
         if best is None or pc > best[0]:
             best = (pc, s, tr)

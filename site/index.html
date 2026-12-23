@@ -237,14 +237,17 @@ footer p{max-width:var(--measure)}
     $('#sheet').classList.toggle('done', last);
   }
 
-  function stop() { clearInterval(timer); timer = null; $('#play').textContent = frame >= (cur ? cur.frames.length - 1 : 0) ? 'Replay' : 'Play'; }
+  function stop() { clearTimeout(timer); timer = null; $('#play').textContent = frame >= (cur ? cur.frames.length - 1 : 0) ? 'Replay' : 'Play'; }
   $('#play').addEventListener('click', () => {
     if (timer) return stop();
     if (frame >= cur.frames.length - 1) show(0);
     $('#play').textContent = 'Pause';
-    timer = setInterval(() => { if (frame >= cur.frames.length - 1) return stop(); show(frame + 1); }, reduce ? 400 : 110);
+    // early steps change many signs at once, so they are shown longer
+    const delay = f => reduce ? 400 : Math.max(90, Math.round(650 * Math.exp(-f / 10)));
+    const tick = () => { if (frame >= cur.frames.length - 1) return stop(); show(frame + 1); timer = setTimeout(tick, delay(frame)); };
+    timer = setTimeout(tick, delay(frame));
   });
-  $('#scrub').addEventListener('input', e => { clearInterval(timer); timer = null; show(+e.target.value); stop(); });
+  $('#scrub').addEventListener('input', e => { clearTimeout(timer); timer = null; show(+e.target.value); stop(); });
   $('#check').addEventListener('click', () => {
     marking = !marking; $('#check').textContent = marking ? 'Hide errors' : 'Mark errors'; show(frame);
   });

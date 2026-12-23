@@ -1,0 +1,40 @@
+{
+ "id": "haga1623_1628",
+ "title": "Cornelis Haga (Constantinople) to the States General, four cipher dispatches",
+ "date": "19 Aug 1623 - 22 Jul 1628",
+ "sender": "Cornelis Haga, Dutch ambassador at Constantinople",
+ "recipient": "States General",
+ "language": "nl",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 7025,
+ "n_letter_tokens": 6953,
+ "n_distinct_tokens": 45,
+ "n_sure": 6998,
+ "kinds": {
+  "letter": 6953,
+  "syllable": 0,
+  "word": 53,
+  "null": 0,
+  "unknown": 19
+ },
+ "provenance": "Haga's own cipher key of 1620 (DECODE key record R2118) applied unchanged; two of the four units (5 Sep 1626, 27 Nov 1627) were collated with the contemporary Dutch decipherments ('Translaet') in the same volumes.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/haga1623_1628/4523_unitA_transcription.txt",
+  "targets/haga1623_1628/4544_27nov_partial_transcription.txt",
+  "targets/haga1623_1628/4543_transcription.txt",
+  "targets/haga1623_1628/4546_transcription.txt",
+  "targets/haga1623_1628/4523_unitA_reading.txt",
+  "targets/haga1623_1628/4544_27nov_partial_reading.txt",
+  "targets/haga1623_1628/4543_reading.txt",
+  "targets/haga1623_1628/4546_reading.txt",
+  "targets/haga1623_1628/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "Nationaal Archief, NL-HaNA 1.01.02 inv. 6897-6899 (no image kept)",
+ "agreement": null,
+ "relabelled_tokens": true,
+ "notes": "Simple substitution (24 signs; v serves u/v; plain 2 = s and looped 2 = l are different signs) with a numeric nomenclator in parentheses. The repo writes each sign as its key letter; here each letter became one token and all tokens were relabelled, so the sign identities are as in the repo but the assumption 'one key letter = one sign' is the repo's. Code values from the reading headers (meanings of codes 4, 44, 52, 59, 63, 64, 69 not given there: unknown). '[s|l]' ambiguous signs and '#' (sign the key does not give) are unknown; a sign followed by '?' is sure=0. Line-end '=' marks, punctuation and transcriber's comments dropped; spaces in some units are not used. 'system' is homophonic+nomenclator only because of the nomenclator: the letters are a simple substitution. Units: 5 Sep 1626 (4523 unit A), 27 Nov 1627, 19 Aug 1623 (4543 witness A), 22 Jul 1628 (4546), separated by '|'. Token names were relabelled to neutral s01, s02 ... (order of first appearance) because the repo names encode the values; token_map.tsv gives the repo name.",
+ "agreement_reason": "The repo transcribes each sign directly as its plain letter under the R2118 key, so there is no separate decryption file to compare against: key and transcription are one step."
+}

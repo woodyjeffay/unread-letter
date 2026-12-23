@@ -1,0 +1,39 @@
+{
+ "id": "lotti1485",
+ "title": "Luigi di Andrea Lotti ('Loisius'), Rome, to Lorenzo de' Medici, letter and enclosed slip",
+ "date": "31 July 1485",
+ "sender": "Luigi di Andrea Lotti",
+ "recipient": "Lorenzo de' Medici",
+ "language": "it",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 603,
+ "n_letter_tokens": 582,
+ "n_distinct_tokens": 41,
+ "n_sure": 594,
+ "kinds": {
+  "letter": 582,
+  "syllable": 0,
+  "word": 8,
+  "null": 4,
+  "unknown": 9
+ },
+ "provenance": "Key from the contemporary decipherment written under the cipher lines of the sister letter no. 13 (22 Aug 1485, ASF MAP LII), with four signs added from this letter; the writer's clear repeat of the letter (no. 12, 3 Aug 1485) confirms the content.",
+ "ledger_section": "extpt",
+ "source_paths": [
+  "targets/lotti1485/transcription.txt",
+  "targets/lotti1485/key.tsv",
+  "targets/lotti1485/decryption.txt",
+  "targets/lotti1485/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": null,
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 590,
+  "tokens_matching": 590,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": true,
+ "notes": "Archivio di Stato di Firenze, Mediceo avanti il Principato LII no. 11 and slip '12 bis'. The writer's two-dot word divider (repo '|') is kept as a token with kind null. Clear text (repo \"quoted_words\") replaced by '|' lines. Signs C1, C2 (code signs) and SA, OO, QD, OD, RX (one-off signs) have no value in the key: kind unknown, sure 0. The repo reading counts 127 of 143 words exactly as the key gives them; remaining words carry marked letters (writer slips or doubtful signs not individually flagged here, so sure=1 rests on the key alone). Token names were relabelled to neutral s01, s02 ... (order of first appearance) because the repo names encode the values; token_map.tsv gives the repo name."
+}

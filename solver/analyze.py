@@ -42,7 +42,8 @@ def shuffled(tokens, seed):
 def per_char_with_key(tokens, key, lang):
     """Score a decryption made with a frozen key; symbols the key lacks become breaks."""
     m = L.load(lang)
-    x = np.array([L.IDX[key[t]] if (t != '|' and t in key) else -1 for t in tokens], dtype=np.int32)
+    x = np.array([L.IDX[key[t]] if (t != '|' and t in key) else -1 for t in tokens
+                  if not (t != '|' and key.get(t) == '-')], dtype=np.int32)   # nulls dropped, unknowns break
     s = m.scores(x)
     cover = float(np.mean([t in key for t in tokens if t != '|'])) if tokens else 0.0
     return (float(s.mean()) if len(s) else float('nan')), cover

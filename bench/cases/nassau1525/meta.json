@@ -1,0 +1,46 @@
+{
+ "id": "nassau1525",
+ "title": "Heinrich III of Nassau-Breda to his brother Wilhelm of Nassau-Dillenburg, two letters in one key",
+ "date": "20 Mar 1523 (Valladolid) and 28 Oct 1525 (Toledo)",
+ "sender": "Heinrich III of Nassau-Breda",
+ "recipient": "Wilhelm of Nassau-Dillenburg",
+ "language": "de",
+ "system": "simple",
+ "n_tokens": 4189,
+ "n_letter_tokens": 4122,
+ "n_distinct_tokens": 33,
+ "n_sure": 4120,
+ "kinds": {
+  "letter": 4122,
+  "syllable": 0,
+  "word": 0,
+  "null": 59,
+  "unknown": 8
+ },
+ "provenance": "Contemporary clear copies of both letters in the same files (1525: ff. 128r-129r; 1523: glossed working sheet and clear copy), from which the key was rebuilt sign by sign.",
+ "ledger_section": "deciph",
+ "source_paths": [
+  "targets/nassau1525/transcription.txt",
+  "targets/nassau1525/key.tsv",
+  "targets/nassau1525/decryption.txt",
+  "targets/nassau1525/reading.md",
+  "targets/nassau1525/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://digitalisate-he.arcinsys.de (HHStAW Abt. 170 III Nr. 29 and Nr. 30)",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 4122,
+  "tokens_matching": 4122,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": true,
+ "notes": "Early New High German, no word division. One sign per letter plus signs for ch, st, sch, sp (kind letter, multi-letter value); NW, NX, NB, NT and FLOUR are nulls; u/v share a sign, g also serves for j. Repo '?' (sign not read) became token UNREAD, kind unknown. PSI (1523, one occurrence) is not in the key: unknown. Letter 1 (1525) comes first, then '|', then letter 2 (1523). sure=0 where the key output disagrees with the repo's edited reading (letters the reading marks as not given by the key, writer's slips, unread stretches). Token names were relabelled to neutral s01, s02 ... (order of first appearance) because the repo names encode the values; token_map.tsv gives the repo name.",
+ "reading_agreement": {
+  "fraction": 0.9852,
+  "tokens_compared": 4122,
+  "tokens_matching": 4061,
+  "method": "key output vs the repo's edited reading (letters the reading marks as not given by the key removed); non-matching tokens set sure=0"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "prague1611",
+ "title": "Unnamed writer at Prague (probably Maximilian von Trauttmansdorff) to an archduke, three letters",
+ "date": "1611",
+ "sender": "unnamed writer at Prague",
+ "recipient": "addressed as E. F. D. (Euer Fürstliche Durchlaucht)",
+ "language": "de",
+ "system": "simple",
+ "n_tokens": 1726,
+ "n_letter_tokens": 1693,
+ "n_distinct_tokens": 41,
+ "n_sure": 1635,
+ "kinds": {
+  "letter": 1693,
+  "syllable": 0,
+  "word": 29,
+  "null": 0,
+  "unknown": 4
+ },
+ "provenance": "The decipherment of the time written under every cipher block (letters 1-2 also printed by Hurter 1853); the table was rebuilt from letter 1's decipherment alone and carried unchanged to letters 2-3.",
+ "ledger_section": "deciph",
+ "source_paths": [
+  "targets/prague1611/transcriptions/cipher_settled.txt",
+  "targets/prague1611/key/key.tsv",
+  "targets/prague1611/decryption/letter1_decode.tsv",
+  "targets/prague1611/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": null,
+ "agreement": null,
+ "relabelled_tokens": false,
+ "notes": "Reciprocal letter-swap alphabet (a/o b/w c/x d/p e/k ...), a weak cipher with word division kept: ct_words.txt has the writer's word spaces. Code numbers (3, 6, 7, 8, 9, 11, 15 and the doubled 2-shaped sign for Prague) are tokens c3, c6 ... kind word. A sign the transcriber marked x?(y) (read x, alternative y) is sure=0; '#' (sign not read) is UNREAD. Superscript abbreviation endings, struck text and punctuation dropped; clear Latin and German replaced by '|'. Token names are the cipher letters as written (they are cipher signs, not plaintext values). The 2-shaped r (ꝛ) and 5-shaped sign are second forms (l and z).",
+ "agreement_reason": "The repo decryption files are word lists, not line aligned; not compared."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "alessandrosforza1452",
+ "title": "Alessandro Sforza to 'Signore' (presumably Francesco Sforza), cipher postscript signed 'Idem A. Sfortia'",
+ "date": "after 1 Aug 1452 (undated)",
+ "sender": "Alessandro Sforza",
+ "recipient": "presumably Francesco Sforza",
+ "language": "it",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 777,
+ "n_letter_tokens": 680,
+ "n_distinct_tokens": 68,
+ "n_sure": 769,
+ "kinds": {
+  "letter": 680,
+  "syllable": 36,
+  "word": 45,
+  "null": 12,
+  "unknown": 4
+ },
+ "provenance": "The Milanese chancery's key of 1 Aug 1452 with Alessandro Sforza in the key register Biblioteca Statale di Cremona ms. Albertoni 97 (f. 42), applied to the letter; two sign values (per, a) were fixed by sense after a frozen test.",
+ "ledger_section": "extkey",
+ "source_paths": [
+  "targets/alessandrosforza1452/transcription_r5447.txt",
+  "targets/alessandrosforza1452/key_albertoni97_alessandro1452.tsv",
+  "targets/alessandrosforza1452/decryption_r5447.txt",
+  "targets/alessandrosforza1452/reading_r5447.md",
+  "targets/alessandrosforza1452/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "DECODE record R5447 (letter) and R2853 (key register); account required, no image kept",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 761,
+  "tokens_matching": 761,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "Archivio di Stato di Milano, Carteggio Visconteo-Sforzesco cart. 1597 no. 140. Shape-named tokens from the repo (reader F). Homophonic alphabet, word signs (per, che, que, non, come, la Signoria vostra ...), syllable signs (ab..ox), name signs, nulls. Clear 'Post data' and closing clear text dropped; struck-through span dropped; the repo's ' / ' gap marks dropped (the scribe's gaps do not mark words reliably). {oo-sigma} (a sign neither reader matched) and {dot} kept as tokens oo-sigma and dot, kind unknown. 14 words rest on the two post-test value choices (ffx = per; 0 = a): those tokens are kept sure=1 as in the repo key. sure=0 where the key output disagrees with the repo reading.",
+ "reading_agreement": {
+  "fraction": 0.9947,
+  "tokens_compared": 761,
+  "tokens_matching": 757,
+  "method": "key output vs the repo's edited reading (letters the reading marks as not given by the key removed); non-matching tokens set sure=0"
+ }
+}

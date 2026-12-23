@@ -1,0 +1,3336 @@
+i	token	value	kind	sure
+0	140		null	1
+1	125		null	1
+2	116	m	letter	1
+3	81	e	letter	1
+4	26	s	letter	1
+5	86	f	letter	1
+6	21	r	letter	1
+7	82	e	letter	1
+8	22	r	letter	1
+9	83	e	letter	1
+10	27	s	letter	1
+11	150		null	1
+12	133		null	1
+13	84	e	letter	1
+14	31	t	letter	1
+15	117	m	letter	1
+16	6	o	letter	1
+17	51	y	letter	1
+18	124		null	1
+19	127		null	1
+20	145		null	1
+21	7	o	letter	1
+22	71	c	letter	1
+23	73	c	letter	1
+24	36	u	letter	1
+25	11	p	letter	1
+26	13	p	letter	1
+27	85	e	letter	1
+28	56	z	letter	1
+29	149		null	1
+30	138		null	1
+31	127		null	1
+32	16	q	letter	1
+33	38	u	letter	1
+34	101	i	letter	1
+35	111	l	letter	1
+36	1	n	letter	1
+37	81	e	letter	1
+38	125		null	1
+39	2	n	letter	1
+40	8	o	letter	1
+41	39	u	letter	1
+42	28	s	letter	1
+43	12	p	letter	1
+44	9	o	letter	1
+45	30	s	letter	1
+46	26	s	letter	1
+47	102	i	letter	1
+48	66	b	letter	1
+49	114	l	letter	1
+50	82	e	letter	1
+51	122		null	1
+52	129		null	1
+53	141		null	1
+54	80	d	letter	1
+55	83	e	letter	1
+56	151	l'empereur	word	1
+57	84	e	letter	1
+58	27	s	letter	1
+59	72	c	letter	1
+60	23	r	letter	1
+61	103	i	letter	1
+62	14	p	letter	1
+63	34	t	letter	1
+64	134		null	1
+65	125		null	1
+66	20	q	letter	1
+67	25	r	letter	1
+68	101	i	letter	1
+69	5	n	letter	1
+70	75	c	letter	1
+71	85	e	letter	1
+72	30	s	letter	1
+73	130		null	1
+74	127		null	1
+75	145		null	1
+76	150		null	1
+77	29	s	letter	1
+78	9	o	letter	1
+79	115	l	letter	1
+80	111	l	letter	1
+81	104	i	letter	1
+82	74	c	letter	1
+83	102	i	letter	1
+84	32	t	letter	1
+85	82	e	letter	1
+86	122		null	1
+87	128		null	1
+88	28	s	letter	1
+89	84	e	letter	1
+90	120	m	letter	1
+91	15	p	letter	1
+92	112	l	letter	1
+93	8	o	letter	1
+94	53	y	letter	1
+95	83	e	letter	1
+96	23	r	letter	1
+97	25	r	letter	1
+98	61	a	letter	1
+99	11	p	letter	1
+100	63	a	letter	1
+101	101	i	letter	1
+102	26	s	letter	1
+103	81	e	letter	1
+104	21	r	letter	1
+105	131		null	1
+106	80	d	letter	1
+107	40	u	letter	1
+108	14	p	letter	1
+109	64	a	letter	1
+110	104	i	letter	1
+111	27	s	letter	1
+112	70	b	letter	1
+113	65	a	letter	1
+114	29	s	letter	1
+115	139		null	1
+116	145		null	1
+117	5	n	letter	1
+118	63	a	letter	1
+119	39	u	letter	1
+120	9	o	letter	1
+121	103	i	letter	1
+122	31	t	letter	1
+123	149		null	1
+124	125		null	1
+125	14	p	letter	1
+126	65	a	letter	1
+127	30	s	letter	1
+128	81	e	letter	1
+129	26	s	letter	1
+130	34	t	letter	1
+131	64	a	letter	1
+132	4	n	letter	1
+133	33	t	letter	1
+134	14	p	letter	1
+135	64	a	letter	1
+136	26	s	letter	1
+137	24	r	letter	1
+138	84	e	letter	1
+139	19	q	letter	1
+140	39	u	letter	1
+141	104	i	letter	1
+142	29	s	letter	1
+143	85	e	letter	1
+144	114	l	letter	1
+145	81	e	letter	1
+146	74	c	letter	1
+147	33	t	letter	1
+148	82	e	letter	1
+149	36	u	letter	1
+150	25	r	letter	1
+151	26	s	letter	1
+152	126		null	1
+153	147		null	1
+154	64	a	letter	1
+155	39	u	letter	1
+156	73	c	letter	1
+157	38	u	letter	1
+158	5	n	letter	1
+159	84	e	letter	1
+160	144		null	1
+161	125		null	1
+162	30	s	letter	1
+163	74	c	letter	1
+164	7	o	letter	1
+165	?		unknown	0
+166	79	d	letter	1
+167	105	i	letter	1
+168	31	t	letter	1
+169	104	i	letter	1
+170	9	o	letter	1
+171	4	n	letter	1
+172	27	s	letter	1
+173	146		null	1
+174	135		null	1
+175	124		null	1
+176	73	c	letter	1
+177	6	o	letter	1
+178	2	n	letter	1
+179	78	d	letter	1
+180	103	i	letter	1
+181	32	t	letter	1
+182	101	i	letter	1
+183	7	o	letter	1
+184	3	n	letter	1
+185	28	s	letter	1
+186	121		null	1
+187	142		null	1
+188	15	p	letter	1
+189	25	r	letter	1
+190	10	o	letter	1
+191	14	p	letter	1
+192	9	o	letter	1
+193	29	s	letter	1
+194	82	e	letter	1
+195	85	e	letter	1
+196	30	s	letter	1
+197	150		null	1
+198	125		null	1
+199	112	l	letter	1
+200	61	a	letter	1
+201	1	n	letter	1
+202	83	e	letter	1
+203	91	g	letter	1
+204	6	o	letter	1
+205	32	t	letter	1
+206	103	i	letter	1
+207	63	a	letter	1
+208	33	t	letter	1
+209	104	i	letter	1
+210	10	o	letter	1
+211	5	n	letter	1
+212	134		null	1
+213	141		null	1
+214	139		null	1
+215	126		null	1
+216	161	le landgrave	word	1
+217	40	u	letter	1
+218	24	r	letter	1
+219	64	a	letter	1
+220	39	u	letter	1
+221	65	a	letter	1
+222	101	i	letter	1
+223	111	l	letter	1
+224	118	m	letter	1
+225	85	e	letter	1
+226	150		null	1
+227	125		null	1
+228	29	s	letter	1
+229	9	o	letter	1
+230	115	l	letter	1
+231	105	i	letter	1
+232	75	c	letter	1
+233	104	i	letter	1
+234	35	t	letter	1
+235	65	a	letter	1
+236	5	n	letter	1
+237	34	t	letter	1
+238	135		null	1
+239	146		null	1
+240	28	s	letter	1
+241	64	a	letter	1
+242	4	n	letter	1
+243	27	s	letter	1
+244	151	l'empereur	word	1
+245	150		null	1
+246	113	l	letter	1
+247	84	e	letter	1
+248	28	s	letter	1
+249	82	e	letter	1
+250	111	l	letter	1
+251	81	e	letter	1
+252	71	c	letter	1
+253	31	t	letter	1
+254	84	e	letter	1
+255	39	u	letter	1
+256	23	r	letter	1
+257	29	s	letter	1
+258	139		null	1
+259	148		null	1
+260	14	p	letter	1
+261	24	r	letter	1
+262	8	o	letter	1
+263	13	p	letter	1
+264	7	o	letter	1
+265	27	s	letter	1
+266	85	e	letter	1
+267	150		null	1
+268	138		null	1
+269	36	u	letter	1
+270	2	n	letter	1
+271	81	e	letter	1
+272	72	c	letter	1
+273	6	o	letter	1
+274	1	n	letter	1
+275	37	u	letter	1
+276	7	o	letter	1
+277	73	c	letter	1
+278	61	a	letter	1
+279	32	t	letter	1
+280	102	i	letter	1
+281	8	o	letter	1
+282	4	n	letter	1
+283	125		null	1
+284	129		null	1
+285	140		null	1
+286	75	c	letter	1
+287	10	o	letter	1
+288	5	n	letter	1
+289	29	s	letter	1
+290	82	e	letter	1
+291	102	i	letter	1
+292	112	l	letter	1
+293	114	l	letter	1
+294	85	e	letter	1
+295	25	r	letter	1
+296	26	s	letter	1
+297	147		null	1
+298	83	e	letter	1
+299	113	l	letter	1
+300	84	e	letter	1
+301	73	c	letter	1
+302	35	t	letter	1
+303	85	e	letter	1
+304	40	u	letter	1
+305	22	r	letter	1
+306	28	s	letter	1
+307	148		null	1
+308	128		null	1
+309	11	p	letter	1
+310	21	r	letter	1
+311	101	i	letter	1
+312	1	n	letter	1
+313	71	c	letter	1
+314	81	e	letter	1
+315	26	s	letter	1
+316	146		null	1
+317	137		null	1
+318	16	q	letter	1
+319	37	u	letter	1
+320	81	e	letter	1
+321	114	l	letter	1
+322	17	q	letter	1
+323	38	u	letter	1
+324	83	e	letter	1
+325	29	s	letter	1
+326	75	c	letter	1
+327	10	o	letter	1
+328	5	n	letter	1
+329	76	d	letter	1
+330	101	i	letter	1
+331	31	t	letter	1
+332	103	i	letter	1
+333	9	o	letter	1
+334	4	n	letter	1
+335	29	s	letter	1
+336	147		null	1
+337	128		null	1
+338	40	u	letter	1
+339	4	n	letter	1
+340	76	d	letter	1
+341	81	e	letter	1
+342	117	m	letter	1
+343	82	e	letter	1
+344	28	s	letter	1
+345	150		null	1
+346	127		null	1
+347	86	f	letter	1
+348	21	r	letter	1
+349	81	e	letter	1
+350	23	r	letter	1
+351	83	e	letter	1
+352	29	s	letter	1
+353	30	s	letter	1
+354	55	y	letter	1
+355	35	t	letter	1
+356	25	r	letter	1
+357	10	o	letter	1
+358	37	u	letter	1
+359	40	u	letter	1
+360	85	e	letter	1
+361	140		null	1
+362	130		null	1
+363	1	n	letter	1
+364	82	e	letter	1
+365	73	c	letter	1
+366	83	e	letter	1
+367	27	s	letter	1
+368	30	s	letter	1
+369	101	i	letter	1
+370	31	t	letter	1
+371	84	e	letter	1
+372	146		null	1
+373	127		null	1
+374	14	p	letter	1
+375	85	e	letter	1
+376	39	u	letter	1
+377	24	r	letter	1
+378	124		null	1
+379	141		null	1
+380	150		null	1
+381	75	c	letter	1
+382	9	o	letter	1
+383	4	n	letter	1
+384	35	t	letter	1
+385	25	r	letter	1
+386	65	a	letter	1
+387	101	i	letter	1
+388	4	n	letter	1
+389	31	t	letter	1
+390	131		null	1
+391	127		null	1
+392	12	p	letter	1
+393	21	r	letter	1
+394	105	i	letter	1
+395	1	n	letter	1
+396	74	c	letter	1
+397	84	e	letter	1
+398	28	s	letter	1
+399	38	u	letter	1
+400	149		null	1
+401	13	p	letter	1
+402	10	o	letter	1
+403	37	u	letter	1
+404	26	s	letter	1
+405	29	s	letter	1
+406	81	e	letter	1
+407	56	z	letter	1
+408	140		null	1
+409	134		null	1
+410	122		null	1
+411	77	d	letter	1
+412	61	a	letter	1
+413	86	f	letter	1
+414	90	f	letter	1
+415	85	e	letter	1
+416	73	c	letter	1
+417	33	t	letter	1
+418	103	i	letter	1
+419	9	o	letter	1
+420	4	n	letter	1
+421	124		null	1
+422	128		null	1
+423	130		null	1
+424	15	p	letter	1
+425	10	o	letter	1
+426	25	r	letter	1
+427	35	t	letter	1
+428	85	e	letter	1
+429	5	n	letter	1
+430	34	t	letter	1
+431	145		null	1
+432	123		null	1
+433	90	f	letter	1
+434	24	r	letter	1
+435	84	e	letter	1
+436	95	g	letter	1
+437	9	o	letter	1
+438	36	u	letter	1
+439	26	s	letter	1
+440	81	e	letter	1
+441	141		null	1
+442	123		null	1
+443	21	r	letter	1
+444	82	e	letter	1
+445	33	t	letter	1
+446	7	o	letter	1
+447	37	u	letter	1
+448	23	r	letter	1
+449	124		null	1
+450	192	le roi de France	word	1
+451	145		null	1
+452	12	p	letter	1
+453	8	o	letter	1
+454	24	r	letter	1
+455	34	t	letter	1
+456	84	e	letter	1
+457	144		null	1
+458	94	g	letter	1
+459	23	r	letter	1
+460	64	a	letter	1
+461	4	n	letter	1
+462	77	d	letter	1
+463	84	e	letter	1
+464	134		null	1
+465	61	a	letter	1
+466	87	f	letter	1
+467	90	f	letter	1
+468	81	e	letter	1
+469	71	c	letter	1
+470	31	t	letter	1
+471	101	i	letter	1
+472	6	o	letter	1
+473	1	n	letter	1
+474	192	le roi de France	word	1
+475	123		null	1
+476	2	n	letter	1
+477	62	a	letter	1
+478	117	m	letter	1
+479	9	o	letter	1
+480	104	i	letter	1
+481	81	e	letter	1
+482	4	n	letter	1
+483	112	l	letter	1
+484	65	a	letter	1
+485	91	g	letter	1
+486	36	u	letter	1
+487	82	e	letter	1
+488	21	r	letter	1
+489	25	r	letter	1
+490	88	f	letter	1
+491	135		null	1
+492	127		null	1
+493	6	o	letter	1
+494	37	u	letter	1
+495	40	u	letter	1
+496	85	e	letter	1
+497	24	r	letter	1
+498	34	t	letter	1
+499	85	e	letter	1
+500	124		null	1
+501	127		null	1
+502	145		null	1
+503	61	a	letter	1
+504	37	u	letter	1
+505	191	le roi d'Espagne	word	1
+506	150		null	1
+507	74	c	letter	1
+508	7	o	letter	1
+509	2	n	letter	1
+510	33	t	letter	1
+511	83	e	letter	1
+512	3	n	letter	1
+513	34	t	letter	1
+514	145		null	1
+515	127		null	1
+516	89	f	letter	1
+517	9	o	letter	1
+518	38	u	letter	1
+519	23	r	letter	1
+520	2	n	letter	1
+521	102	i	letter	1
+522	21	r	letter	1
+523	121		null	1
+524	149		null	1
+525	26	s	letter	1
+526	6	o	letter	1
+527	117	m	letter	1
+528	119	m	letter	1
+529	82	e	letter	1
+530	127		null	1
+531	130		null	1
+532	139		null	1
+533	2	n	letter	1
+534	52	y	letter	1
+535	9	o	letter	1
+536	67	b	letter	1
+537	112	l	letter	1
+538	102	i	letter	1
+539	94	g	letter	1
+540	64	a	letter	1
+541	34	t	letter	1
+542	104	i	letter	1
+543	7	o	letter	1
+544	4	n	letter	1
+545	135		null	1
+546	150		null	1
+547	77	d	letter	1
+548	37	u	letter	1
+549	13	p	letter	1
+550	63	a	letter	1
+551	103	i	letter	1
+552	29	s	letter	1
+553	139		null	1
+554	125		null	1
+555	142		null	1
+556	149		null	1
+557	153	le Palatin	word	1
+558	145		null	1
+559	194	la reine d'Angleterre	word	1
+560	135		null	1
+561	29	s	letter	1
+562	9	o	letter	1
+563	114	l	letter	1
+564	111	l	letter	1
+565	101	i	letter	1
+566	74	c	letter	1
+567	104	i	letter	1
+568	33	t	letter	1
+569	83	e	letter	1
+570	23	r	letter	1
+571	133		null	1
+572	143		null	1
+573	116	m	letter	1
+574	61	a	letter	1
+575	21	r	letter	1
+576	102	i	letter	1
+577	63	a	letter	1
+578	93	g	letter	1
+579	83	e	letter	1
+580	145		null	1
+581	125		null	1
+582	114	l	letter	1
+583	84	e	letter	1
+584	77	d	letter	1
+585	37	u	letter	1
+586	73	c	letter	1
+587	138		null	1
+588	144		null	1
+589	78	d	letter	1
+590	64	a	letter	1
+591	115	l	letter	1
+592	85	e	letter	1
+593	5	n	letter	1
+594	75	c	letter	1
+595	10	o	letter	1
+596	4	n	letter	1
+597	124		null	1
+598	129		null	1
+599	138		null	1
+600	150		null	1
+601	81	e	letter	1
+602	111	l	letter	1
+603	115	l	letter	1
+604	85	e	letter	1
+605	123		null	1
+606	170	le duc Casimir	word	0
+607	27	s	letter	1
+608	81	e	letter	1
+609	117	m	letter	1
+610	101	i	letter	1
+611	28	s	letter	1
+612	34	t	letter	1
+613	127		null	1
+614	146		null	1
+615	81	e	letter	1
+616	5	n	letter	1
+617	29	s	letter	1
+618	9	o	letter	1
+619	4	n	letter	1
+620	30	s	letter	1
+621	85	e	letter	1
+622	25	r	letter	1
+623	39	u	letter	1
+624	105	i	letter	1
+625	75	c	letter	1
+626	84	e	letter	1
+627	124		null	1
+628	147		null	1
+629	192	le roi de France	word	1
+630	143		null	1
+631	134		null	1
+632	29	s	letter	1
+633	10	o	letter	1
+634	69	b	letter	1
+635	111	l	letter	1
+636	103	i	letter	1
+637	95	g	letter	1
+638	82	e	letter	1
+639	22	r	letter	1
+640	9	o	letter	1
+641	101	i	letter	1
+642	31	t	letter	1
+643	142		null	1
+644	79	d	letter	1
+645	83	e	letter	1
+646	4	n	letter	1
+647	104	i	letter	1
+648	84	e	letter	1
+649	24	r	letter	1
+650	28	s	letter	1
+651	139		null	1
+652	148		null	1
+653	153	le Palatin	word	1
+654	149		null	1
+655	71	c	letter	1
+656	7	o	letter	1
+657	4	n	letter	1
+658	31	t	letter	1
+659	25	r	letter	1
+660	85	e	letter	1
+661	72	c	letter	1
+662	82	e	letter	1
+663	38	u	letter	1
+664	47	x	letter	1
+665	148		null	1
+666	129		null	1
+667	61	a	letter	1
+668	27	s	letter	1
+669	30	s	letter	1
+670	62	a	letter	1
+671	124		null	1
+672	112	l	letter	1
+673	114	l	letter	1
+674	103	i	letter	1
+675	21	r	letter	1
+676	131		null	1
+677	125		null	1
+678	147		null	1
+679	150		null	1
+680	114	l	letter	1
+681	64	a	letter	1
+682	124		null	1
+683	124		null	1
+684	84	e	letter	1
+685	114	l	letter	1
+686	104	i	letter	1
+687	94	g	letter	1
+688	103	i	letter	1
+689	9	o	letter	1
+690	2	n	letter	1
+691	122		null	1
+692	137		null	1
+693	90	f	letter	1
+694	24	r	letter	1
+695	83	e	letter	1
+696	92	g	letter	1
+697	7	o	letter	1
+698	38	u	letter	1
+699	27	s	letter	1
+700	85	e	letter	1
+701	135		null	1
+702	126		null	1
+703	150		null	1
+704	20	q	letter	1
+705	39	u	letter	1
+706	61	a	letter	1
+707	192	le roi de France	word	1
+708	135		null	1
+709	150		null	1
+710	78	d	letter	1
+711	81	e	letter	1
+712	29	s	letter	1
+713	146		null	1
+714	83	e	letter	1
+715	79	d	letter	1
+716	85	e	letter	1
+717	90	f	letter	1
+718	105	i	letter	1
+719	85	e	letter	1
+720	24	r	letter	1
+721	145		null	1
+722	123		null	1
+723	134		null	1
+724	138		null	1
+725	78	d	letter	1
+726	40	u	letter	1
+727	191	le roi d'Espagne	word	1
+728	140		null	1
+729	114	l	letter	1
+730	81	e	letter	1
+731	31	t	letter	1
+732	21	r	letter	1
+733	82	e	letter	1
+734	131		null	1
+735	126		null	1
+736	84	e	letter	1
+737	29	s	letter	1
+738	75	c	letter	1
+739	25	r	letter	1
+740	105	i	letter	1
+741	14	p	letter	1
+742	35	t	letter	1
+743	85	e	letter	1
+744	145		null	1
+745	125		null	1
+746	200	le duc d'Albe	word	1
+747	149		null	1
+748	129		null	1
+749	202	France	word	1
+750	150		null	1
+751	150		null	1
+752	80	d	letter	1
+753	84	e	letter	1
+754	112	l	letter	1
+755	61	a	letter	1
+756	12	p	letter	1
+757	64	a	letter	1
+758	101	i	letter	1
+759	49	x	letter	1
+760	148		null	1
+761	4	n	letter	1
+762	81	e	letter	1
+763	91	g	letter	1
+764	9	o	letter	1
+765	31	t	letter	1
+766	102	i	letter	1
+767	63	a	letter	1
+768	33	t	letter	1
+769	104	i	letter	1
+770	7	o	letter	1
+771	3	n	letter	1
+772	127		null	1
+773	141		null	1
+774	133		null	1
+775	51	y	letter	1
+776	150		null	1
+777	65	a	letter	1
+778	27	s	letter	1
+779	30	s	letter	1
+780	8	o	letter	1
+781	101	i	letter	1
+782	21	r	letter	1
+783	121		null	1
+784	126		null	1
+785	137		null	1
+786	87	f	letter	1
+787	9	o	letter	1
+788	2	n	letter	1
+789	77	d	letter	1
+790	82	e	letter	1
+791	116	m	letter	1
+792	83	e	letter	1
+793	3	n	letter	1
+794	35	t	letter	1
+795	135		null	1
+796	52	y	letter	1
+797	61	a	letter	1
+798	117	m	letter	1
+799	37	u	letter	1
+800	29	s	letter	1
+801	84	e	letter	1
+802	24	r	letter	1
+803	64	a	letter	1
+804	102	i	letter	1
+805	3	n	letter	1
+806	29	s	letter	1
+807	26	s	letter	1
+808	81	e	letter	1
+809	36	u	letter	1
+810	111	l	letter	1
+811	82	e	letter	1
+812	119	m	letter	1
+813	83	e	letter	1
+814	2	n	letter	1
+815	33	t	letter	1
+816	28	s	letter	1
+817	63	a	letter	1
+818	71	c	letter	1
+819	100	h	letter	1
+820	105	i	letter	1
+821	85	e	letter	1
+822	60	z	letter	1
+823	127		null	1
+824	148		null	1
+825	139		null	1
+826	150		null	1
+827	161	le landgrave	word	1
+828	114	l	letter	1
+829	61	a	letter	1
+830	72	c	letter	1
+831	9	o	letter	1
+832	37	u	letter	1
+833	21	r	letter	1
+834	32	t	letter	1
+835	133		null	1
+836	144		null	1
+837	78	d	letter	1
+838	81	e	letter	1
+839	151	l'empereur	word	1
+840	150		null	1
+841	118	m	letter	1
+842	8	o	letter	1
+843	4	n	letter	1
+844	29	s	letter	1
+845	101	i	letter	1
+846	82	e	letter	1
+847	39	u	letter	1
+848	25	r	letter	1
+849	135		null	1
+850	87	f	letter	1
+851	21	r	letter	1
+852	81	e	letter	1
+853	24	r	letter	1
+854	85	e	letter	1
+855	76	d	letter	1
+856	36	u	letter	1
+857	192	le roi de France	word	1
+858	149		null	1
+859	84	e	letter	1
+860	150		null	1
+861	27	s	letter	1
+862	114	l	letter	1
+863	81	e	letter	1
+864	38	u	letter	1
+865	21	r	letter	1
+866	10	o	letter	1
+867	55	y	letter	1
+868	150		null	1
+869	125		null	1
+870	79	d	letter	1
+871	85	e	letter	1
+872	13	p	letter	1
+873	9	o	letter	1
+874	115	l	letter	1
+875	8	o	letter	1
+876	4	n	letter	1
+877	95	g	letter	1
+878	3	n	letter	1
+879	83	e	letter	1
+880	147		null	1
+881	94	g	letter	1
+882	61	a	letter	1
+883	28	s	letter	1
+884	12	p	letter	1
+885	62	a	letter	1
+886	24	r	letter	1
+887	184	Schonberg	word	0
+888	27	s	letter	1
+889	84	e	letter	1
+890	29	s	letter	1
+891	34	t	letter	1
+892	88	f	letter	1
+893	64	a	letter	1
+894	104	i	letter	1
+895	73	c	letter	1
+896	33	t	letter	1
+897	113	l	letter	1
+898	84	e	letter	1
+899	79	d	letter	1
+900	82	e	letter	1
+901	120	m	letter	1
+902	62	a	letter	1
+903	54	y	letter	1
+904	125		null	1
+905	136		null	1
+906	147		null	1
+907	28	s	letter	1
+908	7	o	letter	1
+909	112	l	letter	1
+910	101	i	letter	1
+911	72	c	letter	1
+912	104	i	letter	1
+913	150		null	1
+914	33	t	letter	1
+915	83	e	letter	1
+916	37	u	letter	1
+917	24	r	letter	1
+918	26	s	letter	1
+919	77	d	letter	1
+920	85	e	letter	1
+921	115	l	letter	1
+922	61	a	letter	1
+923	14	p	letter	1
+924	63	a	letter	1
+925	23	r	letter	1
+926	34	t	letter	1
+927	78	d	letter	1
+928	82	e	letter	1
+929	151	l'empereur	word	1
+930	140		null	1
+931	1	n	letter	1
+932	53	y	letter	1
+933	90	f	letter	1
+934	63	a	letter	1
+935	104	i	letter	1
+936	74	c	letter	1
+937	34	t	letter	1
+938	15	p	letter	1
+939	115	l	letter	1
+940	39	u	letter	1
+941	29	s	letter	1
+942	70	b	letter	1
+943	7	o	letter	1
+944	4	n	letter	1
+945	144		null	1
+946	125		null	1
+947	150		null	1
+948	112	l	letter	1
+949	81	e	letter	1
+950	38	u	letter	1
+951	84	e	letter	1
+952	25	r	letter	1
+953	146		null	1
+954	111	l	letter	1
+955	85	e	letter	1
+956	122		null	1
+957	26	s	letter	1
+958	101	i	letter	1
+959	81	e	letter	1
+960	92	g	letter	1
+961	82	e	letter	1
+962	133		null	1
+963	79	d	letter	1
+964	61	a	letter	1
+965	129		null	1
+966	298	la Rochelle	word	1
+967	140		null	1
+968	85	e	letter	1
+969	50	x	letter	1
+970	75	c	letter	1
+971	39	u	letter	1
+972	30	s	letter	1
+973	83	e	letter	1
+974	124		null	1
+975	21	r	letter	1
+976	81	e	letter	1
+977	31	t	letter	1
+978	101	i	letter	1
+979	22	r	letter	1
+980	82	e	letter	1
+981	24	r	letter	1
+982	144		null	1
+983	125		null	1
+984	85	e	letter	1
+985	111	l	letter	1
+986	115	l	letter	1
+987	81	e	letter	1
+988	150		null	1
+989	114	l	letter	1
+990	83	e	letter	1
+991	37	u	letter	1
+992	24	r	letter	1
+993	71	c	letter	1
+994	9	o	letter	1
+995	38	u	letter	1
+996	26	s	letter	1
+997	33	t	letter	1
+998	81	e	letter	1
+999	22	r	letter	1
+1000	61	a	letter	1
+1001	121		null	1
+1002	127		null	1
+1003	142		null	1
+1004	135		null	1
+1005	79	d	letter	1
+1006	82	e	letter	1
+1007	27	s	letter	1
+1008	101	i	letter	1
+1009	61	a	letter	1
+1010	12	p	letter	1
+1011	83	e	letter	1
+1012	23	r	letter	1
+1013	78	d	letter	1
+1014	38	u	letter	1
+1015	90	f	letter	1
+1016	6	o	letter	1
+1017	24	r	letter	1
+1018	75	c	letter	1
+1019	85	e	letter	1
+1020	25	r	letter	1
+1021	126		null	1
+1022	70	b	letter	1
+1023	63	a	letter	1
+1024	26	s	letter	1
+1025	111	l	letter	1
+1026	83	e	letter	1
+1027	85	e	letter	1
+1028	33	t	letter	1
+1029	79	d	letter	1
+1030	81	e	letter	1
+1031	94	g	letter	1
+1032	84	e	letter	1
+1033	4	n	letter	1
+1034	83	e	letter	1
+1035	37	u	letter	1
+1036	85	e	letter	1
+1037	135		null	1
+1038	124		null	1
+1039	101	i	letter	1
+1040	32	t	letter	1
+1041	62	a	letter	1
+1042	112	l	letter	1
+1043	102	i	letter	1
+1044	81	e	letter	1
+1045	3	n	letter	1
+1046	27	s	letter	1
+1047	148		null	1
+1048	129		null	1
+1049	82	e	letter	1
+1050	35	t	letter	1
+1051	84	e	letter	1
+1052	29	s	letter	1
+1053	12	p	letter	1
+1054	64	a	letter	1
+1055	104	i	letter	1
+1056	94	g	letter	1
+1057	4	n	letter	1
+1058	9	o	letter	1
+1059	114	l	letter	1
+1060	60	z	letter	1
+1061	150		null	1
+1062	139		null	1
+1063	38	u	letter	1
+1064	81	e	letter	1
+1065	1	n	letter	1
+1066	101	i	letter	1
+1067	21	r	letter	1
+1068	140		null	1
+1069	121		null	1
+1070	63	a	letter	1
+1071	39	u	letter	1
+1072	205		unknown	0
+1073	71	c	letter	1
+1074	6	o	letter	1
+1075	2	n	letter	1
+1076	33	t	letter	1
+1077	23	r	letter	1
+1078	83	e	letter	1
+1079	117	m	letter	1
+1080	64	a	letter	1
+1081	4	n	letter	1
+1082	77	d	letter	1
+1083	82	e	letter	1
+1084	56	z	letter	1
+1085	145		null	1
+1086	136		null	1
+1087	1	n	letter	1
+1088	81	e	letter	1
+1089	150		null	1
+1090	120	m	letter	1
+1091	65	a	letter	1
+1092	25	r	letter	1
+1093	75	c	letter	1
+1094	100	h	letter	1
+1095	85	e	letter	1
+1096	5	n	letter	1
+1097	35	t	letter	1
+1098	149		null	1
+1099	125		null	1
+1100	84	e	letter	1
+1101	2	n	letter	1
+1102	74	c	letter	1
+1103	9	o	letter	1
+1104	24	r	letter	1
+1105	85	e	letter	1
+1106	29	s	letter	1
+1107	128		null	1
+1108	135		null	1
+1109	119	m	letter	1
+1110	39	u	letter	1
+1111	25	r	letter	1
+1112	117	m	letter	1
+1113	38	u	letter	1
+1114	22	r	letter	1
+1115	82	e	letter	1
+1116	21	r	letter	1
+1117	150		null	1
+1118	132		null	1
+1119	125		null	1
+1120	61	a	letter	1
+1121	111	l	letter	1
+1122	65	a	letter	1
+1123	25	r	letter	1
+1124	120	m	letter	1
+1125	85	e	letter	1
+1126	145		null	1
+1127	77	d	letter	1
+1128	82	e	letter	1
+1129	118	m	letter	1
+1130	8	o	letter	1
+1131	23	r	letter	1
+1132	83	e	letter	1
+1133	28	s	letter	1
+1134	129		null	1
+1135	135		null	1
+1136	85	e	letter	1
+1137	5	n	letter	1
+1138	203	Espagne	word	1
+1139	64	a	letter	1
+1140	12	p	letter	1
+1141	22	r	letter	1
+1142	7	o	letter	1
+1143	74	c	letter	1
+1144	99	h	letter	1
+1145	84	e	letter	1
+1146	24	r	letter	1
+1147	134		null	1
+1148	121		null	1
+1149	113	l	letter	1
+1150	61	a	letter	1
+1151	87	f	letter	1
+1152	6	o	letter	1
+1153	21	r	letter	1
+1154	72	c	letter	1
+1155	83	e	letter	1
+1156	79	d	letter	1
+1157	39	u	letter	1
+1158	149		null	1
+1159	34	t	letter	1
+1160	40	u	letter	1
+1161	25	r	letter	1
+1162	78	d	letter	1
+1163	81	e	letter	1
+1164	2	n	letter	1
+1165	37	u	letter	1
+1166	101	i	letter	1
+1167	21	r	letter	1
+1168	9	o	letter	1
+1169	1	n	letter	1
+1170	150		null	1
+1171	127		null	1
+1172	31	t	letter	1
+1173	21	r	letter	1
+1174	7	o	letter	1
+1175	102	i	letter	1
+1176	26	s	letter	1
+1177	127		null	1
+1178	148		null	1
+1179	71	c	letter	1
+1180	84	e	letter	1
+1181	4	n	letter	1
+1182	29	s	letter	1
+1183	138		null	1
+1184	142		null	1
+1185	72	c	letter	1
+1186	96	h	letter	1
+1187	83	e	letter	1
+1188	38	u	letter	1
+1189	61	a	letter	1
+1190	39	u	letter	1
+1191	50	x	letter	1
+1192	150		null	1
+1193	122		null	1
+1194	133		null	1
+1195	150		null	1
+1196	100	h	letter	1
+1197	61	a	letter	1
+1198	60	z	letter	1
+1199	64	a	letter	1
+1200	24	r	letter	1
+1201	77	d	letter	1
+1202	81	e	letter	1
+1203	22	r	letter	1
+1204	123		null	1
+1205	135		null	1
+1206	114	l	letter	1
+1207	84	e	letter	1
+1208	138		null	1
+1209	37	u	letter	1
+1210	9	o	letter	1
+1211	104	i	letter	1
+1212	61	a	letter	1
+1213	91	g	letter	1
+1214	83	e	letter	1
+1215	143		null	1
+1216	36	u	letter	1
+1217	85	e	letter	1
+1218	25	r	letter	1
+1219	30	s	letter	1
+1220	130		null	1
+1221	141		null	1
+1222	221	Hollande	word	1
+1223	125		null	1
+1224	117	m	letter	1
+1225	64	a	letter	1
+1226	104	i	letter	1
+1227	26	s	letter	1
+1228	150		null	1
+1229	?5		unknown	0
+1230	38	u	letter	1
+1231	9	o	letter	1
+1232	105	i	letter	1
+1233	24	r	letter	1
+1234	134		null	1
+1235	21	r	letter	1
+1236	81	e	letter	1
+1237	31	t	letter	1
+1238	83	e	letter	1
+1239	1	n	letter	1
+1240	39	u	letter	1
+1241	83	e	letter	1
+1242	135		null	1
+1243	150		null	1
+1244	7?		unknown	0
+1245	84	e	letter	1
+1246	29	s	letter	1
+1247	35	t	letter	1
+1248	65	a	letter	1
+1249	115	l	letter	1
+1250	101	i	letter	1
+1251	4	n	letter	1
+1252	124		null	1
+1253	145		null	1
+1254	14?		unknown	0
+1255	??		unknown	0
+1256	30	s	letter	1
+1257	34	t	letter	1
+1258	64	a	letter	1
+1259	31	t	letter	1
+1260	59	z	letter	1
+1261	149		null	1
+1262	127		null	1
+1263	80	d	letter	1
+1264	6	o	letter	1
+1265	36	u	letter	1
+1266	58	z	letter	1
+1267	85	e	letter	1
+1268	90	f	letter	1
+1269	115	l	letter	1
+1270	7	o	letter	1
+1271	23	r	letter	1
+1272	103	i	letter	1
+1273	??		unknown	0
+1274	97	h	letter	1
+1275	81	e	letter	1
+1276	36	u	letter	1
+1277	61	a	letter	1
+1278	111	l	letter	1
+1279	150		null	1
+1280	125		null	1
+1281	16	q	letter	1
+1282	150		null	1
+1283	37	u	letter	1
+1284	101	i	letter	1
+1285	12	p	letter	1
+1286	21	r	letter	1
+1287	9	o	letter	1
+1288	117	m	letter	1
+1289	81	e	letter	1
+1290	32	t	letter	1
+1291	??		unknown	0
+1292	3	n	letter	1
+1293	35	t	letter	1
+1294	135		null	1
+1295	89	f	letter	1
+1296	8	o	letter	1
+1297	38	u	letter	1
+1298	24	r	letter	1
+1299	4	n	letter	1
+1300	104	i	letter	1
+1301	25	r	letter	1
+1302	136		null	1
+1303	141		null	1
+1304	127		null	1
+1305	75	c	letter	1
+1306	85	e	letter	1
+1307	5	n	letter	1
+1308	29	s	letter	1
+1309	339	harquebouziers	word	1
+1310	150		null	1
+1311	61	a	letter	1
+1312	75	c	letter	1
+1313	71	c	letter	1
+1314	6	o	letter	1
+1315	118	m	letter	1
+1316	13	p	letter	1
+1317	63	a	letter	1
+1318	101	i	letter	1
+1319	95	g	letter	1
+1320	5	n	letter	1
+1321	82	e	letter	1
+1322	22	r	letter	1
+1323	122		null	1
+1324	135		null	1
+1325	338	chevaulx legiers	word	1
+1326	37	u	letter	1
+1327	4	n	letter	1
+1328	78	d	letter	1
+1329	64	a	letter	1
+1330	114	l	letter	1
+1331	84	e	letter	1
+1332	24	r	letter	1
+1333	124		null	1
+1334	135		null	1
+1335	146		null	1
+1336	31	t	letter	1
+1337	81	e	letter	1
+1338	26	s	letter	1
+1339	32	t	letter	1
+1340	85	e	letter	1
+1341	150		null	1
+1342	61	a	letter	1
+1343	25	r	letter	1
+1344	119	m	letter	1
+1345	81	e	letter	1
+1346	30	s	letter	1
+1347	140		null	1
+1348	39	u	letter	1
+1349	9	o	letter	1
+1350	38	u	letter	1
+1351	29	s	letter	1
+1352	129		null	1
+1353	138		null	1
+1354	15	p	letter	1
+1355	85	e	letter	1
+1356	40	u	letter	1
+1357	35	t	letter	1
+1358	26	s	letter	1
+1359	85	e	letter	1
+1360	25	r	letter	1
+1361	37	u	letter	1
+1362	101	i	letter	1
+1363	21	r	letter	1
+1364	122		null	1
+1365	31	t	letter	1
+1366	81	e	letter	1
+1367	117	m	letter	1
+1368	12	p	letter	1
+1369	26	s	letter	1
+1370	150		null	1
+1371	127		null	1
+1372	71	c	letter	1
+1373	61	a	letter	1
+1374	12	p	letter	1
+1375	102	i	letter	1
+1376	32	t	letter	1
+1377	62	a	letter	1
+1378	102	i	letter	1
+1379	2	n	letter	1
+1380	82	e	letter	1
+1381	27	s	letter	1
+1382	150		null	1
+1383	90	f	letter	1
+1384	24	r	letter	1
+1385	65	a	letter	1
+1386	5	n	letter	1
+1387	75	c	letter	1
+1388	10	o	letter	1
+1389	105	i	letter	1
+1390	30	s	letter	1
+1391	130		null	1
+1392	10	o	letter	1
+1393	89	f	letter	1
+1394	86	f	letter	1
+1395	21	r	letter	1
+1396	81	e	letter	1
+1397	121		null	1
+1398	77	d	letter	1
+1399	82	e	letter	1
+1400	26	s	letter	1
+1401	101	i	letter	1
+1402	50	x	letter	1
+1403	71	c	letter	1
+1404	81	e	letter	1
+1405	1	n	letter	1
+1406	27	s	letter	1
+1407	339	harquebouziers	word	1
+1408	85	e	letter	1
+1409	5	n	letter	1
+1410	35	t	letter	1
+1411	84	e	letter	1
+1412	115	l	letter	1
+1413	111	l	letter	1
+1414	105	i	letter	1
+1415	85	e	letter	1
+1416	39	u	letter	1
+1417	142		null	1
+1418	127		null	1
+1419	4	n	letter	1
+1420	84	e	letter	1
+1421	29	s	letter	1
+1422	39	u	letter	1
+1423	104	i	letter	1
+1424	28	s	letter	1
+1425	81	e	letter	1
+1426	2	n	letter	1
+1427	12	p	letter	1
+1428	85	e	letter	1
+1429	105	i	letter	1
+1430	5	n	letter	1
+1431	84	e	letter	1
+1432	124		null	1
+1433	150		null	1
+1434	114	l	letter	1
+1435	104	i	letter	1
+1436	84	e	letter	1
+1437	38	u	letter	1
+1438	149		null	1
+1439	127		null	1
+1440	136		null	1
+1441	111	l	letter	1
+1442	81	e	letter	1
+1443	150		null	1
+1444	21	r	letter	1
+1445	84	e	letter	1
+1446	4	n	letter	1
+1447	78	d	letter	1
+1448	83	e	letter	1
+1449	59	z	letter	1
+1450	37	u	letter	1
+1451	7	o	letter	1
+1452	38	u	letter	1
+1453	27	s	letter	1
+1454	150		null	1
+1455	136		null	1
+1456	112	l	letter	1
+1457	82	e	letter	1
+1458	2	n	letter	1
+1459	5	n	letter	1
+1460	83	e	letter	1
+1461	119	m	letter	1
+1462	55	y	letter	1
+1463	145		null	1
+1464	126		null	1
+1465	81	e	letter	1
+1466	120	m	letter	1
+1467	13	p	letter	1
+1468	83	e	letter	1
+1469	29	s	letter	1
+1470	75	c	letter	1
+1471	99	h	letter	1
+1472	85	e	letter	1
+1473	25	r	letter	1
+1474	31	t	letter	1
+1475	82	e	letter	1
+1476	120	m	letter	1
+1477	12	p	letter	1
+1478	26	s	letter	1
+1479	150		null	1
+1480	70	b	letter	1
+1481	10	o	letter	1
+1482	25	r	letter	1
+1483	77	d	letter	1
+1484	85	e	letter	1
+1485	24	r	letter	1
+1486	124		null	1
+1487	111	l	letter	1
+1488	81	e	letter	1
+1489	30	s	letter	1
+1490	15	p	letter	1
+1491	65	a	letter	1
+1492	26	s	letter	1
+1493	30	s	letter	1
+1494	61	a	letter	1
+1495	102	i	letter	1
+1496	94	g	letter	1
+1497	84	e	letter	1
+1498	29	s	letter	1
+1499	150		null	1
+1500	137		null	1
+1501	141		null	1
+1502	12	p	letter	1
+1503	61	a	letter	1
+1504	37	u	letter	1
+1505	40	u	letter	1
+1506	25	r	letter	1
+1507	85	e	letter	1
+1508	26	s	letter	1
+1509	93	g	letter	1
+1510	84	e	letter	1
+1511	4	n	letter	1
+1512	28	s	letter	1
+1513	127		null	1
+1514	150		null	1
+1515	145		null	1
+1516	25	r	letter	1
+1517	85	e	letter	1
+1518	35	t	letter	1
+1519	10	o	letter	1
+1520	39	u	letter	1
+1521	24	r	letter	1
+1522	4	n	letter	1
+1523	84	e	letter	1
+1524	23	r	letter	1
+1525	150		null	1
+1526	100	h	letter	1
+1527	61	a	letter	1
+1528	36	u	letter	1
+1529	31	t	letter	1
+1530	26	s	letter	1
+1531	31	t	letter	1
+1532	21	r	letter	1
+1533	61	a	letter	1
+1534	70	b	letter	1
+1535	9	o	letter	1
+1536	38	u	letter	1
+1537	22	r	letter	1
+1538	91	g	letter	1
+1539	126		null	1
+1540	142		null	1
+1541	77	d	letter	1
+1542	81	e	letter	1
+1543	90	f	letter	1
+1544	6	o	letter	1
+1545	21	r	letter	1
+1546	31	t	letter	1
+1547	150		null	1
+1548	69	b	letter	1
+1549	7	o	letter	1
+1550	5	n	letter	1
+1551	29	s	letter	1
+1552	99	h	letter	1
+1553	8	o	letter	1
+1554	117	m	letter	1
+1555	120	m	letter	1
+1556	85	e	letter	1
+1557	26	s	letter	1
+1558	4	n	letter	1
+1559	81	e	letter	1
+1560	77	d	letter	1
+1561	82	e	letter	1
+1562	26	s	letter	1
+1563	101	i	letter	1
+1564	21	r	letter	1
+1565	83	e	letter	1
+1566	3	n	letter	1
+1567	32	t	letter	1
+1568	62	a	letter	1
+1569	37	u	letter	1
+1570	35	t	letter	1
+1571	25	r	letter	1
+1572	85	e	letter	1
+1573	150		null	1
+1574	125		null	1
+1575	150		null	1
+1576	125		null	1
+1577	12	p	letter	1
+1578	10	o	letter	1
+1579	40	u	letter	1
+1580	36	u	letter	1
+1581	7	o	letter	1
+1582	102	i	letter	1
+1583	25	r	letter	1
+1584	36	u	letter	1
+1585	84	e	letter	1
+1586	3	n	letter	1
+1587	103	i	letter	1
+1588	23	r	letter	1
+1589	??		unknown	0
+1590	123		null	1
+1591	128		null	1
+1592	142		null	1
+1593	150		null	1
+1594	137		null	1
+1595	150		null	1
+1596	116	m	letter	1
+1597	61	a	letter	1
+1598	122		null	1
+1599	117	m	letter	1
+1600	62	a	letter	1
+1601	111	l	letter	1
+1602	63	a	letter	1
+1603	76	d	letter	1
+1604	101	i	letter	1
+1605	81	e	letter	1
+1606	130		null	1
+1607	127		null	1
+1608	66	b	letter	1
+1609	26	s	letter	1
+1610	82	e	letter	1
+1611	1	n	letter	1
+1612	71	c	letter	1
+1613	83	e	letter	1
+1614	145		null	1
+1615	126		null	1
+1616	86	f	letter	1
+1617	25	r	letter	1
+1618	84	e	letter	1
+1619	22	r	letter	1
+1620	85	e	letter	1
+1621	27	s	letter	1
+1622	123		null	1
+1623	142		null	1
+1624	134		null	1
+1625	112	l	letter	1
+1626	36	u	letter	1
+1627	2	n	letter	1
+1628	122		null	1
+1629	28	s	letter	1
+1630	72	c	letter	1
+1631	63	a	letter	1
+1632	37	u	letter	1
+1633	6	o	letter	1
+1634	103	i	letter	1
+1635	23	r	letter	1
+1636	123		null	1
+1637	132		null	1
+1638	172	le conte Jean	word	1
+1639	64	a	letter	1
+1640	114	l	letter	1
+1641	111	l	letter	1
+1642	81	e	letter	1
+1643	125		null	1
+1644	129		null	1
+1645	39	u	letter	1
+1646	82	e	letter	1
+1647	24	r	letter	1
+1648	29	s	letter	1
+1649	139		null	1
+1650	30	s	letter	1
+1651	31	t	letter	1
+1652	25	r	letter	1
+1653	65	a	letter	1
+1654	26	s	letter	1
+1655	67	b	letter	1
+1656	7	o	letter	1
+1657	39	u	letter	1
+1658	21	r	letter	1
+1659	91	g	letter	1
+1660	141		null	1
+1661	127		null	1
+1662	174	le conte Henry	word	1
+1663	17?		unknown	0
+1664	63	a	letter	1
+1665	150		null	1
+1666	111	l	letter	1
+1667	82	e	letter	1
+1668	40	u	letter	1
+1669	21	r	letter	1
+1670	131		null	1
+1671	23	r	letter	1
+1672	83	e	letter	1
+1673	34	t	letter	1
+1674	10	o	letter	1
+1675	36	u	letter	1
+1676	24	r	letter	1
+1677	124		null	1
+1678	135		null	1
+1679	16	q	letter	1
+1680	37	u	letter	1
+1681	104	i	letter	1
+1682	112	l	letter	1
+1683	56	z	letter	1
+1684	64	a	letter	1
+1685	38	u	letter	1
+1686	23	r	letter	1
+1687	7	o	letter	1
+1688	4	n	letter	1
+1689	35	t	letter	1
+1690	145		null	1
+1691	87	f	letter	1
+1692	64	a	letter	1
+1693	105	i	letter	1
+1694	75	c	letter	1
+1695	34	t	letter	1
+1696	145		null	1
+1697	127		null	1
+1698	80	d	letter	1
+1699	85	e	letter	1
+1700	118	m	letter	1
+1701	84	e	letter	1
+1702	39	u	letter	1
+1703	25	r	letter	1
+1704	85	e	letter	1
+1705	5	n	letter	1
+1706	34	t	letter	1
+1707	31	t	letter	1
+1708	61	a	letter	1
+1709	1	n	letter	1
+1710	32	t	letter	1
+1711	133		null	1
+1712	124		null	1
+1713	25	r	letter	1
+1714	101	i	letter	1
+1715	81	e	letter	1
+1716	1	n	letter	1
+1717	121		null	1
+1718	62	a	letter	1
+1719	37	u	letter	1
+1720	150		null	1
+1721	97	h	letter	1
+1722	63	a	letter	1
+1723	57	z	letter	1
+1724	64	a	letter	1
+1725	23	r	letter	1
+1726	79	d	letter	1
+1727	148		null	1
+1728	114	l	letter	1
+1729	83	e	letter	1
+1730	31	t	letter	1
+1731	35	t	letter	1
+1732	21	r	letter	1
+1733	81	e	letter	1
+1734	28	s	letter	1
+1735	139		null	1
+1736	144		null	1
+1737	83	e	letter	1
+1738	29	s	letter	1
+1739	34	t	letter	1
+1740	24	r	letter	1
+1741	84	e	letter	1
+1742	134		null	1
+1743	30	s	letter	1
+1744	39	u	letter	1
+1745	25	r	letter	1
+1746	11	p	letter	1
+1747	21	r	letter	1
+1748	103	i	letter	1
+1749	5	n	letter	1
+1750	29	s	letter	1
+1751	85	e	letter	1
+1752	26	s	letter	1
+1753	146		null	1
+1754	137		null	1
+1755	100	h	letter	1
+1756	81	e	letter	1
+1757	113	l	letter	1
+1758	105	i	letter	1
+1759	4	n	letter	1
+1760	150		null	1
+1761	12	p	letter	1
+1762	8	o	letter	1
+1763	37	u	letter	1
+1764	22	r	letter	1
+1765	142		null	1
+1766	38	u	letter	1
+1767	9	o	letter	1
+1768	40	u	letter	1
+1769	29	s	letter	1
+1770	129		null	1
+1771	137		null	1
+1772	64	a	letter	1
+1773	77	d	letter	1
+1774	39	u	letter	1
+1775	81	e	letter	1
+1776	22	r	letter	1
+1777	32	t	letter	1
+1778	104	i	letter	1
+1779	24	r	letter	1
+1780	125		null	1
+1781	148		null	1
+1782	15	p	letter	1
+1783	115	l	letter	1
+1784	38	u	letter	1
+1785	28	s	letter	1
+1786	127		null	1
+1787	30	s	letter	1
+1788	85	e	letter	1
+1789	39	u	letter	1
+1790	25	r	letter	1
+1791	84	e	letter	1
+1792	120	m	letter	1
+1793	83	e	letter	1
+1794	4	n	letter	1
+1795	33	t	letter	1
+1796	144		null	1
+1797	2	n	letter	1
+1798	9	o	letter	1
+1799	37	u	letter	1
+1800	27	s	letter	1
+1801	28	s	letter	1
+1802	75	c	letter	1
+1803	65	a	letter	1
+1804	40	u	letter	1
+1805	10	o	letter	1
+1806	105	i	letter	1
+1807	25	r	letter	1
+1808	125		null	1
+1809	135		null	1
+1810	144		null	1
+1811	31	t	letter	1
+1812	9	o	letter	1
+1813	38	u	letter	1
+1814	33	t	letter	1
+1815	83	e	letter	1
+1816	28	s	letter	1
+1817	150		null	1
+1818	127		null	1
+1819	74	c	letter	1
+1820	99	h	letter	1
+1821	7	o	letter	1
+1822	26	s	letter	1
+1823	84	e	letter	1
+1824	29	s	letter	1
+1825	149		null	1
+1826	138		null	1
+1827	70	b	letter	1
+1828	24	r	letter	1
+1829	39	u	letter	1
+1830	104	i	letter	1
+1831	34	t	letter	1
+1832	150		null	1
+1833	129		null	1
+1834	20	q	letter	1
+1835	40	u	letter	1
+1836	85	e	letter	1
+1837	127		null	1
+1838	200	le duc d'Albe	word	1
+1839	27	s	letter	1
+1840	83	e	letter	1
+1841	119	m	letter	1
+1842	84	e	letter	1
+1843	148		null	1
+1844	101	i	letter	1
+1845	71	c	letter	1
+1846	51	y	letter	1
+1847	80	d	letter	1
+1848	82	e	letter	1
+1849	26	s	letter	1
+1850	139		null	1
+1851	89	f	letter	1
+1852	6	o	letter	1
+1853	21	r	letter	1
+1854	73	c	letter	1
+1855	83	e	letter	1
+1856	27	s	letter	1
+1857	130		null	1
+1858	18	q	letter	1
+1859	38	u	letter	1
+1860	104	i	letter	1
+1861	114	l	letter	1
+1862	150		null	1
+1863	118	m	letter	1
+1864	81	e	letter	1
+1865	74	c	letter	1
+1866	32	t	letter	1
+1867	28	s	letter	1
+1868	37	u	letter	1
+1869	30	s	letter	1
+1870	140		null	1
+1871	121		null	1
+1872	137		null	1
+1873	102	i	letter	1
+1874	9	o	letter	1
+1875	105	i	letter	1
+1876	4	n	letter	1
+1877	79	d	letter	1
+1878	24	r	letter	1
+1879	84	e	letter	1
+1880	143		null	1
+1881	73	c	letter	1
+1882	83	e	letter	1
+1883	111	l	letter	1
+1884	113	l	letter	1
+1885	85	e	letter	1
+1886	28	s	letter	1
+1887	129		null	1
+1888	19	q	letter	1
+1889	39	u	letter	1
+1890	105	i	letter	1
+1891	130		null	1
+1892	125		null	1
+1893	115	l	letter	1
+1894	40	u	letter	1
+1895	55	y	letter	1
+1896	136		null	1
+1897	27	s	letter	1
+1898	9	o	letter	1
+1899	5	n	letter	1
+1900	35	t	letter	1
+1901	38	u	letter	1
+1902	81	e	letter	1
+1903	1	n	letter	1
+1904	39	u	letter	1
+1905	82	e	letter	1
+1906	29	s	letter	1
+1907	148		null	1
+1908	126		null	1
+1909	204		unknown	0
+1910	150		null	1
+1911	74	c	letter	1
+1912	24	r	letter	1
+1913	64	a	letter	1
+1914	104	i	letter	1
+1915	77	d	letter	1
+1916	25	r	letter	1
+1917	84	e	letter	1
+1918	125		null	1
+1919	144		null	1
+1920	71	c	letter	1
+1921	81	e	letter	1
+1922	36	u	letter	1
+1923	46	x	letter	1
+1924	150		null	1
+1925	129		null	1
+1926	3	n	letter	1
+1927	9	o	letter	1
+1928	39	u	letter	1
+1929	29	s	letter	1
+1930	122		null	1
+1931	76	d	letter	1
+1932	10	o	letter	1
+1933	104	i	letter	1
+1934	66	b	letter	1
+1935	31	t	letter	1
+1936	142		null	1
+1937	82	e	letter	1
+1938	2	n	letter	1
+1939	72	c	letter	1
+1940	7	o	letter	1
+1941	37	u	letter	1
+1942	23	r	letter	1
+1943	61	a	letter	1
+1944	91	g	letter	1
+1945	82	e	letter	1
+1946	24	r	letter	1
+1947	143		null	1
+1948	135		null	1
+1949	88	f	letter	1
+1950	62	a	letter	1
+1951	102	i	letter	1
+1952	22	r	letter	1
+1953	82	e	letter	1
+1954	1	n	letter	1
+1955	8	o	letter	1
+1956	38	u	letter	1
+1957	29	s	letter	1
+1958	14	p	letter	1
+1959	10	o	letter	1
+1960	39	u	letter	1
+1961	21	r	letter	1
+1962	25	r	letter	1
+1963	6	o	letter	1
+1964	1	n	letter	1
+1965	26	s	letter	1
+1966	147		null	1
+1967	128		null	1
+1968	24	r	letter	1
+1969	84	e	letter	1
+1970	29	s	letter	1
+1971	34	t	letter	1
+1972	83	e	letter	1
+1973	150		null	1
+1974	81	e	letter	1
+1975	4	n	letter	1
+1976	80	d	letter	1
+1977	105	i	letter	1
+1978	85	e	letter	1
+1979	40	u	letter	1
+1980	141		null	1
+1981	87	f	letter	1
+1982	8	o	letter	1
+1983	22	r	letter	1
+1984	72	c	letter	1
+1985	82	e	letter	1
+1986	27	s	letter	1
+1987	128		null	1
+1988	29	s	letter	1
+1989	9	o	letter	1
+1990	4	n	letter	1
+1991	35	t	letter	1
+1992	149		null	1
+1993	127		null	1
+1994	33	t	letter	1
+1995	23	r	letter	1
+1996	7	o	letter	1
+1997	13	p	letter	1
+1998	34	t	letter	1
+1999	32	t	letter	1
+2000	22	r	letter	1
+2001	6	o	letter	1
+2002	12	p	letter	1
+2003	33	t	letter	1
+2004	144		null	1
+2005	125		null	1
+2006	136		null	1
+2007	89	f	letter	1
+2008	10	o	letter	1
+2009	102	i	letter	1
+2010	70	b	letter	1
+2011	113	l	letter	1
+2012	83	e	letter	1
+2013	29	s	letter	1
+2014	150		null	1
+2015	129		null	1
+2016	115	l	letter	1
+2017	65	a	letter	1
+2018	145		null	1
+2019	1	n	letter	1
+2020	82	e	letter	1
+2021	72	c	letter	1
+2022	83	e	letter	1
+2023	26	s	letter	1
+2024	30	s	letter	1
+2025	101	i	letter	1
+2026	37	u	letter	1
+2027	83	e	letter	1
+2028	124		null	1
+2029	148		null	1
+2030	6	o	letter	1
+2031	36	u	letter	1
+2032	150		null	1
+2033	85	e	letter	1
+2034	29	s	letter	1
+2035	31	t	letter	1
+2036	223	Haerlem	word	1
+2037	102	i	letter	1
+2038	114	l	letter	1
+2039	140		null	1
+2040	71	c	letter	1
+2041	9	o	letter	1
+2042	39	u	letter	1
+2043	24	r	letter	1
+2044	34	t	letter	1
+2045	104	i	letter	1
+2046	71	c	letter	1
+2047	54	y	letter	1
+2048	130		null	1
+2049	79	d	letter	1
+2050	105	i	letter	1
+2051	39	u	letter	1
+2052	84	e	letter	1
+2053	25	r	letter	1
+2054	28	s	letter	1
+2055	127		null	1
+2056	69	b	letter	1
+2057	22	r	letter	1
+2058	37	u	letter	1
+2059	103	i	letter	1
+2060	32	t	letter	1
+2061	58	z	letter	1
+2062	149		null	1
+2063	85	e	letter	1
+2064	5	n	letter	1
+2065	84	e	letter	1
+2066	26	s	letter	1
+2067	31	t	letter	1
+2068	122		null	1
+2069	133		null	1
+2070	95	g	letter	1
+2071	84	e	letter	1
+2072	4	n	letter	1
+2073	29	s	letter	1
+2074	150		null	1
+2075	20	q	letter	1
+2076	40	u	letter	1
+2077	105	i	letter	1
+2078	28	s	letter	1
+2079	81	e	letter	1
+2080	122		null	1
+2081	22	r	letter	1
+2082	82	e	letter	1
+2083	27	s	letter	1
+2084	85	e	letter	1
+2085	5	n	letter	1
+2086	35	t	letter	1
+2087	84	e	letter	1
+2088	4	n	letter	1
+2089	34	t	letter	1
+2090	124		null	1
+2091	135		null	1
+2092	61	a	letter	1
+2093	36	u	letter	1
+2094	31	t	letter	1
+2095	21	r	letter	1
+2096	81	e	letter	1
+2097	26	s	letter	1
+2098	133		null	1
+2099	141		null	1
+2100	87	f	letter	1
+2101	23	r	letter	1
+2102	83	e	letter	1
+2103	25	r	letter	1
+2104	85	e	letter	1
+2105	30	s	letter	1
+2106	140		null	1
+2107	82	e	letter	1
+2108	2	n	letter	1
+2109	29	s	letter	1
+2110	9	o	letter	1
+2111	116	m	letter	1
+2112	120	m	letter	1
+2113	84	e	letter	1
+2114	28	s	letter	1
+2115	150		null	1
+2116	39	u	letter	1
+2117	104	i	letter	1
+2118	87	f	letter	1
+2119	37	u	letter	1
+2120	83	e	letter	1
+2121	119	m	letter	1
+2122	81	e	letter	1
+2123	1	n	letter	1
+2124	31	t	letter	1
+2125	135		null	1
+2126	147		null	1
+2127	129		null	1
+2128	34	t	letter	1
+2129	10	o	letter	1
+2130	39	u	letter	1
+2131	75	c	letter	1
+2132	100	h	letter	1
+2133	85	e	letter	1
+2134	60	z	letter	1
+2135	150		null	1
+2136	61	a	letter	1
+2137	40	u	letter	1
+2138	74	c	letter	1
+2139	36	u	letter	1
+2140	82	e	letter	1
+2141	39	u	letter	1
+2142	25	r	letter	1
+2143	121		null	1
+2144	127		null	1
+2145	11	p	letter	1
+2146	61	a	letter	1
+2147	21	r	letter	1
+2148	140		null	1
+2149	5	n	letter	1
+2150	6	o	letter	1
+2151	26	s	letter	1
+2152	31	t	letter	1
+2153	22	r	letter	1
+2154	82	e	letter	1
+2155	127		null	1
+2156	101	i	letter	1
+2157	4	n	letter	1
+2158	78	d	letter	1
+2159	38	u	letter	1
+2160	27	s	letter	1
+2161	34	t	letter	1
+2162	24	r	letter	1
+2163	104	i	letter	1
+2164	84	e	letter	1
+2165	125		null	1
+2166	129		null	1
+2167	147		null	1
+2168	77	d	letter	1
+2169	101	i	letter	1
+2170	112	l	letter	1
+2171	104	i	letter	1
+2172	95	g	letter	1
+2173	85	e	letter	1
+2174	5	n	letter	1
+2175	75	c	letter	1
+2176	84	e	letter	1
+2177	150		null	1
+2178	18	q	letter	1
+2179	38	u	letter	1
+2180	81	e	letter	1
+2181	4	n	letter	1
+2182	9	o	letter	1
+2183	39	u	letter	1
+2184	29	s	letter	1
+2185	148		null	1
+2186	64	a	letter	1
+2187	104	i	letter	1
+2188	10	o	letter	1
+2189	5	n	letter	1
+2190	30	s	letter	1
+2191	125		null	1
+2192	134		null	1
+2193	14	p	letter	1
+2194	82	e	letter	1
+2195	40	u	letter	1
+2196	65	a	letter	1
+2197	39	u	letter	1
+2198	9	o	letter	1
+2199	3	n	letter	1
+2200	30	s	letter	1
+2201	26	s	letter	1
+2202	71	c	letter	1
+2203	81	e	letter	1
+2204	36	u	letter	1
+2205	147		null	1
+2206	128		null	1
+2207	21	r	letter	1
+2208	82	e	letter	1
+2209	117	m	letter	1
+2210	84	e	letter	1
+2211	76	d	letter	1
+2212	105	i	letter	1
+2213	83	e	letter	1
+2214	24	r	letter	1
+2215	149		null	1
+2216	123		null	1
+2217	75	c	letter	1
+2218	8	o	letter	1
+2219	28	s	letter	1
+2220	34	t	letter	1
+2221	85	e	letter	1
+2222	101	i	letter	1
+2223	74	c	letter	1
+2224	53	y	letter	1
+2225	135		null	1
+2226	127		null	1
+2227	6	o	letter	1
+2228	4	n	letter	1
+2229	5	n	letter	1
+2230	9	o	letter	1
+2231	150		null	1
+2232	38	u	letter	1
+2233	29	s	letter	1
+2234	133		null	1
+2235	88	f	letter	1
+2236	64	a	letter	1
+2237	102	i	letter	1
+2238	72	c	letter	1
+2239	31	t	letter	1
+2240	142		null	1
+2241	10	o	letter	1
+2242	37	u	letter	1
+2243	40	u	letter	1
+2244	81	e	letter	1
+2245	21	r	letter	1
+2246	32	t	letter	1
+2247	38	u	letter	1
+2248	23	r	letter	1
+2249	83	e	letter	1
+2250	29	s	letter	1
+2251	148		null	1
+2252	124		null	1
+2253	136		null	1
+2254	80	d	letter	1
+2255	82	e	letter	1
+2256	2	n	letter	1
+2257	32	t	letter	1
+2258	22	r	letter	1
+2259	83	e	letter	1
+2260	12	p	letter	1
+2261	24	r	letter	1
+2262	101	i	letter	1
+2263	1	n	letter	1
+2264	26	s	letter	1
+2265	84	e	letter	1
+2266	30	s	letter	1
+2267	100	h	letter	1
+2268	85	e	letter	1
+2269	111	l	letter	1
+2270	105	i	letter	1
+2271	5	n	letter	1
+2272	150		null	1
+2273	115	l	letter	1
+2274	84	e	letter	1
+2275	150		null	1
+2276	74	c	letter	1
+2277	9	o	letter	1
+2278	4	n	letter	1
+2279	34	t	letter	1
+2280	85	e	letter	1
+2281	36	u	letter	1
+2282	61	a	letter	1
+2283	1	n	letter	1
+2284	76	d	letter	1
+2285	82	e	letter	1
+2286	2	n	letter	1
+2287	67	b	letter	1
+2288	83	e	letter	1
+2289	23	r	letter	1
+2290	91	g	letter	1
+2291	100	h	letter	1
+2292	85	e	letter	1
+2293	150		null	1
+2294	120	m	letter	1
+2295	84	e	letter	1
+2296	119	m	letter	1
+2297	63	a	letter	1
+2298	3	n	letter	1
+2299	77	d	letter	1
+2300	83	e	letter	1
+2301	124		null	1
+2302	135		null	1
+2303	146		null	1
+2304	19	q	letter	1
+2305	39	u	letter	1
+2306	104	i	letter	1
+2307	114	l	letter	1
+2308	134		null	1
+2309	34	t	letter	1
+2310	101	i	letter	1
+2311	81	e	letter	1
+2312	4	n	letter	1
+2313	33	t	letter	1
+2314	150		null	1
+2315	111	l	letter	1
+2316	65	a	letter	1
+2317	28	s	letter	1
+2318	38	u	letter	1
+2319	24	r	letter	1
+2320	13	p	letter	1
+2321	23	r	letter	1
+2322	103	i	letter	1
+2323	3	n	letter	1
+2324	29	s	letter	1
+2325	83	e	letter	1
+2326	143		null	1
+2327	123		null	1
+2328	254	Gruningen	word	1
+2329	33	t	letter	1
+2330	9	o	letter	1
+2331	39	u	letter	1
+2332	34	t	letter	1
+2333	84	e	letter	1
+2334	125		null	1
+2335	61	a	letter	1
+2336	26	s	letter	1
+2337	30	s	letter	1
+2338	81	e	letter	1
+2339	36	u	letter	1
+2340	22	r	letter	1
+2341	83	e	letter	1
+2342	85	e	letter	1
+2343	145		null	1
+2344	21	r	letter	1
+2345	81	e	letter	1
+2346	31	t	letter	1
+2347	101	i	letter	1
+2348	22	r	letter	1
+2349	82	e	letter	1
+2350	24	r	letter	1
+2351	9	o	letter	1
+2352	102	i	letter	1
+2353	32	t	letter	1
+2354	150		null	1
+2355	129		null	1
+2356	221	Hollande	word	1
+2357	69	b	letter	1
+2358	84	e	letter	1
+2359	61	a	letter	1
+2360	36	u	letter	1
+2361	71	c	letter	1
+2362	6	o	letter	1
+2363	38	u	letter	1
+2364	12	p	letter	1
+2365	148		null	1
+2366	127		null	1
+2367	150		null	1
+2368	90	f	letter	1
+2369	10	o	letter	1
+2370	25	r	letter	1
+2371	75	c	letter	1
+2372	85	e	letter	1
+2373	30	s	letter	1
+2374	200	le duc d'Albe	word	1
+2375	114	l	letter	1
+2376	84	e	letter	1
+2377	74	c	letter	1
+2378	64	a	letter	1
+2379	12	p	letter	1
+2380	14	p	letter	1
+2381	104	i	letter	1
+2382	34	t	letter	1
+2383	65	a	letter	1
+2384	105	i	letter	1
+2385	5	n	letter	1
+2386	85	e	letter	1
+2387	146		null	1
+2388	127		null	1
+2389	21	r	letter	1
+2390	36	u	letter	1
+2391	76	d	letter	1
+2392	6	o	letter	1
+2393	111	l	letter	1
+2394	86	f	letter	1
+2395	90	f	letter	1
+2396	140		null	1
+2397	135		null	1
+2398	36	u	letter	1
+2399	61	a	letter	1
+2400	4	n	letter	1
+2401	118	m	letter	1
+2402	101	i	letter	1
+2403	1	n	letter	1
+2404	2	n	letter	1
+2405	82	e	letter	1
+2406	4	n	letter	1
+2407	145		null	1
+2408	136		null	1
+2409	39	u	letter	1
+2410	5	n	letter	1
+2411	65	a	letter	1
+2412	40	u	letter	1
+2413	114	l	letter	1
+2414	34	t	letter	1
+2415	25	r	letter	1
+2416	84	e	letter	1
+2417	127		null	1
+2418	146		null	1
+2419	138		null	1
+2420	26	s	letter	1
+2421	10	o	letter	1
+2422	5	n	letter	1
+2423	35	t	letter	1
+2424	105	i	letter	1
+2425	75	c	letter	1
+2426	55	y	letter	1
+2427	150		null	1
+2428	9	o	letter	1
+2429	89	f	letter	1
+2430	87	f	letter	1
+2431	25	r	letter	1
+2432	84	e	letter	1
+2433	145		null	1
+2434	127		null	1
+2435	77	d	letter	1
+2436	81	e	letter	1
+2437	117	m	letter	1
+2438	84	e	letter	1
+2439	4	n	letter	1
+2440	83	e	letter	1
+2441	23	r	letter	1
+2442	124		null	1
+2443	37	u	letter	1
+2444	103	i	letter	1
+2445	3	n	letter	1
+2446	92	g	letter	1
+2447	33	t	letter	1
+2448	143		null	1
+2449	73	c	letter	1
+2450	6	o	letter	1
+2451	118	m	letter	1
+2452	12	p	letter	1
+2453	61	a	letter	1
+2454	101	i	letter	1
+2455	93	g	letter	1
+2456	4	n	letter	1
+2457	104	i	letter	1
+2458	83	e	letter	1
+2459	29	s	letter	1
+2460	129		null	1
+2461	140		null	1
+2462	336	infanterie	word	1
+2463	65	a	letter	1
+2464	150		null	1
+2465	111	l	letter	1
+2466	81	e	letter	1
+2467	36	u	letter	1
+2468	25	r	letter	1
+2469	27	s	letter	1
+2470	138		null	1
+2471	77	d	letter	1
+2472	83	e	letter	1
+2473	29	s	letter	1
+2474	14	p	letter	1
+2475	85	e	letter	1
+2476	4	n	letter	1
+2477	30	s	letter	1
+2478	130		null	1
+2479	39	u	letter	1
+2480	84	e	letter	1
+2481	25	r	letter	1
+2482	29	s	letter	1
+2483	89	f	letter	1
+2484	25	r	letter	1
+2485	105	i	letter	1
+2486	30	s	letter	1
+2487	85	e	letter	1
+2488	148		null	1
+2489	114	l	letter	1
+2490	85	e	letter	1
+2491	115	l	letter	1
+2492	65	a	letter	1
+2493	39	u	letter	1
+2494	90	f	letter	1
+2495	86	f	letter	1
+2496	91	g	letter	1
+2497	82	e	letter	1
+2498	111	l	letter	1
+2499	34	t	letter	1
+2500	54	y	letter	1
+2501	87	f	letter	1
+2502	81	e	letter	1
+2503	21	r	letter	1
+2504	6	o	letter	1
+2505	5	n	letter	1
+2506	35	t	letter	1
+2507	150		null	1
+2508	129		null	1
+2509	331	guerre	word	1
+2510	95	g	letter	1
+2511	39	u	letter	1
+2512	81	e	letter	1
+2513	23	r	letter	1
+2514	25	r	letter	1
+2515	?0		unknown	0
+2516	101	i	letter	1
+2517	62	a	letter	1
+2518	67	b	letter	1
+2519	114	l	letter	1
+2520	85	e	letter	1
+2521	146		null	1
+2522	132		null	1
+2523	115	l	letter	1
+2524	84	e	letter	1
+2525	4	n	letter	1
+2526	1	n	letter	1
+2527	81	e	letter	1
+2528	116	m	letter	1
+2529	52	y	letter	1
+2530	221	Hollande	word	1
+2531	36	u	letter	1
+2532	83	e	letter	1
+2533	23	r	letter	1
+2534	27	s	letter	1
+2535	147		null	1
+2536	71	c	letter	1
+2537	84	e	letter	1
+2538	75	c	letter	1
+2539	65	a	letter	1
+2540	25	r	letter	1
+2541	35	t	letter	1
+2542	105	i	letter	1
+2543	85	e	letter	1
+2544	24	r	letter	1
+2545	111	l	letter	1
+2546	61	a	letter	1
+2547	125		null	1
+2548	150		null	1
+2549	17	q	letter	1
+2550	36	u	letter	1
+2551	101	i	letter	1
+2552	112	l	letter	1
+2553	57	z	letter	1
+2554	140		null	1
+2555	121		null	1
+2556	26	s	letter	1
+2557	72	c	letter	1
+2558	62	a	letter	1
+2559	37	u	letter	1
+2560	82	e	letter	1
+2561	2	n	letter	1
+2562	32	t	letter	1
+2563	135		null	1
+2564	115	l	letter	1
+2565	81	e	letter	1
+2566	39	u	letter	1
+2567	21	r	letter	1
+2568	27	s	letter	1
+2569	25	r	letter	1
+2570	82	e	letter	1
+2571	31	t	letter	1
+2572	21	r	letter	1
+2573	65	a	letter	1
+2574	105	i	letter	1
+2575	75	c	letter	1
+2576	35	t	letter	1
+2577	85	e	letter	1
+2578	30	s	letter	1
+2579	130		null	1
+2580	122		null	1
+2581	29	s	letter	1
+2582	82	e	letter	1
+2583	37	u	letter	1
+2584	25	r	letter	1
+2585	84	e	letter	1
+2586	26	s	letter	1
+2587	65	a	letter	1
+2588	26	s	letter	1
+2589	30	s	letter	1
+2590	81	e	letter	1
+2591	36	u	letter	1
+2592	21	r	letter	1
+2593	61	a	letter	1
+2594	1	n	letter	1
+2595	71	c	letter	1
+2596	84	e	letter	1
+2597	150		null	1
+2598	127		null	1
+2599	148		null	1
+2600	77	d	letter	1
+2601	37	u	letter	1
+2602	5	n	letter	1
+2603	85	e	letter	1
+2604	312	ville	word	1
+2605	19	q	letter	1
+2606	40	u	letter	1
+2607	82	e	letter	1
+2608	114	l	letter	1
+2609	18	q	letter	1
+2610	39	u	letter	1
+2611	85	e	letter	1
+2612	127		null	1
+2613	89	f	letter	1
+2614	10	o	letter	1
+2615	5	n	letter	1
+2616	79	d	letter	1
+2617	84	e	letter	1
+2618	120	m	letter	1
+2619	83	e	letter	1
+2620	3	n	letter	1
+2621	35	t	letter	1
+2622	146		null	1
+2623	125		null	1
+2624	71	c	letter	1
+2625	9	o	letter	1
+2626	39	u	letter	1
+2627	25	r	letter	1
+2628	105	i	letter	1
+2629	24	r	letter	1
+2630	124		null	1
+2631	147		null	1
+2632	26	s	letter	1
+2633	82	e	letter	1
+2634	38	u	letter	1
+2635	115	l	letter	1
+2636	85	e	letter	1
+2637	119	m	letter	1
+2638	81	e	letter	1
+2639	4	n	letter	1
+2640	35	t	letter	1
+2641	114	l	letter	1
+2642	82	e	letter	1
+2643	311	pays	word	1
+2644	4	n	letter	1
+2645	84	e	letter	1
+2646	150		null	1
+2647	90	f	letter	1
+2648	81	e	letter	1
+2649	21	r	letter	1
+2650	61	a	letter	1
+2651	122		null	1
+2652	14	p	letter	1
+2653	64	a	letter	1
+2654	28	s	letter	1
+2655	71	c	letter	1
+2656	100	h	letter	1
+2657	65	a	letter	1
+2658	5	n	letter	1
+2659	95	g	letter	1
+2660	82	e	letter	1
+2661	22	r	letter	1
+2662	143		null	1
+2663	77	d	letter	1
+2664	85	e	letter	1
+2665	26	s	letter	1
+2666	30	s	letter	1
+2667	84	e	letter	1
+2668	104	i	letter	1
+2669	4	n	letter	1
+2670	125		null	1
+2671	136		null	1
+2672	63	a	letter	1
+2673	39	u	letter	1
+2674	150		null	1
+2675	200	le duc d'Albe	word	1
+2676	62	a	letter	1
+2677	72	c	letter	1
+2678	17	q	letter	1
+2679	37	u	letter	1
+2680	81	e	letter	1
+2681	21	r	letter	1
+2682	25	r	letter	1
+2683	65	a	letter	1
+2684	146		null	1
+2685	127		null	1
+2686	94	g	letter	1
+2687	24	r	letter	1
+2688	64	a	letter	1
+2689	4	n	letter	1
+2690	79	d	letter	1
+2691	82	e	letter	1
+2692	122		null	1
+2693	143		null	1
+2694	117	m	letter	1
+2695	63	a	letter	1
+2696	111	l	letter	1
+2697	36	u	letter	1
+2698	81	e	letter	1
+2699	101	i	letter	1
+2700	112	l	letter	1
+2701	115	l	letter	1
+2702	61	a	letter	1
+2703	1	n	letter	1
+2704	71	c	letter	1
+2705	85	e	letter	1
+2706	141		null	1
+2707	135		null	1
+2708	65	a	letter	1
+2709	40	u	letter	1
+2710	311	pays	word	1
+2711	84	e	letter	1
+2712	34	t	letter	1
+2713	150		null	1
+2714	12	p	letter	1
+2715	62	a	letter	1
+2716	22	r	letter	1
+2717	31	t	letter	1
+2718	10	o	letter	1
+2719	37	u	letter	1
+2720	35	t	letter	1
+2721	142		null	1
+2722	125		null	1
+2723	137		null	1
+2724	150		null	1
+2725	100	h	letter	1
+2726	81	e	letter	1
+2727	111	l	letter	1
+2728	101	i	letter	1
+2729	1	n	letter	1
+2730	141		null	1
+2731	66	b	letter	1
+2732	6	o	letter	1
+2733	2	n	letter	1
+2734	26	s	letter	1
+2735	100	h	letter	1
+2736	7	o	letter	1
+2737	116	m	letter	1
+2738	120	m	letter	1
+2739	82	e	letter	1
+2740	27	s	letter	1
+2741	142		null	1
+2742	128		null	1
+2743	71	c	letter	1
+2744	99	h	letter	1
+2745	8	o	letter	1
+2746	102	i	letter	1
+2747	28	s	letter	1
+2748	103	i	letter	1
+2749	57	z	letter	1
+2750	136		null	1
+2751	67	b	letter	1
+2752	83	e	letter	1
+2753	61	a	letter	1
+2754	36	u	letter	1
+2755	72	c	letter	1
+2756	9	o	letter	1
+2757	38	u	letter	1
+2758	13	p	letter	1
+2759	139		null	1
+2760	148		null	1
+2761	76	d	letter	1
+2762	84	e	letter	1
+2763	74	c	letter	1
+2764	10	o	letter	1
+2765	117	m	letter	1
+2766	119	m	letter	1
+2767	85	e	letter	1
+2768	3	n	letter	1
+2769	77	d	letter	1
+2770	85	e	letter	1
+2771	118	m	letter	1
+2772	81	e	letter	1
+2773	5	n	letter	1
+2774	35	t	letter	1
+2775	135		null	1
+2776	126		null	1
+2777	147		null	1
+2778	91	g	letter	1
+2779	82	e	letter	1
+2780	6	o	letter	1
+2781	21	r	letter	1
+2782	92	g	letter	1
+2783	82	e	letter	1
+2784	29	s	letter	1
+2785	150		null	1
+2786	31	t	letter	1
+2787	6	o	letter	1
+2788	36	u	letter	1
+2789	33	t	letter	1
+2790	140		null	1
+2791	71	c	letter	1
+2792	84	e	letter	1
+2793	16	q	letter	1
+2794	37	u	letter	1
+2795	83	e	letter	1
+2796	101	i	letter	1
+2797	85	e	letter	1
+2798	127		null	1
+2799	138		null	1
+2800	12	p	letter	1
+2801	10	o	letter	1
+2802	39	u	letter	1
+2803	23	r	letter	1
+2804	25	r	letter	1
+2805	62	a	letter	1
+2806	51	y	letter	1
+2807	149		null	1
+2808	61	a	letter	1
+2809	14	p	letter	1
+2810	24	r	letter	1
+2811	84	e	letter	1
+2812	28	s	letter	1
+2813	85	e	letter	1
+2814	4	n	letter	1
+2815	35	t	letter	1
+2816	51	y	letter	1
+2817	82	e	letter	1
+2818	116	m	letter	1
+2819	15	p	letter	1
+2820	81	e	letter	1
+2821	27	s	letter	1
+2822	75	c	letter	1
+2823	98	h	letter	1
+2824	85	e	letter	1
+2825	125		null	1
+2826	64	a	letter	1
+2827	104	i	letter	1
+2828	114	l	letter	1
+2829	111	l	letter	1
+2830	83	e	letter	1
+2831	36	u	letter	1
+2832	24	r	letter	1
+2833	30	s	letter	1
+2834	150		null	1
+2835	118	m	letter	1
+2836	63	a	letter	1
+2837	113	l	letter	1
+2838	61	a	letter	1
+2839	103	i	letter	1
+2840	26	s	letter	1
+2841	81	e	letter	1
+2842	85	e	letter	1
+2843	116	m	letter	1
+2844	85	e	letter	1
+2845	5	n	letter	1
+2846	35	t	letter	1
+2847	146		null	1
+2848	127		null	1
+2849	111	l	letter	1
+2850	84	e	letter	1
+2851	65	a	letter	1
+2852	39	u	letter	1
+2853	61	a	letter	1
+2854	1	n	letter	1
+2855	31	t	letter	1
+2856	114	l	letter	1
+2857	100	h	letter	1
+2858	54	y	letter	1
+2859	38	u	letter	1
+2860	84	e	letter	1
+2861	24	r	letter	1
+2862	124		null	1
+2863	149		null	1
+2864	12	p	letter	1
+2865	101	i	letter	1
+2866	81	e	letter	1
+2867	21	r	letter	1
+2868	25	r	letter	1
+2869	82	e	letter	1
+2870	150		null	1
+2871	31	t	letter	1
+2872	36	u	letter	1
+2873	22	r	letter	1
+2874	17	q	letter	1
+2875	37	u	letter	1
+2876	83	e	letter	1
+2877	63	a	letter	1
+2878	39	u	letter	1
+2879	148		null	1
+2880	1	n	letter	1
+2881	84	e	letter	1
+2882	26	s	letter	1
+2883	6	o	letter	1
+2884	104	i	letter	1
+2885	34	t	letter	1
+2886	14	p	letter	1
+2887	64	a	letter	1
+2888	29	s	letter	1
+2889	70	b	letter	1
+2890	105	i	letter	1
+2891	85	e	letter	1
+2892	5	n	letter	1
+2893	150		null	1
+2894	129		null	1
+2895	81	e	letter	1
+2896	46	x	letter	1
+2897	12	p	letter	1
+2898	82	e	letter	1
+2899	22	r	letter	1
+2900	102	i	letter	1
+2901	117	m	letter	1
+2902	83	e	letter	1
+2903	3	n	letter	1
+2904	33	t	letter	1
+2905	84	e	letter	1
+2906	147		null	1
+2907	85	e	letter	1
+2908	5	n	letter	1
+2909	111	l	letter	1
+2910	61	a	letter	1
+2911	21	r	letter	1
+2912	71	c	letter	1
+2913	96	h	letter	1
+2914	101	i	letter	1
+2915	31	t	letter	1
+2916	81	e	letter	1
+2917	72	c	letter	1
+2918	32	t	letter	1
+2919	37	u	letter	1
+2920	23	r	letter	1
+2921	84	e	letter	1
+2922	145		null	1
+2923	68	b	letter	1
+2924	8	o	letter	1
+2925	4	n	letter	1
+2926	140		null	1
+2927	104	i	letter	1
+2928	37	u	letter	1
+2929	92	g	letter	1
+2930	82	e	letter	1
+2931	118	m	letter	1
+2932	83	e	letter	1
+2933	3	n	letter	1
+2934	34	t	letter	1
+2935	134		null	1
+2936	61	a	letter	1
+2937	36	u	letter	1
+2938	150		null	1
+2939	87	f	letter	1
+2940	64	a	letter	1
+2941	104	i	letter	1
+2942	74	c	letter	1
+2943	34	t	letter	1
+2944	77	d	letter	1
+2945	85	e	letter	1
+2946	30	s	letter	1
+2947	149		null	1
+2948	87	f	letter	1
+2949	10	o	letter	1
+2950	21	r	letter	1
+2951	32	t	letter	1
+2952	102	i	letter	1
+2953	88	f	letter	1
+2954	103	i	letter	1
+2955	73	c	letter	1
+2956	63	a	letter	1
+2957	34	t	letter	1
+2958	104	i	letter	1
+2959	9	o	letter	1
+2960	5	n	letter	1
+2961	29	s	letter	1
+2962	129		null	1
+2963	138		null	1
+2964	24	r	letter	1
+2965	84	e	letter	1
+2966	26	s	letter	1
+2967	6	o	letter	1
+2968	111	l	letter	1
+2969	36	u	letter	1
+2970	82	e	letter	1
+2971	27	s	letter	1
+2972	142		null	1
+2973	123		null	1
+2974	84	e	letter	1
+2975	34	t	letter	1
+2976	77	d	letter	1
+2977	85	e	letter	1
+2978	27	s	letter	1
+2979	30	s	letter	1
+2980	101	i	letter	1
+2981	5	n	letter	1
+2982	82	e	letter	1
+2983	81	e	letter	1
+2984	29	s	letter	1
+2985	148		null	1
+2986	137		null	1
+2987	78	d	letter	1
+2988	81	e	letter	1
+2989	28	s	letter	1
+2990	100	h	letter	1
+2991	9	o	letter	1
+2992	116	m	letter	1
+2993	120	m	letter	1
+2994	82	e	letter	1
+2995	29	s	letter	1
+2996	138		null	1
+2997	127		null	1
+2998	12	p	letter	1
+2999	61	a	letter	1
+3000	21	r	letter	1
+3001	77	d	letter	1
+3002	84	e	letter	1
+3003	111	l	letter	1
+3004	64	a	letter	1
+3005	124		null	1
+3006	71	c	letter	1
+3007	6	o	letter	1
+3008	5	n	letter	1
+3009	78	d	letter	1
+3010	38	u	letter	1
+3011	104	i	letter	1
+3012	24	r	letter	1
+3013	84	e	letter	1
+3014	124		null	1
+3015	135		null	1
+3016	114	l	letter	1
+3017	85	e	letter	1
+3018	28	s	letter	1
+3019	10	o	letter	1
+3020	81	e	letter	1
+3021	37	u	letter	1
+3022	40	u	letter	1
+3023	24	r	letter	1
+3024	85	e	letter	1
+3025	29	s	letter	1
+3026	21	r	letter	1
+3027	81	e	letter	1
+3028	71	c	letter	1
+3029	6	o	letter	1
+3030	36	u	letter	1
+3031	39	u	letter	1
+3032	22	r	letter	1
+3033	82	e	letter	1
+3034	25	r	letter	1
+3035	79	d	letter	1
+3036	64	a	letter	1
+3037	38	u	letter	1
+3038	34	t	letter	1
+3039	25	r	letter	1
+3040	85	e	letter	1
+3041	29	s	letter	1
+3042	139		null	1
+3043	150		null	1
+3044	15	p	letter	1
+3045	61	a	letter	1
+3046	25	r	letter	1
+3047	100	h	letter	1
+3048	81	e	letter	1
+3049	115	l	letter	1
+3050	105	i	letter	1
+3051	4	n	letter	1
+3052	125		null	1
+3053	142		null	1
+3054	121		null	1
+3055	132		null	1
+3056	86	f	letter	1
+3057	7	o	letter	1
+3058	21	r	letter	1
+3059	31	t	letter	1
+3060	81	e	letter	1
+3061	1	n	letter	1
+3062	12	p	letter	1
+3063	82	e	letter	1
+3064	101	i	letter	1
+3065	2	n	letter	1
+3066	83	e	letter	1
+3067	11	p	letter	1
+3068	6	o	letter	1
+3069	36	u	letter	1
+3070	22	r	letter	1
+3071	112	l	letter	1
+3072	84	e	letter	1
+3073	111	l	letter	1
+3074	8	o	letter	1
+3075	91	g	letter	1
+3076	102	i	letter	1
+3077	81	e	letter	1
+3078	26	s	letter	1
+3079	15	p	letter	1
+3080	9	o	letter	1
+3081	37	u	letter	1
+3082	23	r	letter	1
+3083	76	d	letter	1
+3084	85	e	letter	1
+3085	116	m	letter	1
+3086	61	a	letter	1
+3087	103	i	letter	1
+3088	3	n	letter	1
+3089	71	c	letter	1
+3090	62	a	letter	1
+3091	24	r	letter	1
+3092	10	o	letter	1
+3093	5	n	letter	1
+3094	122		null	1
+3095	4	n	letter	1
+3096	9	o	letter	1
+3097	40	u	letter	1
+3098	39	u	letter	1
+3099	131		null	1
+3100	142		null	1
+3101	77	d	letter	1
+3102	104	i	letter	1
+3103	72	c	letter	1
+3104	32	t	letter	1
+3105	16	q	letter	1
+3106	37	u	letter	1
+3107	83	e	letter	1
+3108	13	p	letter	1
+3109	63	a	letter	1
+3110	25	r	letter	1
+3111	79	d	letter	1
+3112	84	e	letter	1
+3113	113	l	letter	1
+3114	64	a	letter	1
+3115	112	l	letter	1
+3116	82	e	letter	1
+3117	27	s	letter	1
+3118	313	village	word	1
+3119	26	s	letter	1
+3120	7	o	letter	1
+3121	2	n	letter	1
+3122	31	t	letter	1
+3123	120	m	letter	1
+3124	64	a	letter	1
+3125	113	l	letter	1
+3126	115	l	letter	1
+3127	8	o	letter	1
+3128	92	g	letter	1
+3129	65	a	letter	1
+3130	66	b	letter	1
+3131	111	l	letter	1
+3132	82	e	letter	1
+3133	2	n	letter	1
+3134	6	o	letter	1
+3135	118	m	letter	1
+3136	81	e	letter	1
+3137	120	m	letter	1
+3138	82	e	letter	1
+3139	3	n	letter	1
+3140	32	t	letter	1
+3141	12	p	letter	1
+3142	7	o	letter	1
+3143	36	u	letter	1
+3144	22	r	letter	1
+3145	111	l	letter	1
+3146	62	a	letter	1
+3147	335	cavallerie	word	1
+3148	71	c	letter	1
+3149	81	e	letter	1
+3150	13	p	letter	1
+3151	82	e	letter	1
+3152	3	n	letter	1
+3153	77	d	letter	1
+3154	62	a	letter	1
+3155	4	n	letter	1
+3156	33	t	letter	1
+3157	5	n	letter	1
+3158	6	o	letter	1
+3159	36	u	letter	1
+3160	26	s	letter	1
+3161	51	y	letter	1
+3162	61	a	letter	1
+3163	40	u	letter	1
+3164	101	i	letter	1
+3165	27	s	letter	1
+3166	82	e	letter	1
+3167	21	r	letter	1
+3168	7	o	letter	1
+3169	4	n	letter	1
+3170	27	s	letter	1
+3171	14	p	letter	1
+3172	112	l	letter	1
+3173	38	u	letter	1
+3174	27	s	letter	1
+3175	32	t	letter	1
+3176	7	o	letter	1
+3177	28	s	letter	1
+3178	33	t	letter	1
+3179	77	d	letter	1
+3180	81	e	letter	1
+3181	111	l	letter	1
+3182	6	o	letter	1
+3183	92	g	letter	1
+3184	82	e	letter	1
+3185	21	r	letter	1
+3186	11	p	letter	1
+3187	61	a	letter	1
+3188	22	r	letter	1
+3189	79	d	letter	1
+3190	84	e	letter	1
+3191	72	c	letter	1
+3192	62	a	letter	1
+3193	28	s	letter	1
+3194	36	u	letter	1
+3195	22	r	letter	1
+3196	112	l	letter	1
+3197	81	e	letter	1
+3198	313	village	word	1
+3199	76	d	letter	1
+3200	84	e	letter	1
+3201	77	d	letter	1
+3202	36	u	letter	1
+3203	72	c	letter	1
+3204	78	d	letter	1
+3205	81	e	letter	1
+3206	73	c	letter	1
+3207	112	l	letter	1
+3208	82	e	letter	1
+3209	1?		unknown	0
+3210	40	u	letter	1
+3211	81	e	letter	1
+3212	28	s	letter	1
+3213	2	n	letter	1
+3214	6	o	letter	1
+3215	117	m	letter	1
+3216	116	m	letter	1
+3217	81	e	letter	1
+3218	120	m	letter	1
+3219	40	u	letter	1
+3220	75	c	letter	1
+3221	61	a	letter	1
+3222	2	n	letter	1
+3223	31	t	letter	1
+3224	62	a	letter	1
+3225	3	n	letter	1
+3226	77	d	letter	1
+3227	63	a	letter	1
+3228	4	n	letter	1
+3229	31	t	letter	1
+3230	121		null	1
+3231	132		null	1
+3232	39	u	letter	1
+3233	7	o	letter	1
+3234	26	s	letter	1
+3235	31	t	letter	1
+3236	21	r	letter	1
+3237	81	e	letter	1
+3238	61	a	letter	1
+3239	77	d	letter	1
+3240	40	u	letter	1
+3241	102	i	letter	1
+3242	27	s	letter	1
+3243	6	o	letter	1
+3244	2	n	letter	1
+3245	116	m	letter	1
+3246	62	a	letter	1
+3247	65	a	letter	1
+3248	76	d	letter	1
+3249	36	u	letter	1
+3250	81	e	letter	1
+3251	21	r	letter	1
+3252	31	t	letter	1
+3253	1?		unknown	0
+3254	78	d	letter	1
+3255	81	e	letter	1
+3256	12	p	letter	1
+3257	40	u	letter	1
+3258	102	i	letter	1
+3259	21	r	letter	1
+3260	16	q	letter	1
+3261	36	u	letter	1
+3262	82	e	letter	1
+3263	2	n	letter	1
+3264	7	o	letter	1
+3265	31	t	letter	1
+3266	28	s	letter	1
+3267	12	p	letter	1
+3268	8	o	letter	1
+3269	39	u	letter	1
+3270	111	l	letter	1
+3271	21	r	letter	1
+3272	102	i	letter	1
+3273	6	o	letter	1
+3274	2	n	letter	1
+3275	??		unknown	0
+3276	114	l	letter	1
+3277	9	o	letter	1
+3278	92	g	letter	1
+3279	81	e	letter	1
+3280	21	r	letter	1
+3281	76	d	letter	1
+3282	81	e	letter	1
+3283	118	m	letter	1
+3284	61	a	letter	1
+3285	103	i	letter	1
+3286	2	n	letter	1
+3287	6	o	letter	1
+3288	67	b	letter	1
+3289	82	e	letter	1
+3290	21	r	letter	1
+3291	81	e	letter	1
+3292	31	t	letter	1
+3293	3	n	letter	1
+3294	101	i	letter	1
+3295	78	d	letter	1
+3296	81	e	letter	1
+3297	21	r	letter	1
+3298	61	a	letter	1
+3299	26	s	letter	1
+3300	30	s	letter	1
+3301	85	e	letter	1
+3302	112	l	letter	1
+3303	31	t	letter	1
+3304	77	d	letter	1
+3305	81	e	letter	1
+3306	116	m	letter	1
+3307	62	a	letter	1
+3308	102	i	letter	1
+3309	3	n	letter	1
+3310	111	l	letter	1
+3311	81	e	letter	1
+3312	16	q	letter	1
+3313	37	u	letter	1
+3314	81	e	letter	1
+3315	114	l	letter	1
+3316	26	s	letter	1
+3317	81	e	letter	1
+3318	21	r	letter	1
+3319	61	a	letter	1
+3320	115	l	letter	1
+3321	82	e	letter	1
+3322	120	m	letter	1
+3323	85	e	letter	1
+3324	111	l	letter	1
+3325	115	l	letter	1
+3326	101	i	letter	1
+3327	81	e	letter	1
+3328	36	u	letter	1
+3329	21	r	letter	1
+3330	121		null	1
+3331	132		null	1
+3332	142		null	1
+3333	149		null	1
+3334	121		null	1

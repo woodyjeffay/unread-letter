@@ -1,0 +1,42 @@
+{
+ "id": "haga1632_it",
+ "title": "Cornelis Haga (Constantinople) to Ludwig Camerarius, two letters (nos. 350 and 352)",
+ "date": "1638",
+ "sender": "Cornelis Haga, Dutch ambassador at Constantinople",
+ "recipient": "Ludwig Camerarius",
+ "language": "it",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 1434,
+ "n_letter_tokens": 1402,
+ "n_distinct_tokens": 84,
+ "n_sure": 1430,
+ "kinds": {
+  "letter": 1402,
+  "syllable": 0,
+  "word": 29,
+  "null": 3,
+  "unknown": 0
+ },
+ "provenance": "George Lasry's published letter table for this cipher family (rusdorff1625), checked and extended (signs, name codes, nulls, three corrected values) from the decipherments and glosses of the time in the same volume, Clm 10369. Both letters were deciphered in full at the time by Camerarius's decipherer (views 855 and 861); the key, frozen before comparison, gave 181 of 203 words of no. 350 and 328 of 331 letters of no. 352.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/haga1632/transcription_350.txt",
+  "targets/haga1632/transcription_352.txt",
+  "targets/haga1632/decryption_350.txt",
+  "targets/haga1632/decryption_352.txt",
+  "targets/haga1632/key.tsv",
+  "targets/haga1632/signs.md",
+  "targets/haga1632/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://www.digitale-sammlungen.de (MDZ bsb00116426, views 853-863)",
+ "agreement": 0.9972,
+ "agreement_counts": {
+  "tokens_compared": 1431,
+  "tokens_matching": 1427,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "Bayerische Staatsbibliothek Clm 10369 (Collectio Camerariana 19). Numbers 16-87 are letters (about three homophones, 24 apart), Greek-looking signs are further homophones, 2-15 and 88-99 nulls, three-digit numbers name codes (kind word, value the base form). Clear words stand among the cipher: each clear run is a '|' line. Repo shape tokens q, X, H, c, v were renamed S1..S5 because their names equal their values. Raised endings over codes (638^m) dropped. The clerk's word strokes '|' (mainly no. 316) are kept in ct_words.txt. Tokens marked '?' in the transcription have sure=0. Transcription by two AI readers from black-and-white film images; no person checked it. No. 351 (a duplicate of no. 350) is left out so that no text is repeated. Shares its key with case haga1632_la."
+}

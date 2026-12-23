@@ -1,0 +1,40 @@
+{
+ "id": "dumas1777",
+ "title": "C. W. F. Dumas (The Hague) to the Committee of Secret Correspondence / Congress, five letters in his key-text cipher",
+ "date": "30 Apr 1776 - 14 Jun 1778",
+ "sender": "Charles-Guillaume-Frédéric Dumas",
+ "recipient": "Committee of Secret Correspondence (later Committee for Foreign Affairs), Continental Congress",
+ "language": "fr",
+ "system": "homophonic",
+ "n_tokens": 3318,
+ "n_letter_tokens": 3164,
+ "n_distinct_tokens": 676,
+ "n_sure": 3310,
+ "kinds": {
+  "letter": 3164,
+  "syllable": 0,
+  "word": 16,
+  "null": 137,
+  "unknown": 1
+ },
+ "provenance": "Dumas's own key and counting rule, set out in his letter of 30 April 1776 (each number 1-682 is a character position in 13 printed lines of his 1775 Vattel preface); most passages also carry the Committee decipherer's interlined letters of 1776-1779.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/dumas1777/transcriptions/reconciled/1776-04-30.txt",
+  "targets/dumas1777/transcriptions/reconciled/1776-05-14.txt",
+  "targets/dumas1777/transcriptions/reconciled/1777-11-28.txt",
+  "targets/dumas1777/transcriptions/reconciled/1778-02-24.txt",
+  "targets/dumas1777/transcriptions/reconciled/1778-06-14.txt",
+  "targets/dumas1777/key/key_positions.json",
+  "targets/dumas1777/key/KEY.md",
+  "targets/dumas1777/key/keytext_1775.txt",
+  "targets/dumas1777/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "NARA, Papers of the Continental Congress item 93 vol. 1 (catalog 502964761); M332 roll 2 (464815090)",
+ "agreement": null,
+ "relabelled_tokens": false,
+ "notes": "Extremely homophonic: up to 682 numbers, e alone has 129. Accents dropped; k and w do not occur in the key text (Dumas used c and v/vv). Numbers pointing at punctuation of the key text (hyphen used as dash or abbreviation mark, comma, full stop, apostrophe, '*', '?') are given kind null; '&' is kind word 'et'. '#' (lost number) became LOST; numbers the repo marks 'N*' (kept as written, emended in the reading: writer's slips) are sure=0. Plain words inside runs replaced by '|'. Mostly French; the cipher runs here were chosen from the French letters. The 30 April 1776 letter opens with low numbers in near-sequence (Dumas's own demonstration of the system).",
+ "agreement_reason": "The key is a fixed position table (key_positions.json) and the repo has no line-aligned mechanical decryption for these files; the gold is that table applied directly."
+}

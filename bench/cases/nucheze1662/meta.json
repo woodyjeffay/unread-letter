@@ -1,0 +1,39 @@
+{
+ "id": "nucheze1662",
+ "title": "Commandeur François de Nuchèze to Jean-Baptiste Colbert: two memoirs (Alboran; questions to the Grand Master of Malta)",
+ "date": "April-June 1662",
+ "sender": "François de Nuchèze",
+ "recipient": "Jean-Baptiste Colbert",
+ "language": "fr",
+ "system": "simple",
+ "n_tokens": 1167,
+ "n_letter_tokens": 1163,
+ "n_distinct_tokens": 23,
+ "n_sure": 1160,
+ "kinds": {
+  "letter": 1163,
+  "syllable": 0,
+  "word": 0,
+  "null": 4,
+  "unknown": 0
+ },
+ "provenance": "Key read from the clerk's interlinear decipherment of 1662 of another memoir in the same cipher (BnF Mélanges de Colbert 109 ff. 559r-561r), agreeing with the clerk's letters under the letter of 23 April 1662; the two memoirs here have no decipherment of their own.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/nucheze1662/transcription.txt",
+  "targets/nucheze1662/key.tsv",
+  "targets/nucheze1662/decryption.txt",
+  "targets/nucheze1662/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://gallica.bnf.fr/ark:/12148/btv1b10035507b ; https://gallica.bnf.fr/ark:/12148/btv1b10035493w",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 1163,
+  "tokens_matching": 1163,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "Numbers 1-44 for letters (4 = i/j, 34 = u/v, given as i and u), 59 a null. The repo's supplied word divisions ' / ', line-end hyphens and paragraph marks were dropped; quoted clear text replaced by '|' lines; the writer divides no words. sure=0 on the seven numbers NOTES.md lists as transcription doubts (several are writer's slips: aurouest, cas, couillage, dhnmmes). Code names written in clear (manteaux, Sanson...) are in the dropped clear text."
+}

@@ -1,0 +1,47 @@
+{
+ "id": "ewsum1535",
+ "title": "A letter and a note in Johan van Ewsum's register (truce of the Sticht cities; payment of soldiers)",
+ "date": "undated, probably c. 1535",
+ "sender": "unnamed writer (note B signed 'Hendricus')",
+ "recipient": "Johan van Ewsum; note B to 'Heer Drost'",
+ "language": "nds",
+ "system": "simple",
+ "n_tokens": 639,
+ "n_letter_tokens": 628,
+ "n_distinct_tokens": 24,
+ "n_sure": 628,
+ "kinds": {
+  "letter": 628,
+  "syllable": 0,
+  "word": 0,
+  "null": 9,
+  "unknown": 2
+ },
+ "provenance": "The writer's own key, written at the head of the same page (clear letter above each sign), with his clear note that the venus sign is a null.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/ewsum1535/transcription_ewsum.txt",
+  "targets/ewsum1535/key.tsv",
+  "targets/ewsum1535/decryption_ewsum.txt",
+  "targets/ewsum1535/reading_ewsum.md",
+  "targets/ewsum1535/SIGN_CONVENTIONS.md",
+  "targets/ewsum1535/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "Groninger Archieven 696 (Familie van Ewsum) inv. 595, scan 193 (no image kept)",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 628,
+  "tokens_matching": 628,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": true,
+ "notes": "Low Saxon / eastern Middle Dutch (ISO 639 'nds'; ISO 639-1 has no code). 22 letter signs and one null, shape codes from the repo. The writer divides words: ct_words.txt gives the same tokens with his word gaps as ' / '; ct.txt has no divisions. The writer's carry-over marks (/, //), commas, colons and dashes, and the struck groups [del:...] are dropped; the superscript group in R10 is kept in line. Repo '?' (blotted sign) became UNREAD, kind unknown. This case is short (about 600 signs). Token names were relabelled to neutral s01, s02 ... (order of first appearance) because the repo names encode the values; token_map.tsv gives the repo name.",
+ "reading_agreement": {
+  "fraction": 0.9857,
+  "tokens_compared": 628,
+  "tokens_matching": 619,
+  "method": "key output vs the repo's edited reading (letters the reading marks as not given by the key removed); non-matching tokens set sure=0"
+ }
+}

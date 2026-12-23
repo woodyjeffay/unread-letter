@@ -1,0 +1,34 @@
+token	value	kind
+s01	s	letter
+s02	o	letter
+s03	w	letter
+s04	u	letter
+s05	l	letter
+s06	t	letter
+s07	i	letter
+s08	ch	letter
+s09	d	letter
+s10	e	letter
+s11		null
+s12	r	letter
+s13	a	letter
+s14	n	letter
+s15	g	letter
+s16		null
+s17	m	letter
+s18	h	letter
+s19		unknown
+s20		null
+s21	f	letter
+s22	z	letter
+s23	sch	letter
+s24	b	letter
+s25	st	letter
+s26	k	letter
+s27	c	letter
+s28	sp	letter
+s29	k	letter
+s30		null
+s31		null
+s32		unknown
+s33	g	letter

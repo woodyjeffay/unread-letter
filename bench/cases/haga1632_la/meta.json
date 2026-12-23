@@ -1,0 +1,42 @@
+{
+ "id": "haga1632_la",
+ "title": "Cornelis Haga (Constantinople) to Ludwig Camerarius, two Latin letters (nos. 316 and 307)",
+ "date": "1 Apr 1632 and 3 Sep 1633",
+ "sender": "Cornelis Haga, Dutch ambassador at Constantinople",
+ "recipient": "Ludwig Camerarius",
+ "language": "la",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 624,
+ "n_letter_tokens": 498,
+ "n_distinct_tokens": 106,
+ "n_sure": 610,
+ "kinds": {
+  "letter": 498,
+  "syllable": 0,
+  "word": 19,
+  "null": 107,
+  "unknown": 0
+ },
+ "provenance": "George Lasry's published letter table for this cipher family (rusdorff1625), checked and extended (signs, name codes, nulls, three corrected values) from the decipherments and glosses of the time in the same volume, Clm 10369. These two Latin letters have no written-out decipherment of their own (eight words of no. 316 are glossed at the time); the gold is the period-derived key applied to them, so it is weaker than for haga1632_it.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/haga1632/transcription_316.txt",
+  "targets/haga1632/transcription_307.txt",
+  "targets/haga1632/decryption_316.txt",
+  "targets/haga1632/decryption_307.txt",
+  "targets/haga1632/key.tsv",
+  "targets/haga1632/signs.md",
+  "targets/haga1632/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://www.digitale-sammlungen.de (MDZ bsb00116426, views 689-690, 721-724)",
+ "agreement": 0.9749,
+ "agreement_counts": {
+  "tokens_compared": 517,
+  "tokens_matching": 504,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "Bayerische Staatsbibliothek Clm 10369 (Collectio Camerariana 19). Numbers 16-87 are letters (about three homophones, 24 apart), Greek-looking signs are further homophones, 2-15 and 88-99 nulls, three-digit numbers name codes (kind word, value the base form). Clear words stand among the cipher: each clear run is a '|' line. Repo shape tokens q, X, H, c, v were renamed S1..S5 because their names equal their values. Raised endings over codes (638^m) dropped. The clerk's word strokes '|' (mainly no. 316) are kept in ct_words.txt. Tokens marked '?' in the transcription have sure=0. Transcription by two AI readers from black-and-white film images; no person checked it. No. 307 is a duplicate copy with eight doubtful signs and four writer's slips (repo NOTES.md). Shares its key with case haga1632_it."
+}

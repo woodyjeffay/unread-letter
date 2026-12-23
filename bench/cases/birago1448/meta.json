@@ -1,0 +1,40 @@
+{
+ "id": "birago1448",
+ "title": "Andrea da Birago (Pavia) to Francesco Sforza",
+ "date": "28 Feb 1448",
+ "sender": "Andrea da Birago",
+ "recipient": "Francesco Sforza",
+ "language": "it",
+ "system": "simple",
+ "n_tokens": 513,
+ "n_letter_tokens": 504,
+ "n_distinct_tokens": 22,
+ "n_sure": 511,
+ "kinds": {
+  "letter": 504,
+  "syllable": 0,
+  "word": 9,
+  "null": 0,
+  "unknown": 0
+ },
+ "provenance": "Birago's own key sheet in the Milan archive (ASMi Carteggio Sforzesco cart. 1597 no. 16, DECODE R5316), checked word by word against the writer's clear duplicate of the same letter mounted above the cipher (BnF italien 1585 f. 32).",
+ "ledger_section": "deciph",
+ "source_paths": [
+  "targets/birago1448/texts/f33_cipher.txt",
+  "targets/birago1448/texts/f33_decryption.txt",
+  "targets/birago1448/texts/f32_clear.txt",
+  "targets/birago1448/key_R5316.tsv",
+  "targets/birago1448/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://gallica.bnf.fr (BnF italien 1585, f. 33)",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 513,
+  "tokens_matching": 513,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": true,
+ "notes": "One sign per letter (21 letters) plus a sign for et and a code sign for Francesco Piccinino (kind word). The repo writes each sign as its key letter; tokens were relabelled. The scribe's word gaps ('|' in the repo, often small) are kept in ct_words.txt. Clear salutation, date and signature dropped. Signs marked '?' in the repo (two) are sure=0. Short case (about 510 tokens). Token names were relabelled to neutral s01, s02 ... (order of first appearance) because the repo names encode the values; token_map.tsv gives the repo name."
+}

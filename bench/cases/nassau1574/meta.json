@@ -1,0 +1,43 @@
+{
+ "id": "nassau1574",
+ "title": "Louis of Nassau to William of Orange, three letters in number cipher (WVO 4610, 4611, 4616)",
+ "date": "3 Jun 1573 - 12 Apr 1574",
+ "sender": "Louis of Nassau",
+ "recipient": "William of Orange",
+ "language": "fr",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 3335,
+ "n_letter_tokens": 2705,
+ "n_distinct_tokens": 174,
+ "n_sure": 3318,
+ "kinds": {
+  "letter": 2705,
+  "syllable": 0,
+  "word": 43,
+  "null": 572,
+  "unknown": 15
+ },
+ "provenance": "The brothers' number key rebuilt from other letters of theirs deciphered at the time (glosses in WVO 4497 and siblings, Koninklijk Huisarchief); 184 of 202 key values rest on those glosses, the rest on context or Groen van Prinsterer's print.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/nassau1574/transcription_4610.txt",
+  "targets/nassau1574/transcription_4611.txt",
+  "targets/nassau1574/transcription_4616.txt",
+  "targets/nassau1574/key.tsv",
+  "targets/nassau1574/decryption_4610.txt",
+  "targets/nassau1574/decryption_4611.txt",
+  "targets/nassau1574/decryption_4616.txt",
+  "targets/nassau1574/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": null,
+ "agreement": 0.9975,
+ "agreement_counts": {
+  "tokens_compared": 2748,
+  "tokens_matching": 2741,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "The Hague, Koninklijk Huisarchief A 11/XIV D/13a. Numbers 1-120 give letters in blocks of five consecutive numbers per letter (a strong structural regularity), 121-150 nulls, 151 and up names and words (kind word). Clear French between cipher runs replaced by '|' lines. Damaged or lost numbers keep the repo's '?' form (e.g. '1?', '??') and are kind unknown. Codes with certainty 'probable' (170, 175, 184) are sure=0; codes 204 and 205 have no value. Letters 4610, 4611, 4616 are separated by '|'."
+}

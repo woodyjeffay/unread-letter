@@ -1,0 +1,625 @@
+i	token	value	kind	sure
+0	88		null	1
+1	11		null	1
+2	15		null	1
+3	23	u	letter	1
+4	19	t	letter	1
+5	203	Caesar	word	1
+6	12		null	1
+7	36	f	letter	1
+8	32	e	letter	1
+9	58	r	letter	1
+10	13		null	1
+11	28	d	letter	1
+12	49	i	letter	1
+13	18	n	letter	1
+14	ρ	a	letter	1
+15	42	n	letter	1
+16	14		null	1
+17	52	d	letter	1
+18	23	u	letter	1
+19	37	m	letter	1
+20	30	q	letter	1
+21	23	u	letter	1
+22	25	i	letter	1
+23	15		null	1
+24	66	n	letter	1
+25	47	u	letter	1
+26	33	l	letter	1
+27	57	l	letter	1
+28	16	a	letter	1
+29	49	i	letter	1
+30	71	u	letter	1
+31	82	r	letter	1
+32	α	i	letter	1
+33	62	s	letter	1
+34	12		null	1
+35	25	i	letter	1
+36	μ	u	letter	1
+37	82	r	letter	1
+38	40	a	letter	1
+39	66	n	letter	1
+40	52	d	letter	1
+41	73	i	letter	1
+42	21	h	letter	1
+43	15		null	1
+44	64	a	letter	1
+45	20	b	letter	1
+46	25	i	letter	1
+47	19	t	letter	1
+48	ρ	a	letter	1
+49	13		null	1
+50	34	r	letter	1
+51	40	a	letter	1
+52	43	t	letter	1
+53	49	i	letter	1
+54	22	o	letter	1
+55	ε	n	letter	1
+56	80	e	letter	1
+57	13		null	1
+58	46	o	letter	1
+59	61	m	letter	1
+60	66	n	letter	1
+61	73	i	letter	1
+62	16	a	letter	1
+63	12		null	1
+64	25	i	letter	1
+65	δ	m	letter	1
+66	26	p	letter	1
+67	32	e	letter	1
+68	34	r	letter	1
+69	49	i	letter	1
+70	73	i	letter	1
+71	11		null	1
+72	34	r	letter	1
+73	46	o	letter	1
+74	61	m	letter	1
+75	64	a	letter	1
+76	18	n	letter	1
+77	α	i	letter	1
+78	10		null	1
+79	28	d	letter	1
+80	73	i	letter	1
+81	23	u	letter	1
+82	25	i	letter	1
+83	18	n	letter	1
+84	16	a	letter	1
+85	φ	e	letter	1
+86	19	t	letter	1
+87	45	h	letter	1
+88	71	u	letter	1
+89	61	m	letter	1
+90	40	a	letter	1
+91	42	n	letter	1
+92	ρ	a	letter	1
+93	15		null	1
+94	73	i	letter	1
+95	μ	u	letter	1
+96	58	r	letter	1
+97	64	a	letter	1
+98	71	u	letter	1
+99	73	i	letter	1
+100	70	o	letter	1
+101	81	l	letter	1
+102	ρ	a	letter	1
+103	47	u	letter	1
+104	49	i	letter	1
+105	λ	t	letter	1
+106	11		null	1
+107	80	e	letter	1
+108	19	t	letter	1
+109	43	t	letter	1
+110	22	o	letter	1
+111	67	t	letter	1
+112	15		null	1
+113	12		null	1
+114	25	i	letter	1
+115	37	m	letter	1
+116	61	m	letter	1
+117	16	a	letter	1
+118	ε	n	letter	1
+119	49	i	letter	1
+120	44	b	letter	1
+121	71	u	letter	1
+122	86	s	letter	1
+123	13		null	1
+124	24	c	letter	1
+125	ρ	a	letter	1
+126	32	e	letter	1
+127	28	d	letter	1
+128	49	i	letter	1
+129	68	b	letter	1
+130	71	u	letter	1
+131	62	s	letter	1
+132	14		null	1
+133	φ	e	letter	1
+134	19	t	letter	1
+135	66	n	letter	1
+136	80	e	letter	1
+137	60	f	letter	1
+138	40	a	letter	1
+139	66	n	letter	1
+140	52	d	letter	1
+141	73	i	letter	1
+142	κ	s	letter	1
+143	15		null	1
+144	10		null	1
+145	34	r	letter	1
+146	64	a	letter	1
+147	74	p	letter	1
+148	49	i	letter	1
+149	ε	n	letter	1
+150	25	i	letter	1
+151	38	s	letter	1
+152	638	Germania	word	1
+153	9		null	1
+154	15		null	1
+155	64	a	letter	1
+156	S2	f	letter	1
+157	60	f	letter	1
+158	33	l	letter	1
+159	25	i	letter	1
+160	31	x	letter	1
+161	49	i	letter	1
+162	λ	t	letter	1
+163	13		null	1
+164	11		null	1
+165	α	i	letter	1
+166	37	m	letter	1
+167	50	p	letter	1
+168	80	e	letter	1
+169	82	r	letter	1
+170	73	i	letter	1
+171	46	o	letter	1
+172	9		null	1
+173	16	a	letter	1
+174	20	b	letter	1
+175	28	d	letter	1
+176	α	i	letter	1
+177	12		null	1
+178	24	c	letter	1
+179	64	a	letter	1
+180	86	s	letter	1
+181	62	s	letter	1
+182	φ	e	letter	1
+183	66	n	letter	1
+184	λ	t	letter	1
+185	8		null	1
+186	15		null	1
+187	30	q	letter	1
+188	71	u	letter	1
+189	22	o	letter	1
+190	6		null	1
+191	88		null	1
+192	70	o	letter	1
+193	δ	m	letter	1
+194	18	n	letter	1
+195	49	i	letter	1
+196	62	s	letter	1
+197	10		null	1
+198	15		null	0
+199	14		null	1
+200	11		null	1
+201	95		null	1
+202	24	c	letter	1
+203	71	u	letter	1
+204	δ	m	letter	1
+205	ω	h	letter	1
+206	70	o	letter	1
+207	86	s	letter	1
+208	19	t	letter	1
+209	56	e	letter	1
+210	9		null	1
+211	89		null	1
+212	11		null	1
+213	λ	t	letter	1
+214	40	a	letter	1
+215	δ	m	letter	1
+216	15		null	1
+217	26	p	letter	1
+218	22	o	letter	1
+219	43	t	letter	1
+220	80	e	letter	1
+221	ε	n	letter	1
+222	67	t	letter	1
+223	56	e	letter	1
+224	14		null	1
+225	90		null	1
+226	7		null	1
+227	80	e	letter	1
+228	19	t	letter	1
+229	15		null	1
+230	229	Domus Austriaca	word	1
+231	8		null	1
+232	92		null	1
+233	14		null	1
+234	25	i	letter	1
+235	18	n	letter	1
+236	49	i	letter	1
+237	37	m	letter	1
+238	50	p	letter	1
+239	φ	e	letter	1
+240	34	r	letter	1
+241	ρ	a	letter	1
+242	67	t	letter	1
+243	22	o	letter	1
+244	82	r	letter	1
+245	56	e	letter	1
+246	16	a	letter	1
+247	6		null	1
+248	89		null	1
+249	13		null	1
+250	28	d	letter	1
+251	25	i	letter	1
+252	17	g	letter	1
+253	66	n	letter	1
+254	73	i	letter	1
+255	19	t	letter	1
+256	64	a	letter	1
+257	λ	t	letter	1
+258	56	e	letter	1
+259	2		null	1
+260	12		null	1
+261	92		null	1
+262	10		null	1
+263	S3	p	letter	1
+264	80	e	letter	1
+265	34	r	letter	1
+266	37	m	letter	1
+267	64	a	letter	1
+268	18	n	letter	1
+269	φ	e	letter	1
+270	42	n	letter	1
+271	67	t	letter	1
+272	56	e	letter	1
+273	11		null	1
+274	88		null	1
+275	15		null	1
+276	26	p	letter	1
+277	16	a	letter	1
+278	72	c	letter	1
+279	25	i	letter	1
+280	38	s	letter	1
+281	24	c	letter	1
+282	32	e	letter	1
+283	66	n	letter	1
+284	52	d	letter	1
+285	α	i	letter	1
+286	99		null	1
+287	6		null	1
+288	15		null	1
+289	89		null	1
+290	12		null	1
+291	κ	s	letter	1
+292	74	p	letter	1
+293	32	e	letter	1
+294	62	s	letter	1
+295	40	a	letter	1
+296	σ	b	letter	1
+297	81	l	letter	1
+298	64	a	letter	1
+299	43	t	letter	1
+300	40	a	letter	1
+301	60	f	letter	1
+302	23	u	letter	1
+303	73	i	letter	1
+304	86	s	letter	1
+305	62	s	letter	1
+306	80	e	letter	1
+307	67	t	letter	1
+308	12		null	1
+309	94		null	1
+310	10		null	1
+311	88		null	1
+312	11		null	1
+313	φ	e	letter	1
+314	55	x	letter	1
+315	32	e	letter	1
+316	δ	m	letter	1
+317	74	p	letter	1
+318	81	l	letter	1
+319	46	o	letter	1
+320	225	Ordines Generales	word	1
+321	S1	q	letter	1
+322	23	u	letter	1
+323	α	i	letter	1
+324	80	e	letter	1
+325	79	x	letter	1
+326	56	e	letter	1
+327	71	u	letter	1
+328	38	s	letter	1
+329	62	s	letter	1
+330	70	o	letter	1
+331	21	h	letter	1
+332	25	i	letter	1
+333	κ	s	letter	1
+334	26	p	letter	1
+335	16	a	letter	1
+336	ε	n	letter	1
+337	49	i	letter	1
+338	72	c	letter	1
+339	46	o	letter	1
+340	10		null	1
+341	6		null	1
+342	14		null	1
+343	91		null	1
+344	73	i	letter	1
+345	23	u	letter	1
+346	65	g	letter	1
+347	46	o	letter	1
+348	φ	e	letter	1
+349	43	t	letter	1
+350	11		null	1
+351	9		null	1
+352	16	a	letter	1
+353	44	b	letter	1
+354	73	i	letter	1
+355	71	u	letter	1
+356	1	r	letter	1
+357	40	a	letter	1
+358	λ	t	letter	1
+359	22	o	letter	1
+360	34	r	letter	1
+361	56	e	letter	1
+362	17	g	letter	1
+363	49	i	letter	1
+364	86	s	letter	1
+365	26	p	letter	1
+366	69	h	letter	1
+367	25	i	letter	1
+368	33	l	letter	1
+369	α	i	letter	1
+370	50	p	letter	1
+371	74	p	letter	1
+372	49	i	letter	1
+373	λ	t	letter	1
+374	35	y	letter	0
+375	82	r	letter	1
+376	64	a	letter	1
+377	18	n	letter	1
+378	66	n	letter	1
+379	25	i	letter	1
+380	48	c	letter	1
+381	70	o	letter	1
+382	76	d	letter	1
+383	70	o	letter	1
+384	δ	m	letter	1
+385	49	i	letter	1
+386	42	n	letter	1
+387	64	a	letter	1
+388	67	t	letter	1
+389	71	u	letter	1
+390	89		null	1
+391	15		null	1
+392	92		null	1
+393	94		null	1
+394	38	s	letter	1
+395	16	a	letter	1
+396	12		null	1
+397	33	l	letter	1
+398	15		null	1
+399	23	u	letter	1
+400	40	a	letter	1
+401	89		null	1
+402	36	f	letter	1
+403	32	e	letter	1
+404	11		null	1
+405	34	r	letter	1
+406	28	d	letter	1
+407	10		null	1
+408	25	i	letter	1
+409	18	n	letter	1
+410	88		null	1
+411	40	a	letter	1
+412	42	n	letter	1
+413	14		null	1
+414	52	d	letter	1
+415	22	o	letter	1
+416	13		null	1
+417	90		null	1
+418	49	i	letter	1
+419	37	m	letter	1
+420	26	p	letter	1
+421	56	e	letter	1
+422	58	r	letter	1
+423	73	i	letter	1
+424	α	i	letter	1
+425	13		null	1
+426	89		null	1
+427	61	m	letter	1
+428	40	a	letter	1
+429	49	i	letter	1
+430	80	e	letter	1
+431	62	s	letter	1
+432	19	t	letter	1
+433	64	a	letter	1
+434	43	t	letter	1
+435	80	e	letter	1
+436	92		null	1
+437	11		null	1
+438	15		null	1
+439	30	q	letter	1
+440	23	u	letter	1
+441	70	o	letter	1
+442	28	d	letter	1
+443	64	a	letter	1
+444	460	Haga	word	1
+445	12		null	1
+446	90		null	1
+447	89		null	1
+448	351	Vezir	word	1
+449	80	e	letter	1
+450	88		null	1
+451	λ	t	letter	1
+452	363	Mufti	word	1
+453	12		null	1
+454	96		null	1
+455	25	i	letter	1
+456	18	n	letter	1
+457	24	c	letter	1
+458	23	u	letter	1
+459	33	l	letter	1
+460	48	c	letter	0
+461	16	a	letter	1
+462	19	t	letter	1
+463	71	u	letter	1
+464	61	m	letter	1
+465	60	f	letter	1
+466	23	u	letter	1
+467	49	i	letter	1
+468	67	t	letter	1
+469	88		null	1
+470	578	Constantinopoli	word	1
+471	95		null	1
+472	94		null	1
+473	88		null	1
+474	460	Haga	word	1
+475	38	s	letter	1
+476	34	r	letter	1
+477	40	a	letter	1
+478	62	s	letter	1
+479	44	b	letter	1
+480	23	u	letter	1
+481	1	r	letter	1
+482	ψ	g	letter	1
+483	227	Princeps Transylvaniae	word	0
+484	24	c	letter	1
+485	46	o	letter	1
+486	42	n	letter	1
+487	47	u	letter	1
+488	φ	e	letter	1
+489	18	n	letter	1
+490	25	i	letter	1
+491	38	s	letter	1
+492	86	s	letter	1
+493	32	e	letter	0
+494	217	Rex Sueciae	word	1
+495	99		null	1
+496	κ	s	letter	1
+497	49	i	letter	1
+498	66	n	letter	1
+499	23	u	letter	1
+500	33	l	letter	1
+501	25	i	letter	0
+502	62	s	letter	1
+503	37	m	letter	1
+504	80	e	letter	0
+505	ε	n	letter	1
+506	86	s	letter	1
+507	25	i	letter	1
+508	20	b	letter	1
+509	71	u	letter	1
+510	86	s	letter	1
+511	72	c	letter	1
+512	80	e	letter	1
+513	18	n	letter	1
+514	43	t	letter	1
+515	23	u	letter	1
+516	85	m	letter	1
+517	δ	m	letter	1
+518	25	i	letter	0
+519	33	l	letter	0
+520	57	l	letter	1
+521	49	i	letter	1
+522	40	a	letter	1
+523	19	t	letter	1
+524	16	a	letter	1
+525	ν	l	letter	1
+526	32	e	letter	1
+527	58	r	letter	1
+528	70	o	letter	1
+529	82	r	letter	1
+530	μ	u	letter	1
+531	61	m	letter	1
+532	26	p	letter	1
+533	80	e	letter	1
+534	18	n	letter	1
+535	28	d	letter	1
+536	φ	e	letter	1
+537	34	r	letter	1
+538	56	e	letter	1
+539	66	n	letter	1
+540	19	t	letter	1
+541	23	u	letter	1
+542	52	d	letter	0
+543	30	q	letter	1
+544	23	u	letter	1
+545	40	a	letter	1
+546	κ	s	letter	1
+547	71	u	letter	1
+548	61	m	letter	1
+549	85	m	letter	1
+550	64	a	letter	1
+551	δ	m	letter	1
+552	25	i	letter	1
+553	57	l	letter	1
+554	33	l	letter	1
+555	80	e	letter	1
+556	49	i	letter	1
+557	40	a	letter	1
+558	21	h	letter	1
+559	70	o	letter	1
+560	37	m	letter	1
+561	25	i	letter	1
+562	ε	n	letter	1
+563	71	u	letter	1
+564	85	m	letter	1
+565	48	c	letter	1
+566	22	o	letter	1
+567	18	n	letter	1
+568	38	s	letter	0
+569	24	c	letter	1
+570	34	r	letter	1
+571	25	i	letter	1
+572	20	b	letter	1
+573	φ	e	letter	1
+574	82	r	letter	1
+575	80	e	letter	1
+576	390	bellum	word	1
+577	664	Hungaria	word	1
+578	85	m	letter	1
+579	70	o	letter	1
+580	47	u	letter	1
+581	32	e	letter	0
+582	58	r	letter	1
+583	80	e	letter	1
+584	228	Princeps Transylvaniae	word	1
+585	11		null	1
+586	85	m	letter	1
+587	25	i	letter	0
+588	33	l	letter	1
+589	φ	e	letter	1
+590	57	l	letter	1
+591	49	i	letter	1
+592	40	a	letter	1
+593	26	p	letter	1
+594	1	r	letter	1
+595	40	a	letter	1
+596	32	e	letter	1
+597	18	n	letter	1
+598	23	u	letter	1
+599	37	m	letter	1
+600	56	e	letter	1
+601	82	r	letter	1
+602	64	a	letter	1
+603	19	t	letter	1
+604	71	u	letter	1
+605	61	m	letter	1
+606	227	Princeps Transylvaniae	word	1
+607	227	Princeps Transylvaniae	word	1
+608	99		null	1
+609	11		null	1
+610	664	Hungaria	word	1
+611	99		null	1
+612	16	a	letter	1
+613	23	u	letter	1
+614	62	s	letter	1
+615	19	t	letter	1
+616	58	r	letter	0
+617	α	i	letter	1
+618	40	a	letter	1
+619	24	c	letter	1
+620	49	i	letter	1
+621	86	s	letter	1
+622	578	Constantinopoli	word	1
+623	578	Constantinopoli	word	1

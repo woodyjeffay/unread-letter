@@ -7,7 +7,8 @@ import json, os, re, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = {'User-Agent': 'unread-letter-corpus/0.1 (historical cipher research)'}
-IT_WORDS = set('che di il la per non con del della alla sua suo questo quello essere sono come ma piu anche hanno ha si lo gli le et'.split())
+IT_WORDS = set('che di il per non con del della alla questo quello essere sono come piu anche hanno gli delli nelle sopra hora'.split())
+FR_WORDS = set('les des est que qui une dans pour avec sont mais nous vous leur cette avoir estre ont aux'.split())
 DE_WORDS = set('und der die das nicht ist ich zu den von mit sich des auf fur dem eine ein auch'.split())
 
 
@@ -46,7 +47,7 @@ def keep_italian(t):
     out = []
     for line in t.split('\n'):
         w = re.findall(r'[a-zà-ü]+', line.lower())
-        if len(w) >= 6 and sum(x in IT_WORDS for x in w) >= 2 and sum(x in DE_WORDS for x in w) == 0:
+        if len(w) >= 6 and sum(x in IT_WORDS for x in w) >= 2 and not any(x in DE_WORDS or x in FR_WORDS for x in w):
             out.append(line)
     return '\n'.join(out)
 

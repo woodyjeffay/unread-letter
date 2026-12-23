@@ -80,8 +80,10 @@ class LM:
             self.ref = m['ref']
         else:
             x = encode(open(os.path.join(RAW, f'{lang}.txt'), encoding='utf-8', errors='replace').read())
-            cut = int(len(x) * 0.95)
-            train, held = x[:cut], x[cut:]
+            # hold out every 20th block of 10,000 letters, so the held-out text samples every source
+            blk = np.arange(len(x)) // 10_000
+            mask = (blk % 20) == 7
+            train, held = x[~mask], x[mask]
             self.table, self.logq = build(train, order)
             self.ref = {
                 'train_chars': int(len(train)),

@@ -1,0 +1,37 @@
+{
+ "id": "hesse1634",
+ "title": "Probably the Hesse-Kassel chancery (Wilhelm V) to an unidentified commander: three military orders (Paderborn, Ruden, Westerwald)",
+ "date": "[1633/34] (wrapper: 1633; pencil 1634 (16. Febr.))",
+ "sender": "probably Wilhelm V of Hesse-Kassel or his chancery",
+ "recipient": "unidentified",
+ "language": "de",
+ "system": "homophonic+nomenclator",
+ "n_tokens": 4028,
+ "n_letter_tokens": 3944,
+ "n_distinct_tokens": 103,
+ "n_sure": 3842,
+ "kinds": {
+  "letter": 3944,
+  "syllable": 0,
+  "word": 81,
+  "null": 2,
+  "unknown": 1
+ },
+ "provenance": "The period decipherer's interlinear decipherment over the cipher (the gold follows the repo's collation of it position by position), with the two-digit alphabet of the period key 23 (HStAM 4 d Nr. 1218 image 0091) and word codes identified from period key 92.",
+ "ledger_section": "deciph",
+ "source_paths": [
+  "targets/hesse1634/ct/a.txt",
+  "targets/hesse1634/ct/a-clerk.tsv",
+  "targets/hesse1634/verification/agreement.tsv",
+  "targets/hesse1634/keys/key23-alphabet.tsv",
+  "targets/hesse1634/keys/key92-selected-rows.tsv",
+  "targets/hesse1634/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "https://digitalisate-he.arcinsys.de (HStAM 4 d Nr. 1218, images 0003-0023; DECODE R4452-R4454)",
+ "agreement": null,
+ "relabelled_tokens": false,
+ "notes": "Hessisches Staatsarchiv Marburg, Best. 4 d Nr. 1218. Two-digit homophonic alphabet (16-104) and three/four-digit word codes (Compagnie, Regiment, Paderborn, Ruden ...; kind word). Where the two readers differ (repo 'A|B') the first reading is the token, the value follows the edited/period reading, and sure=0. Where the figure is certain but the period/edited letter differs from key 23, the key letter is kept and sure=0. Positions the edited reading supplies ([t]) or doubts (<240?>) are sure=0; drawn place-name signs (XX, B, D, hook) are tokens of their own; cancelled ink ([del]) is dropped; marks without a letter ([‡], [+]) are kind null. Images 0003-0004 use the clerk's gloss column (ct/a-clerk.tsv). Texts I, II and III are separated by '|'. In gold.tsv the value is the period/edited letter, which differs from key.tsv on the sure=0 tokens.",
+ "agreement_reason": "Gold here is taken from the repo's position-by-position collation (edited reading over the period decipherment), not from key.tsv applied mechanically; key.tsv gives key 23 / key 92 values, and where the edited reading differs from them the token has sure=0."
+}

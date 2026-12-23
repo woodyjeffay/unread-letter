@@ -1,0 +1,46 @@
+token	value	kind
+s01	d	letter
+s02	e	letter
+s03	n	letter
+s04	i	letter
+s05	v	letter
+s06	w	letter
+s07	pasha of Buda	word
+s08	s	letter
+s09	r	letter
+s10	b	letter
+s11	a	letter
+s12	f	letter
+s13	m	letter
+s14	c	letter
+s15	h	letter
+s16	l	letter
+s17	p	letter
+s18	t	letter
+s19	y	letter
+s20	prince of Transylvania	word
+s21	g	letter
+s22	k	letter
+s23	x	letter
+s24	o	letter
+s25	emperor	word
+s26	Buda	word
+s27	u	letter
+s28	Sultan	word
+s29	z	letter
+s30	king of Spain	word
+s31		unknown
+s32		unknown
+s33		unknown
+s34	grand vizier	word
+s35	q	letter
+s36		unknown
+s37	Sultan Mustafa	word
+s38		unknown
+s39		unknown
+s40	king of Poland	word
+s41	khan of the Tatars	word
+s42		unknown
+s43	States General	word
+s44		unknown
+s45		unknown

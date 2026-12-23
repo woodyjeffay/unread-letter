@@ -1,0 +1,47 @@
+{
+ "id": "hofkriegsrat1629",
+ "title": "The Imperial War Council (Hofkriegsrat, Vienna) to Johann Ludwig von Kuefstein, imperial orator at Constantinople",
+ "date": "27 Oct 1629",
+ "sender": "Hofkriegsrat, Vienna",
+ "recipient": "Johann Ludwig von Kuefstein",
+ "language": "de",
+ "system": "homophonic",
+ "n_tokens": 604,
+ "n_letter_tokens": 584,
+ "n_distinct_tokens": 31,
+ "n_sure": 589,
+ "kinds": {
+  "letter": 584,
+  "syllable": 0,
+  "word": 0,
+  "null": 17,
+  "unknown": 3
+ },
+ "provenance": "Kuefstein's cipher alphabet as printed by Regina Donath (Magyar Könyvszemle 1964, p. 58), rebuilt from contemporary glossed (deciphered) letters of the same correspondence; frozen before this letter was decrypted, plus two nulls fixed from the plate.",
+ "ledger_section": "known",
+ "source_paths": [
+  "targets/hofkriegsrat1629/transcription_p1461.txt",
+  "targets/hofkriegsrat1629/key.tsv",
+  "targets/hofkriegsrat1629/decryption_p1461.txt",
+  "targets/hofkriegsrat1629/reading_p1461.md",
+  "targets/hofkriegsrat1629/SIGN_CONVENTIONS.md",
+  "targets/hofkriegsrat1629/NOTES.md"
+ ],
+ "source_commit": "8510d647ed703a6c658b5900052a164baa47a98e",
+ "licence": "MIT (cyphersolver, Daniel Bourdeau and contributors) for transcription and key; manuscript images not included",
+ "image_url": "Plate in Donath 1964, Magyar Könyvszemle 80/1 p. 57 (EPA, epa.oszk.hu, MKSZ_EPA00021_1964_80_01_047-073.pdf)",
+ "agreement": 1.0,
+ "agreement_counts": {
+  "tokens_compared": 584,
+  "tokens_matching": 584,
+  "method": "key.tsv applied to the transcription vs the repo's own decryption file, line by line, letters folded (case, accents, u=v, i=j=y), difflib alignment; nulls excluded"
+ },
+ "relabelled_tokens": false,
+ "notes": "ELTE University Library Budapest, G. 4 Fol. Tom. V p. 1461. Transcribed from a halftone plate of a printed article. Vowel homophones (a, e, i, o, u). The writer leaves gaps between words: ct_words.txt keeps them as ' / ' (punctuation written in clear is treated as a gap and dropped). The superscript insertion [574] is put in line where its mark points. The opening group (tokens 1, f, A°) has no value: kind unknown. Clear opening salutation is not in the transcription.",
+ "reading_agreement": {
+  "fraction": 0.9795,
+  "tokens_compared": 584,
+  "tokens_matching": 572,
+  "method": "key output vs the repo's edited reading (letters the reading marks as not given by the key removed); non-matching tokens set sure=0"
+ }
+}

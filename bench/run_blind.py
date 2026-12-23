@@ -37,8 +37,6 @@ def run(case):
            'shuffle_per_char': shuf, 'heldout': ho, 'agreement_top2': final['agreement_top2'],
            'restart_F': final['restart_F'], 'ref': final['ref'], 'seconds': time.time() - t,
            'n_tokens': sum(x != '|' for x in toks), 'K': final['K']}
-    # second run with each language forced, so we can separate "wrong language" from "search failed"
-    res['per_lang_keys'] = {d['lang']: None for d in scan}
     analyze.dump(res, os.path.join(OUT, f'{case}.json'))
     print(f"{case}: lang={lang} pc={final['per_char']:.2f} shuffle={max(shuf):.2f} heldout={ho['test_per_char']:.2f}/{max(ho['control_test_per_char']):.2f} {time.time()-t:.0f}s", flush=True)
 

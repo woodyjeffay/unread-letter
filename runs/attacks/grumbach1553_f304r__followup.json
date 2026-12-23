@@ -1,0 +1,69 @@
+{
+ "case": "grumbach1553_f304r",
+ "solver_commit": "d934b40",
+ "deep_F": -672.228391579831,
+ "first_F": -672.2283915798308,
+ "deep_per_char": -2.776328345616251,
+ "deep_key": {
+  "8": "a",
+  "V": "e",
+  "S": "n",
+  "Z": "i",
+  "Y": "s",
+  "W": "d",
+  "T": "t",
+  "X": "e",
+  "P": "m",
+  "L": "c",
+  "3": "h",
+  "a": "b",
+  "6": "u",
+  "G": "d",
+  "H": "t",
+  "y": "k",
+  "K": "u",
+  "Q": "r",
+  "A": "f",
+  "F": "r",
+  "D": "l",
+  "O": "g",
+  "B": "p",
+  ":": "s",
+  "C": "w",
+  "5": "b",
+  "E": "o",
+  ".": "z"
+ },
+ "deep_agreement_top2": 1.0,
+ "heldout_first_quarter": {
+  "test_per_char": -3.5301320552825928,
+  "cover": 1.0,
+  "controls": [
+   -5.419474124908447,
+   -4.277793884277344,
+   -4.427606105804443
+  ]
+ },
+ "keys": {
+  "first attempt": {
+   "per_char": -2.7763280868530273,
+   "word_cover": 0.10749185667752444,
+   "control_max": 0.05211726384364821,
+   "control_mean": 0.01420195439739414,
+   "recut_max": 0.09120521172638436,
+   "recut_mean": 0.04532573289902281,
+   "crib_agree": 11,
+   "words": "aenis dnasst e mach b ien dei michen undneten k tetnsten sichen um haniern dar e tnecht ferrellen dei uerhanien e g fum ar teneph hatt iafdasshen etdas erswiren tan h derret im hel erfnetenlt erdirten und iasen trael iiran g k trennuni s s uermerie hell tapa u fesean ar deriret ius b trael in nernemen dare bhem itdesten k tnecht nerrellen und michc b oentshu riaien dassenz"
+  },
+  "deep search": {
+   "per_char": -2.7763280868530273,
+   "word_cover": 0.10749185667752444,
+   "control_max": 0.05537459283387622,
+   "control_mean": 0.014804560260586321,
+   "recut_max": 0.09446254071661238,
+   "recut_mean": 0.043794788273615645,
+   "crib_agree": 11,
+   "words": "aenis dnasst e mach b ien dei michen undneten k tetnsten sichen um haniern dar e tnecht ferrellen dei uerhanien e g fum ar teneph hatt iafdasshen etdas erswiren tan h derret im hel erfnetenlt erdirten und iasen trael iiran g k trennuni s s uermerie hell tapa u fesean ar deriret ius b trael in nernemen dare bhem itdesten k tnecht nerrellen und michc b oentshu riaien dassenz"
+  }
+ }
+}

@@ -1,0 +1,526 @@
+[
+ {
+  "case": "alessandrosforza1452",
+  "language": "it",
+  "lang_picked": "es",
+  "tokens": 777,
+  "symbols": 68,
+  "letter_tokens_sure": 677,
+  "accuracy": 0.914327917282127,
+  "accuracy_all_letters": 0.913235294117647,
+  "non_letter_share": 0.12483912483912485,
+  "kinds": {
+   "letter": 680,
+   "null": 12,
+   "unknown": 4,
+   "word": 45,
+   "syllable": 36
+  },
+  "top_errors": [
+   [
+    "a->e",
+    13
+   ],
+   [
+    "h->u",
+    11
+   ],
+   [
+    "g->e",
+    11
+   ],
+   [
+    "f->l",
+    10
+   ],
+   [
+    "o->a",
+    5
+   ],
+   [
+    "z->c",
+    3
+   ]
+  ],
+  "per_char": -2.462533228364462,
+  "shuffle_best": -3.2327215801077145,
+  "heldout": -2.590200901031494,
+  "heldout_control": -4.218399524688721,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic+nomenclator",
+  "date": "after 1 Aug 1452 (undated)",
+  "title": "Alessandro Sforza to 'Signore' (presumably Francesco Sforza), cipher postscript signed 'Idem A. Sfortia'"
+ },
+ {
+  "case": "birago1448",
+  "language": "it",
+  "lang_picked": "it",
+  "tokens": 513,
+  "symbols": 22,
+  "letter_tokens_sure": 502,
+  "accuracy": 0.9840637450199203,
+  "accuracy_all_letters": 0.9841269841269841,
+  "non_letter_share": 0.01754385964912286,
+  "kinds": {
+   "letter": 504,
+   "word": 9
+  },
+  "top_errors": [
+   [
+    "x->s",
+    8
+   ]
+  ],
+  "per_char": -2.0370371252828856,
+  "shuffle_best": -3.2552632174375953,
+  "heldout": -1.9196460247039795,
+  "heldout_control": -3.749473810195923,
+  "solver_commit": "7ac0122614d92110dfe196d32cb709db3c17a31e",
+  "system": "simple",
+  "date": "28 Feb 1448",
+  "title": "Andrea da Birago (Pavia) to Francesco Sforza"
+ },
+ {
+  "case": "dumas1777",
+  "language": "fr",
+  "lang_picked": "en",
+  "tokens": 3318,
+  "symbols": 676,
+  "letter_tokens_sure": 3157,
+  "accuracy": 0.1856192587899905,
+  "accuracy_all_letters": 0.18552465233881163,
+  "non_letter_share": 0.04641350210970463,
+  "kinds": {
+   "letter": 3164,
+   "null": 137,
+   "word": 16,
+   "unknown": 1
+  },
+  "top_errors": [
+   [
+    "e->o",
+    139
+   ],
+   [
+    "a->e",
+    97
+   ],
+   [
+    "e->i",
+    89
+   ],
+   [
+    "o->e",
+    82
+   ],
+   [
+    "e->a",
+    72
+   ],
+   [
+    "r->t",
+    69
+   ]
+  ],
+  "per_char": -2.5473468403938533,
+  "shuffle_best": -2.6555228721717055,
+  "heldout": -5.285277843475342,
+  "heldout_control": -5.475212574005127,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic",
+  "date": "30 Apr 1776 - 14 Jun 1778",
+  "title": "C. W. F. Dumas (The Hague) to the Committee of Secret Correspondence / Congress, five letters in his key-text cipher"
+ },
+ {
+  "case": "ewsum1535",
+  "language": "nds",
+  "lang_picked": "de",
+  "tokens": 639,
+  "symbols": 24,
+  "letter_tokens_sure": 619,
+  "accuracy": 0.9434571890145396,
+  "accuracy_all_letters": 0.9442675159235668,
+  "non_letter_share": 0.017214397496087663,
+  "kinds": {
+   "letter": 628,
+   "null": 9,
+   "unknown": 2
+  },
+  "top_errors": [
+   [
+    "o->e",
+    17
+   ],
+   [
+    "y->i",
+    16
+   ],
+   [
+    "q->z",
+    1
+   ],
+   [
+    "f->k",
+    1
+   ]
+  ],
+  "per_char": -2.919991531148718,
+  "shuffle_best": -3.7429985099318106,
+  "heldout": -3.505518674850464,
+  "heldout_control": -4.356393337249756,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "simple",
+  "date": "undated, probably c. 1535",
+  "title": "A letter and a note in Johan van Ewsum's register (truce of the Sticht cities; payment of soldiers)"
+ },
+ {
+  "case": "haga1632_it",
+  "language": "it",
+  "lang_picked": "it",
+  "tokens": 1434,
+  "symbols": 84,
+  "letter_tokens_sure": 1398,
+  "accuracy": 0.9814020028612304,
+  "accuracy_all_letters": 0.9814550641940085,
+  "non_letter_share": 0.02231520223152017,
+  "kinds": {
+   "letter": 1402,
+   "word": 29,
+   "null": 3
+  },
+  "top_errors": [
+   [
+    "b->l",
+    8
+   ],
+   [
+    "b->p",
+    6
+   ],
+   [
+    "h->o",
+    3
+   ],
+   [
+    "y->i",
+    2
+   ],
+   [
+    "r->d",
+    2
+   ],
+   [
+    "t->l",
+    2
+   ]
+  ],
+  "per_char": -1.7978626400088145,
+  "shuffle_best": -3.1850183977449142,
+  "heldout": -1.9664528369903564,
+  "heldout_control": -4.03173828125,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic+nomenclator",
+  "date": "1638",
+  "title": "Cornelis Haga (Constantinople) to Ludwig Camerarius, two letters (nos. 350 and 352)"
+ },
+ {
+  "case": "haga1632_la",
+  "language": "la",
+  "lang_picked": "la",
+  "tokens": 624,
+  "symbols": 106,
+  "letter_tokens_sure": 486,
+  "accuracy": 0.9506172839506173,
+  "accuracy_all_letters": 0.9477911646586346,
+  "non_letter_share": 0.20192307692307687,
+  "kinds": {
+   "null": 107,
+   "letter": 498,
+   "word": 19
+  },
+  "top_errors": [
+   [
+    "b->m",
+    7
+   ],
+   [
+    "d->t",
+    5
+   ],
+   [
+    "h->n",
+    3
+   ],
+   [
+    "f->s",
+    2
+   ],
+   [
+    "h->p",
+    1
+   ],
+   [
+    "b->d",
+    1
+   ]
+  ],
+  "per_char": -2.0116800094832223,
+  "shuffle_best": -2.5362266585657802,
+  "heldout": -2.2603466510772705,
+  "heldout_control": -3.8424618244171143,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic+nomenclator",
+  "date": "1 Apr 1632 and 3 Sep 1633",
+  "title": "Cornelis Haga (Constantinople) to Ludwig Camerarius, two Latin letters (nos. 316 and 307)"
+ },
+ {
+  "case": "hesse1634",
+  "language": "de",
+  "lang_picked": "de",
+  "tokens": 4028,
+  "symbols": 103,
+  "letter_tokens_sure": 3791,
+  "accuracy": 0.9955156950672646,
+  "accuracy_all_letters": 0.9787018255578094,
+  "non_letter_share": 0.020854021847070525,
+  "kinds": {
+   "letter": 3944,
+   "word": 81,
+   "null": 2,
+   "unknown": 1
+  },
+  "top_errors": [
+   [
+    "o->e",
+    12
+   ],
+   [
+    "y->i",
+    4
+   ],
+   [
+    "y->r",
+    1
+   ]
+  ],
+  "per_char": -2.156464013968666,
+  "shuffle_best": -3.957757234002762,
+  "heldout": -2.034299612045288,
+  "heldout_control": -4.442074298858643,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic+nomenclator",
+  "date": "[1633/34] (wrapper: 1633; pencil 1634 (16. Febr.))",
+  "title": "Probably the Hesse-Kassel chancery (Wilhelm V) to an unidentified commander: three military orders (Paderborn, Ruden, Westerwald)"
+ },
+ {
+  "case": "hofkriegsrat1629",
+  "language": "de",
+  "lang_picked": "de",
+  "tokens": 604,
+  "symbols": 31,
+  "letter_tokens_sure": 572,
+  "accuracy": 0.9982517482517482,
+  "accuracy_all_letters": 0.9982876712328768,
+  "non_letter_share": 0.0331125827814569,
+  "kinds": {
+   "letter": 584,
+   "unknown": 3,
+   "null": 17
+  },
+  "top_errors": [
+   [
+    "y->i",
+    1
+   ]
+  ],
+  "per_char": -2.079017694801014,
+  "shuffle_best": -3.5438087512956313,
+  "heldout": -2.078610420227051,
+  "heldout_control": -4.087707996368408,
+  "solver_commit": "7ac0122614d92110dfe196d32cb709db3c17a31e",
+  "system": "homophonic",
+  "date": "27 Oct 1629",
+  "title": "The Imperial War Council (Hofkriegsrat, Vienna) to Johann Ludwig von Kuefstein, imperial orator at Constantinople"
+ },
+ {
+  "case": "lotti1485",
+  "language": "it",
+  "lang_picked": "en",
+  "tokens": 603,
+  "symbols": 41,
+  "letter_tokens_sure": 567,
+  "accuracy": 0.36331569664902996,
+  "accuracy_all_letters": 0.36331569664902996,
+  "non_letter_share": 0.05970149253731338,
+  "kinds": {
+   "letter": 582,
+   "word": 8,
+   "unknown": 9,
+   "null": 4
+  },
+  "top_errors": [
+   [
+    "e->a",
+    55
+   ],
+   [
+    "i->e",
+    42
+   ],
+   [
+    "n->s",
+    37
+   ],
+   [
+    "u->e",
+    35
+   ],
+   [
+    "a->i",
+    29
+   ],
+   [
+    "l->n",
+    21
+   ]
+  ],
+  "per_char": -2.893653803237405,
+  "shuffle_best": -3.68166460495097,
+  "heldout": -3.49000883102417,
+  "heldout_control": -4.708421230316162,
+  "solver_commit": "7ac0122614d92110dfe196d32cb709db3c17a31e",
+  "system": "homophonic+nomenclator",
+  "date": "31 July 1485",
+  "title": "Luigi di Andrea Lotti ('Loisius'), Rome, to Lorenzo de' Medici, letter and enclosed slip"
+ },
+ {
+  "case": "nassau1574",
+  "language": "fr",
+  "lang_picked": "fr",
+  "tokens": 3335,
+  "symbols": 174,
+  "letter_tokens_sure": 2705,
+  "accuracy": 0.9878003696857671,
+  "accuracy_all_letters": 0.9878003696857671,
+  "non_letter_share": 0.18890554722638686,
+  "kinds": {
+   "null": 572,
+   "letter": 2705,
+   "word": 43,
+   "unknown": 15
+  },
+  "top_errors": [
+   [
+    "f->i",
+    8
+   ],
+   [
+    "z->s",
+    6
+   ],
+   [
+    "z->n",
+    4
+   ],
+   [
+    "y->i",
+    4
+   ],
+   [
+    "z->m",
+    3
+   ],
+   [
+    "z->d",
+    2
+   ]
+  ],
+  "per_char": -1.9532442215884573,
+  "shuffle_best": -3.1687071035257954,
+  "heldout": -2.051968574523926,
+  "heldout_control": -4.084156513214111,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "homophonic+nomenclator",
+  "date": "3 Jun 1573 - 12 Apr 1574",
+  "title": "Louis of Nassau to William of Orange, three letters in number cipher (WVO 4610, 4611, 4616)"
+ },
+ {
+  "case": "nucheze1662",
+  "language": "fr",
+  "lang_picked": "fr",
+  "tokens": 1167,
+  "symbols": 23,
+  "letter_tokens_sure": 1156,
+  "accuracy": 0.9991349480968859,
+  "accuracy_all_letters": 0.999140154772141,
+  "non_letter_share": 0.003427592116538092,
+  "kinds": {
+   "letter": 1163,
+   "null": 4
+  },
+  "top_errors": [
+   [
+    "z->d",
+    1
+   ]
+  ],
+  "per_char": -1.6419237211850972,
+  "shuffle_best": -3.530736105306745,
+  "heldout": -1.4907647371292114,
+  "heldout_control": -3.551668167114258,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "simple",
+  "date": "April-June 1662",
+  "title": "Commandeur François de Nuchèze to Jean-Baptiste Colbert: two memoirs (Alboran; questions to the Grand Master of Malta)"
+ },
+ {
+  "case": "prague1611",
+  "language": "de",
+  "lang_picked": "de",
+  "tokens": 1726,
+  "symbols": 41,
+  "letter_tokens_sure": 1606,
+  "accuracy": 0.9881693648816936,
+  "accuracy_all_letters": 0.9846426461901949,
+  "non_letter_share": 0.01911935110081109,
+  "kinds": {
+   "letter": 1693,
+   "word": 29,
+   "unknown": 4
+  },
+  "top_errors": [
+   [
+    "o->e",
+    10
+   ],
+   [
+    "x->u",
+    3
+   ],
+   [
+    "f->l",
+    2
+   ],
+   [
+    "q->h",
+    2
+   ],
+   [
+    "q->n",
+    1
+   ],
+   [
+    "y->n",
+    1
+   ]
+  ],
+  "per_char": -2.423787683727182,
+  "shuffle_best": -4.029318603968224,
+  "heldout": -2.6425235271453857,
+  "heldout_control": -4.271201133728027,
+  "solver_commit": "d934b40f867135d56e5c43b6670c6a6bc46432cd",
+  "system": "simple",
+  "date": "1611",
+  "title": "Unnamed writer at Prague (probably Maximilian von Trauttmansdorff) to an archduke, three letters"
+ }
+]

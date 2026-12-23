@@ -1,0 +1,183 @@
+{
+ "case": "birago1448",
+ "solver_commit": "7ac0122614d92110dfe196d32cb709db3c17a31e",
+ "lang": "it",
+ "scan": [
+  {
+   "lang": "it",
+   "per_char": -2.0370371252828856,
+   "shuffle_per_char": -3.3792212830402675,
+   "margin": 1.3421841577573819,
+   "ref": -1.8084955215454102,
+   "plain_head": "sonostatidamiduifamigliderolandopalauicianoehammedictoperpartesuasotoleteredecre"
+  },
+  {
+   "lang": "ca",
+   "per_char": -2.6963021751906475,
+   "shuffle_per_char": -3.765061489366771,
+   "margin": 1.0687593141761234,
+   "ref": -1.8063241243362427,
+   "plain_head": "selestatidamiduicaminsideresaldepasauinialenoammedinteperpartesuaseteseteredenre"
+  },
+  {
+   "lang": "en",
+   "per_char": -2.960444925396844,
+   "shuffle_per_char": -3.9928069456914086,
+   "margin": 1.0323620202945647,
+   "ref": -1.7693841457366943,
+   "plain_head": "tosothehitelitsidelianitaronestomenesitiesofhellatithomarmerhatsetohonaharatatra"
+  },
+  {
+   "lang": "es",
+   "per_char": -2.558419806548515,
+   "shuffle_per_char": -3.516799589507428,
+   "margin": 0.9583797829589131,
+   "ref": -1.720822811126709,
+   "plain_head": "sonostatidamiduinamialiderolandopalauicianoshammedictoperpartesuasotoleteredecre"
+  },
+  {
+   "lang": "de",
+   "per_char": -2.8887653727366174,
+   "shuffle_per_char": -3.8259632251132096,
+   "margin": 0.9371978523765923,
+   "ref": -1.6833595037460327,
+   "plain_head": "narandedinehintigehiusinerasernawesetinierauiehhenindawerwerdentenadasederenenre"
+  },
+  {
+   "lang": "la",
+   "per_char": -2.6801679544431307,
+   "shuffle_per_char": -3.609337800707965,
+   "margin": 0.9291698462648341,
+   "ref": -1.7555094957351685,
+   "plain_head": "sinistatidamiduiuamiosiderisandipasauicianiorammedictiperpartesuasitiseteredecre"
+  },
+  {
+   "lang": "nl",
+   "per_char": -2.6254940292851043,
+   "shuffle_per_char": -3.4628850593378453,
+   "margin": 0.837391030052741,
+   "ref": -1.8526339530944824,
+   "plain_head": "nenentetidelidaigeliusideresendeheseaitienekoelleditteherhertenaeneteseteredetre"
+  },
+  {
+   "lang": "pt",
+   "per_char": -2.7584549633057365,
+   "shuffle_per_char": -3.481044381739817,
+   "margin": 0.7225894184340804,
+   "ref": -1.6403839588165283,
+   "plain_head": "sonostatidamiduifamiasiderosandopasauicianoshammedictoperpartesuasotoseteredecre"
+  },
+  {
+   "lang": "fr",
+   "per_char": -2.656265537419951,
+   "shuffle_per_char": -3.3544196141902027,
+   "margin": 0.6981540767702517,
+   "ref": -1.6436700820922852,
+   "plain_head": "nenendeditesituicesiolitarelentepeleuisienenmessatisdeparperdanuenedeladaratasra"
+  }
+ ],
+ "key": {
+  "s01": "s",
+  "s02": "o",
+  "s03": "n",
+  "s04": "t",
+  "s05": "a",
+  "s06": "i",
+  "s07": "d",
+  "s08": "m",
+  "s09": "u",
+  "s10": "f",
+  "s11": "g",
+  "s12": "l",
+  "s13": "e",
+  "s14": "r",
+  "s15": "p",
+  "s16": "c",
+  "s17": "e",
+  "s18": "h",
+  "s19": "z",
+  "s20": "s",
+  "s21": "q",
+  "s22": "b"
+ },
+ "per_char": -2.0370371252828856,
+ "plain": "sonostatidamiduifamigliderolandopalauicianoehammedictoperpartesuasotoleteredecredenzacomolaescelentiauostrahaconclusocunluiechelloconfortaadandareacasailcheluiuolefareeperandarglimafatodomandareperquestifamigligliuogladareadiutoefaureioglodictodedarcheloecosifaroeholoconfortatoancoramiaquestomasimechesentolimilanesiuolerfarabtutoquelolisadomandareeinspecialitatutteleterresueilcheseguendoeldictorolandomegliostaraacasasuachaamilanoquestoperauisodelaescelentiauostrasenzacarigodelaqualeglidaroquestoadiutoefauore",
+ "shuffle_per_char": [
+  -3.2552632174375953,
+  -3.2825341568363204,
+  -3.323218491784716
+ ],
+ "heldout": {
+  "train_per_char": -2.066121715081375,
+  "test_per_char": -1.9196460247039795,
+  "test_cover": 1.0,
+  "control_test_per_char": [
+   -3.749473810195923,
+   -3.983491897583008
+  ],
+  "test_plain": "guendoeldictorolandomegliostaraacasasuachaamilanoquestoperauisodelaescelentiauostrasenzacarigodelaqualeglidaroquestoadiutoefauore",
+  "n_train": 384,
+  "n_test": 129
+ },
+ "agreement_top2": 1.0,
+ "restart_F": [
+  -1088.5416929628664,
+  -1088.5416929628666,
+  -1088.5416929628668,
+  -1088.5416929628668,
+  -1088.5416929628673,
+  -1088.5416929628673,
+  -1088.5416929628677,
+  -1088.5416929628682,
+  -1088.5416929628684,
+  -1088.5416929628689,
+  -1088.541692962869,
+  -1088.5416929628698,
+  -1088.5416929628698,
+  -1088.5416929628698,
+  -1088.54169296287,
+  -1088.54169296287,
+  -1088.54169296287,
+  -1088.5416929628705,
+  -1088.5416929628705,
+  -1088.5416929628707,
+  -1088.541692962871,
+  -1088.541692962871,
+  -1088.5416929628711,
+  -1088.5416929628711,
+  -1088.5416929628716,
+  -1088.5416929628716,
+  -1088.5416929628718,
+  -1088.5416929628718,
+  -1088.541692962872,
+  -1088.541692962872,
+  -1088.5416929628723,
+  -1088.5416929628725,
+  -1088.5416929628725,
+  -1088.541692962873,
+  -1088.541692962873,
+  -1088.5416929628732,
+  -1088.5416929628732,
+  -1088.5416929628734,
+  -1088.5416929628734,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1088.5416929628736,
+  -1790.5568715410845
+ ],
+ "ref": {
+  "train_chars": 4330812,
+  "held_chars": 230000,
+  "held_per_char": -1.8084955215454102,
+  "random_per_char": -7.0880513191223145,
+  "unigram_shuffle_per_char": -4.654181480407715
+ },
+ "seconds": 190.52155208587646,
+ "n_tokens": 513,
+ "K": 22
+}

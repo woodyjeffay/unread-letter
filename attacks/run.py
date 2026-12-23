@@ -83,6 +83,26 @@ def digits_prefix(toks, prefixes='1'):
     return out
 
 
+# Capilupi system X: the two-digit codes of the layout proposed on cyphersolver (23 Dec 2026,
+# targets/capilupi1546/system_x_2312/key_proposed.txt). Only WHICH digit pairs are codes is taken
+# from it; the letter values are searched from scratch here.
+CAPX_CODES = {'05', '06', '11', '17', '18', '19', '40', '41', '44', '45', '46', '48', '49', '55', '58',
+              '61', '64', '65', '77', '99'}
+
+
+def capx_layout(toks, nulls23):
+    out, i = [], 0
+    toks = base(toks)
+    while i < len(toks):
+        t = toks[i]
+        if nulls23 and t[0] in '23':
+            i += 1; continue
+        if t.isdigit() and i + 1 < len(toks) and toks[i + 1].isdigit() and t + toks[i + 1] in CAPX_CODES:
+            out.append(t + toks[i + 1]); i += 2; continue
+        out.append(t); i += 1
+    return out
+
+
 def grumbach(toks, codes):
     out = []
     for t in base(toks):
@@ -100,6 +120,8 @@ VARIANTS = {
         'slash_drop': lambda l: base(flat(l)),
         'slash_break': lambda l: base(flat(l), slash='break'),
         'doubt_keep': lambda l: base(flat(l), doubt='keep'),
+        'layout_2and3_null': lambda l: capx_layout(flat(l), True),
+        'layout_keep_2and3': lambda l: capx_layout(flat(l), False),
     },
     'sforza1597_R5420': {
         'slash_drop': lambda l: base(flat(l)),

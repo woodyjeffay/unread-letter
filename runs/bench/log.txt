@@ -1,0 +1,12 @@
+hofkriegsrat1629: lang=de pc=-2.08 shuffle=-3.54 heldout=-2.08/-4.09 174s
+birago1448: lang=it pc=-2.04 shuffle=-3.26 heldout=-1.92/-3.75 191s
+lotti1485: lang=en pc=-2.89 shuffle=-3.68 heldout=-3.49/-4.71 157s
+haga1632_la: lang=la pc=-2.01 shuffle=-2.54 heldout=-2.26/-3.84 212s
+ewsum1535: lang=de pc=-2.92 shuffle=-3.74 heldout=-3.51/-4.36 359s
+alessandrosforza1452: lang=es pc=-2.46 shuffle=-3.23 heldout=-2.59/-4.22 320s
+nucheze1662: lang=fr pc=-1.64 shuffle=-3.53 heldout=-1.49/-3.55 971s
+haga1632_it: lang=it pc=-1.80 shuffle=-3.19 heldout=-1.97/-4.03 720s
+prague1611: lang=de pc=-2.42 shuffle=-4.03 heldout=-2.64/-4.27 6544s
+nassau1574: lang=fr pc=-1.95 shuffle=-3.17 heldout=-2.05/-4.08 2468s
+dumas1777: lang=en pc=-2.55 shuffle=-2.66 heldout=-5.29/-5.48 1285s
+hesse1634: lang=de pc=-2.16 shuffle=-3.96 heldout=-2.03/-4.44 1966s

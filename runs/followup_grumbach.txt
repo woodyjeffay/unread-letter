@@ -1,0 +1,10 @@
+
+## grumbach1553_f304r / follow-up checks (solver d934b40)
+
+- deeper search (64 restarts x 5 rounds): -2.78 per letter, objective -672.2 vs -672.2 in the first attempt
+- first quarter held back: -3.53 with the frozen key vs control keys -4.28 (gap 0.75)
+- first attempt: 11% of letters fall in German corpus words when cut at the letter's own word divisions; 200 permuted keys reach at most 5% (mean 1%); the same letters cut at shuffled word lengths reach at most 9% (mean 5%). Agrees with 11 of the 14 hand-crib values.
+  words: `aenis dnasst e mach b ien dei michen undneten k tetnsten sichen um haniern dar e tnecht ferrellen dei uerhanien e g fum ar teneph hatt iafdasshen etdas erswiren tan h derret im hel erfnetenlt erdirten und iasen trael iiran g k trennuni s s uermerie hell tapa u fesean ar deriret ius b trael in nernem`
+- deep search: 11% of letters fall in German corpus words when cut at the letter's own word divisions; 200 permuted keys reach at most 6% (mean 1%); the same letters cut at shuffled word lengths reach at most 9% (mean 4%). Agrees with 11 of the 14 hand-crib values.
+  words: `aenis dnasst e mach b ien dei michen undneten k tetnsten sichen um haniern dar e tnecht ferrellen dei uerhanien e g fum ar teneph hatt iafdasshen etdas erswiren tan h derret im hel erfnetenlt erdirten und iasen trael iiran g k trennuni s s uermerie hell tapa u fesean ar deriret ius b trael in nernem`
+

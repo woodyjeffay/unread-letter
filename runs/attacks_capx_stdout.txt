@@ -1,0 +1,28 @@
+  scan: en -3.57/-4.03, pt -3.12/-3.50, es -3.26/-3.64, de -3.35/-3.71, ca -3.29/-3.64, nl -3.19/-3.44, la -3.19/-3.43, it -3.04/-3.27, fr -3.18/-3.33
+
+## capilupi1546_X / layout_2and3_null  (2026-12-23 13:07, solver d934b40)
+
+815 tokens, 38 symbols. Verdict: **no signal beyond controls**.
+
+- best language en (margin over shuffle 0.46; next pt 0.39)
+- score -3.64 vs genuine text -1.77 (gap -1.88) and best shuffled control -3.97 (gap 0.33)
+- held-out 25%: -4.52 with frozen key vs control keys -4.66 (gap 0.13), coverage 1.00
+- restart agreement 0.30
+- language scan (real / shuffled): en -3.57/-4.03, pt -3.12/-3.50, es -3.26/-3.64, de -3.35/-3.71, ca -3.29/-3.64, nl -3.19/-3.44, la -3.19/-3.43, it -3.04/-3.27, fr -3.18/-3.33
+- start of best reading (en): `|aae|ihranreestsuramneomi|fohneaesicesyesaredaueentoelbeeastocinesenttmeesohsnste|eonnecahattirishanearohimspeeifieroide`
+- run time 17 min
+
+  scan: en -3.68/-4.17, de -3.50/-3.93, ca -3.33/-3.75, la -3.13/-3.53, es -3.29/-3.68, pt -3.15/-3.52, nl -3.24/-3.60, it -3.01/-3.33, fr -3.11/-3.38
+
+## capilupi1546_X / layout_keep_2and3  (2026-12-23 13:23, solver d934b40)
+
+1166 tokens, 46 symbols. Verdict: **no signal beyond controls**.
+
+- best language en (margin over shuffle 0.50; next de 0.43)
+- score -3.79 vs genuine text -1.77 (gap -2.02) and best shuffled control -4.08 (gap 0.30)
+- held-out 25%: -4.82 with frozen key vs control keys -4.63 (gap -0.19), coverage 1.00
+- restart agreement 0.23
+- language scan (real / shuffled): en -3.68/-4.17, de -3.50/-3.93, ca -3.33/-3.75, la -3.13/-3.53, es -3.29/-3.68, pt -3.15/-3.52, nl -3.24/-3.60, it -3.01/-3.33, fr -3.11/-3.38
+- start of best reading (en): `|auat|tuossarosmtuhowhomusafromouofut|bousromathutsteihipmehasteesadeutrduoutlucuttahowosetrimyturundfetheoisherhene|tor`
+- run time 100 min
+

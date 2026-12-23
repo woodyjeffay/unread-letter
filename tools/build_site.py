@@ -8,10 +8,11 @@ import argparse, csv, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 from solver import analyze, lm as L
-from solver.anneal import trace_run, solve
+from solver.anneal import trace_run
 
 LANG_NAME = {'it': 'Italian', 'fr': 'French', 'es': 'Spanish', 'la': 'Latin', 'de': 'German', 'en': 'English',
              'nl': 'Dutch', 'pt': 'Portuguese', 'ca': 'Catalan', 'nds': 'Low German'}
+FROZEN = '7ac0122'
 SHOW = 260          # cipher signs shown on the worksheet
 
 
@@ -44,7 +45,7 @@ def display_label(t):
     return str(int(t[1:])) if len(t) > 1 and t[0] == 's' and t[1:].isdigit() else t
 
 
-def replay_test(case, scores):
+def replay_test(case, scores, letters):
     run = j(f'runs/bench/{case}.json')
     meta = j(f'bench/cases/{case}/meta.json')
     toks = analyze.read_ct(os.path.join(ROOT, 'bench', 'cases', case, 'ct.txt'))
@@ -75,7 +76,7 @@ def replay_test(case, scores):
     return {
         'title': f"{meta['title']}, {meta['date']}",
         'subtitle': f"{sc['tokens']} cipher signs, {sc['symbols']} different ones. The first {SHOW} are shown. "
-                    f"Answer: {meta.get('provenance', '')}",
+                    + letters.get('_test_answer', {}).get(case, ''),
         'tokens': [display_label(t) if t != '|' else '|' for t in shown],
         'index': [sidx.get(t, 0) if t != '|' else -1 for t in shown],
         'frames': tr['frames'], 'scores': frame_scores(toks, syms, tr['frames'], lang),
@@ -130,6 +131,11 @@ def main():
     summary = (f"{len(accs)} letters. Median accuracy {100 * sorted(accs)[len(accs) // 2]:.1f}%, "
                f"mean {100 * sum(accs) / len(accs):.1f}%. {good} of {len(accs)} were read at 90% or better; "
                f"failures are marked with a red rule.")
+    allc = j('bench/cases/INDEX.json')['cases']
+    pending = [c for c in allc if c not in {s['case'] for s in scores}]
+    if pending:
+        summary = (f"{len(accs)} of {len(allc)} letters scored so far; {', '.join(pending)} still running with the same "
+                   f"frozen solver. ") + summary
     unsolved = []
     for cid in letters['_order']:
         u = letters[cid]
@@ -143,12 +149,14 @@ def main():
                          'verdict': r['verdict'][0].upper() + r['verdict'][1:], 'lines': r['verdict_lines'],
                          'head': r['final']['plain'][:90]})
         atts += u.get('extra_attempts', [])
-        unsolved.append({'title': u['title'], 'meta': u['meta'], 'summary': u['summary'], 'prior': u['prior'], 'attempts': atts})
+        unsolved.append({'title': u['title'], 'meta': u['meta'], 'summary': u['summary'], 'prior': u['prior'],
+                         'attempts': atts, 'image': u.get('image')})
     sha = subprocess.check_output(['git', '-C', ROOT, 'rev-parse', '--short', 'HEAD'], text=True).strip()
     data = {
-        'replays': {'test': replay_test(a.test, scores), 'unsolved': replay_unsolved(*a.unsolved.split('__'), letters)},
+        'replays': {'test': replay_test(a.test, scores, letters), 'unsolved': replay_unsolved(*a.unsolved.split('__'), letters)},
         'tests': tests, 'tests_summary': summary, 'unsolved': unsolved,
-        'footer': f"Results from solver commit {scores[0]['solver_commit'][:7]}; page data built at commit {sha}.",
+        'footer': (f"The solver was frozen at commit {FROZEN} before any test answer was opened, and its code has not "
+                   f"changed since. Page data built at commit {sha}."),
         'image_credits': letters.get('_image_credits', ''),
     }
     for k in ('test', 'unsolved'):

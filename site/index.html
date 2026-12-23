@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>unread-letter</title>
+<meta name="description" content="A codebreaker for historical cipher letters, tested on letters whose answers are known and then aimed at letters nobody has read.">
+<link rel="preload" href="fonts/Alegreya-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/AlegreyaSans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{
+  --paper:#F2F2EE; --ink:#1F1A17; --solver:#3346A8; --wrong:#A13D2D; --muted:#6B6760; --rule:#CFCBC2; --wash:#E6E6E0;
+  --serif:'Alegreya', Georgia, serif; --sans:'Alegreya Sans', 'Gill Sans', sans-serif;
+  --measure:68ch;
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.125rem/1.6 var(--serif);font-feature-settings:'kern','liga','onum'}
+main{max-width:62rem;margin:0 auto;padding:3.5rem 1.25rem 5rem}
+.prose{max-width:var(--measure)}
+h1{font:500 2.6rem/1.1 var(--serif);letter-spacing:-.01em;margin:0 0 .6rem}
+h2{font:500 1.6rem/1.25 var(--serif);margin:4.5rem 0 .8rem}
+h3{font:500 1.2rem/1.3 var(--serif);margin:0}
+p{margin:0 0 1rem}
+a{color:var(--solver);text-decoration-thickness:1px;text-underline-offset:.15em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--solver);outline-offset:3px;border-radius:2px}
+.lede{font-size:1.3rem;line-height:1.5;color:var(--ink);max-width:56ch}
+.muted{color:var(--muted)}
+small,.small{font-size:.9rem}
+.sans{font-family:var(--sans);font-feature-settings:'tnum','lnum'}
+
+/* worksheet */
+.switch{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:2.5rem 0 1rem;font-family:var(--sans);font-size:1rem}
+.switch button{font:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:.2rem 0;color:var(--muted);cursor:pointer}
+.switch button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.sheet-head{max-width:var(--measure);margin-bottom:1.2rem}
+.sheet-head h3{font-size:1.35rem}
+.sheet-head p{margin:.25rem 0 0;color:var(--muted);font-size:1rem}
+.sheet{position:relative;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1.4rem 0 1.2rem;
+  display:flex;flex-wrap:wrap;row-gap:.9rem;column-gap:0}
+.c{display:inline-flex;flex-direction:column;align-items:center;min-width:1.55em;padding:0 .08em}
+.c .g{font:italic 500 1.25rem/1.1 var(--serif);color:var(--solver);height:1.35rem;transition:color .5s}
+.c .t{font:400 .82rem/1.1 var(--sans);font-feature-settings:'tnum','lnum';color:var(--ink);border-top:1px solid var(--rule);padding-top:.2rem;min-width:100%;text-align:center}
+.c.fresh .g{color:var(--ink)}
+.c.bad .g{color:var(--wrong);text-decoration:line-through;text-decoration-thickness:1px}
+.c.null .g{color:var(--muted)}
+.brk{width:1.6em;align-self:stretch;display:inline-flex;align-items:flex-end;justify-content:center;color:var(--muted);font:400 .8rem/1 var(--sans)}
+.brk::before{content:'';display:block;width:1px;height:70%;background:var(--rule)}
+.sheet.done .c .g{transition:none}
+
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem;margin:0;font-family:var(--sans);font-size:1rem}
+.controls button{font:500 1rem var(--sans);color:var(--paper);background:var(--ink);border:0;border-radius:3px;padding:.45rem .95rem;cursor:pointer;min-width:5.5rem}
+.controls button.quiet{background:none;color:var(--ink);border:1px solid var(--rule)}
+.controls input[type=range]{flex:1 1 14rem;accent-color:var(--solver);min-width:10rem}
+.controls .step{color:var(--muted);font-feature-settings:'tnum';min-width:9ch}
+
+.gauge{margin:.6rem 0 1.4rem;max-width:40rem;font-family:var(--sans);font-size:.95rem}
+.gauge .bar{position:relative;height:2.6rem;margin:.3rem 0 0}
+.gauge .line{position:absolute;left:0;right:0;top:1.3rem;height:1px;background:var(--rule)}
+.gauge .mark{position:absolute;top:.85rem;width:1px;height:1rem;background:var(--muted)}
+.gauge .mark span{position:absolute;top:1.15rem;transform:translateX(-50%);white-space:nowrap;color:var(--muted);font-size:.85rem}
+.gauge .mark.r span{transform:translateX(-100%)}
+.gauge .mark.l span{transform:none}
+.gauge .dot{position:absolute;top:.95rem;width:.75rem;height:.75rem;margin-left:-.375rem;border-radius:50%;background:var(--solver);transition:left .25s}
+.gauge p{margin:1.4rem 0 0;font-size:.92rem;color:var(--muted);max-width:var(--measure)}
+.result{margin:1.2rem 0 0;max-width:var(--measure);font-size:1.05rem}
+.result strong{font-weight:500}
+figure{margin:2rem 0 0;max-width:40rem}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:.4rem}
+
+/* tables */
+.tablewrap{overflow-x:auto;margin:1.2rem 0 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;font-family:var(--sans);font-size:.98rem;font-feature-settings:'tnum','lnum';min-width:44rem}
+th,td{text-align:left;padding:.5rem .9rem .5rem 0;border-bottom:1px solid var(--rule);vertical-align:baseline}
+th{font-weight:500;color:var(--muted);border-bottom-color:var(--ink)}
+td.n,th.n{text-align:right}
+td:nth-child(5){white-space:nowrap}
+td .sub{display:block;color:var(--muted);font-size:.88rem}
+.acc{display:inline-block;width:4.2rem;height:.45rem;background:var(--wash);vertical-align:middle;margin-left:.5rem;position:relative}
+.acc i{position:absolute;left:0;top:0;bottom:0;background:var(--solver)}
+.acc.low i{background:var(--wrong)}
+td:first-child,th:first-child{padding-left:.7rem}
+tr.fail td:first-child{box-shadow:inset 3px 0 0 var(--wrong)}
+
+/* unsolved */
+.letter{border-top:1px solid var(--rule);padding:1.4rem 0;max-width:var(--measure)}
+.letter:last-of-type{border-bottom:1px solid var(--rule)}
+.letter .meta{color:var(--muted);font-size:1rem;margin:.2rem 0 .7rem}
+.letter .verdict{font-size:1.02rem}
+details{margin:.6rem 0 0}
+summary{cursor:pointer;font-family:var(--sans);font-size:1rem;color:var(--solver)}
+details ol{padding-left:1.2rem;margin:.8rem 0 0;font-size:1rem}
+details li{margin:0 0 1rem}
+details li .v{font-family:var(--sans);font-weight:500}
+code,.mono{font-family:var(--sans);font-feature-settings:'tnum';background:var(--wash);padding:0 .25em;border-radius:2px;font-size:.92em;word-break:break-all}
+footer{margin-top:5rem;padding-top:1.2rem;border-top:1px solid var(--rule);font-size:.95rem;color:var(--muted)}
+footer p{max-width:var(--measure)}
+.noscript{border:1px solid var(--rule);padding:1rem}
+
+@media (max-width:40rem){
+  main{padding-top:2.2rem}
+  h1{font-size:2.1rem}
+  .lede{font-size:1.15rem}
+  .c{min-width:1.35em}
+  .c .g{font-size:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .c .g,.gauge .dot{transition:none}
+}
+</style>
+</head>
+<body>
+<main>
+<header class="prose">
+  <h1>unread-letter</h1>
+  <p class="lede">A codebreaker for historical cipher letters. It was tested on letters whose answers are known, then aimed at five that nobody has read.</p>
+  <p class="muted">Each cipher sign is written below the line. Above it is the letter the solver currently thinks the sign stands for. Press play to watch one search, from a random guess to its final key.</p>
+</header>
+
+<section aria-labelledby="sheet-title">
+  <div class="switch" role="group" aria-label="Choose a letter">
+    <button type="button" data-replay="test" aria-pressed="true">A letter with a known answer</button>
+    <button type="button" data-replay="unsolved" aria-pressed="false">An unread letter</button>
+  </div>
+  <div class="sheet-head">
+    <h3 id="sheet-title">Loading the worksheet</h3>
+    <p id="sheet-sub"></p>
+  </div>
+  <div class="controls">
+    <button type="button" id="play">Play</button>
+    <input type="range" id="scrub" min="0" max="0" value="0" aria-label="Step of the search">
+    <span class="step" id="step"></span>
+    <button type="button" id="check" class="quiet" hidden>Mark errors</button>
+  </div>
+  <div class="gauge" id="gauge" aria-hidden="true">
+    <div class="bar"><div class="line"></div><div class="mark l" id="m-shuf"><span>shuffled signs</span></div><div class="mark r" id="m-real"><span>real text</span></div><div class="dot" id="dot"></div></div>
+    <p id="gauge-text"></p>
+  </div>
+  <div id="sheet" class="sheet" aria-live="off"><noscript><p class="noscript">The worksheet needs JavaScript. The results below are in <a href="data.json">data.json</a>.</p></noscript></div>
+  <p class="result" id="result"></p>
+  <figure id="figure" hidden><img id="fig-img" alt="" loading="lazy"><figcaption id="fig-cap"></figcaption></figure>
+</section>
+
+<section aria-labelledby="tests">
+  <h2 id="tests">Tested on solved letters</h2>
+  <div class="prose">
+    <p>Each letter's answer was kept in a separate file, which the solver never reads. The solver got only the cipher signs, guessed the language itself, and was frozen before any answer was opened. Accuracy is the share of cipher signs given the right letter, counting only signs that the known solution reads as a single letter.</p>
+    <p id="tests-summary" class="muted"></p>
+  </div>
+  <div class="tablewrap"><table id="tests-table"><thead><tr><th>Letter</th><th>Language</th><th class="n">Signs</th><th class="n">Distinct</th><th>Accuracy</th><th>What went wrong</th></tr></thead><tbody></tbody></table></div>
+</section>
+
+<section aria-labelledby="unread">
+  <h2 id="unread">Five unread letters</h2>
+  <div class="prose">
+    <p>These were picked from 30 candidates by a fixed formula that rewards many repeats of each sign, a known language and a checked transcription. Every attempt is listed, including those that found nothing. A solver always produces something that looks a little like words, so each reading is compared with the same search run on shuffled signs and on a held-back part of the letter.</p>
+  </div>
+  <div id="letters"></div>
+</section>
+
+<section aria-labelledby="method" class="prose">
+  <h2 id="method">How the checks work</h2>
+  <p><strong>Search.</strong> Simulated annealing over keys, many restarts in parallel, scored by a five-letter language model trained on printed letters and chronicles of the period.</p>
+  <p><strong>Shuffled signs.</strong> The same search on the same signs in random order. Real language should score clearly better than this.</p>
+  <p><strong>Held-back section.</strong> The key is learned from three quarters of a letter and then applied, unchanged, to the last quarter. A real key reads both; a key that was forced to fit does not.</p>
+  <p><strong>Wrong languages.</strong> The search runs in nine languages. A genuine reading should stand out in one of them.</p>
+  <p>Passing these checks makes a reading worth showing to a historian. It does not make it solved.</p>
+</section>
+
+<footer>
+  <p id="foot-commit"></p>
+  <p>Transcriptions and keys of the test letters and most candidates come from the open <a href="https://github.com/dbourdeau/cyphersolver">cyphersolver</a> ledger (MIT licence) and from Satoshi Tomokiyo's <a href="https://cryptiana.web.fc2.com/code/unsolved.htm">Cryptiana</a>. Language models are built from Project Gutenberg, the Internet Archive and The Latin Library. Methods follow George Lasry's and Nils Kopal's published work on homophonic ciphers.</p>
+  <p id="foot-images"></p>
+  <p>Code: <a href="https://github.com/woodyjeffay/unread-letter">github.com/woodyjeffay/unread-letter</a>. Fonts: Alegreya and Alegreya Sans by Juan Pablo del Peral, SIL Open Font License.</p>
+</footer>
+</main>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const pct = x => x == null ? '–' : (100 * x).toFixed(1) + '%';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let data, cur, frame = 0, timer = null, cells = [], marking = false;
+
+  fetch('data.json').then(r => r.json()).then(d => { data = d; renderTests(); renderLetters(); renderFoot(); load('test'); })
+    .catch(() => { $('#sheet-title').textContent = 'The results file did not load. Reload the page to try again.'; });
+
+  document.querySelectorAll('[data-replay]').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-replay]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    load(b.dataset.replay);
+  }));
+
+  function load(which) {
+    frame = 0; cur = data.replays[which]; stop(); marking = false;
+    $('#sheet-title').textContent = cur.title;
+    $('#sheet-sub').textContent = cur.subtitle;
+    const sheet = $('#sheet'); sheet.innerHTML = ''; sheet.classList.remove('done'); cells = [];
+    cur.tokens.forEach((t, i) => {
+      if (t === '|') { const b = document.createElement('span'); b.className = 'brk'; b.title = 'clear text or gap'; sheet.appendChild(b); cells.push(null); return; }
+      const c = document.createElement('span'); c.className = 'c';
+      c.innerHTML = '<span class="g"></span><span class="t">' + esc(t) + '</span>';
+      sheet.appendChild(c); cells.push(c);
+    });
+    const s = $('#scrub'); s.max = cur.frames.length - 1; s.value = 0;
+    $('#check').hidden = !cur.gold;
+    $('#check').textContent = 'Mark errors';
+    const span = cur.real - cur.shuffle, lo = cur.shuffle - 0.35 * span, hi = cur.real + 0.25 * span;
+    cur.pos = v => Math.max(0, Math.min(100, 100 * (v - lo) / (hi - lo)));
+    $('#m-shuf').style.left = cur.pos(cur.shuffle) + '%';
+    $('#m-real').style.left = cur.pos(cur.real) + '%';
+    $('#result').innerHTML = cur.result;
+    const fig = $('#figure');
+    if (cur.image) { fig.hidden = false; $('#fig-img').src = cur.image.src; $('#fig-img').alt = cur.image.alt; $('#fig-cap').innerHTML = cur.image.caption; }
+    else fig.hidden = true;
+    show(0);
+  }
+
+  function show(f) {
+    const prev = cur.frames[frame]; frame = f; const key = cur.frames[f];
+    const sym = cur.index;
+    cells.forEach((c, i) => {
+      if (!c) return;
+      const k = sym[i], v = key[k], g = c.firstChild;
+      if (g.textContent !== v) { g.textContent = v === '-' ? '·' : v; if (!reduce && f > 0) { c.classList.add('fresh'); setTimeout(() => c.classList.remove('fresh'), 60); } }
+      c.classList.toggle('null', v === '-');
+      c.classList.toggle('bad', marking && cur.gold && cur.gold[i] && cur.gold[i] !== v);
+    });
+    $('#scrub').value = f;
+    const last = f === cur.frames.length - 1;
+    $('#step').textContent = last ? 'final key' : `step ${f + 1} of ${cur.frames.length}`;
+    $('#dot').style.left = cur.pos(cur.scores[f]) + '%';
+    $('#gauge-text').textContent = `Score per letter ${cur.scores[f].toFixed(2)}. Shuffled signs reach ${cur.shuffle.toFixed(2)}, and genuine ${cur.langName} text scores about ${cur.real.toFixed(2)}.`;
+    $('#sheet').classList.toggle('done', last);
+  }
+
+  function stop() { clearInterval(timer); timer = null; $('#play').textContent = frame >= (cur ? cur.frames.length - 1 : 0) ? 'Replay' : 'Play'; }
+  $('#play').addEventListener('click', () => {
+    if (timer) return stop();
+    if (frame >= cur.frames.length - 1) show(0);
+    $('#play').textContent = 'Pause';
+    timer = setInterval(() => { if (frame >= cur.frames.length - 1) return stop(); show(frame + 1); }, reduce ? 400 : 110);
+  });
+  $('#scrub').addEventListener('input', e => { clearInterval(timer); timer = null; show(+e.target.value); stop(); });
+  $('#check').addEventListener('click', () => {
+    marking = !marking; $('#check').textContent = marking ? 'Hide errors' : 'Mark errors'; show(frame);
+  });
+
+  function renderTests() {
+    const tb = $('#tests-table tbody'), T = data.tests;
+    T.forEach(r => {
+      const tr = document.createElement('tr'); if (r.accuracy < 0.5) tr.className = 'fail';
+      tr.innerHTML = `<td>${esc(r.title)}<span class="sub">${esc(r.date)}</span></td>
+        <td>${esc(r.language)}${r.lang_picked_name !== r.language ? `<span class="sub">solver chose ${esc(r.lang_picked_name)}</span>` : ''}</td>
+        <td class="n">${r.tokens}</td><td class="n">${r.symbols}</td>
+        <td>${pct(r.accuracy)}<span class="acc${r.accuracy < 0.5 ? ' low' : ''}"><i style="width:${(100 * (r.accuracy || 0)).toFixed(0)}%"></i></span></td>
+        <td>${esc(r.note)}</td>`;
+      tb.appendChild(tr);
+    });
+    $('#tests-summary').textContent = data.tests_summary;
+  }
+
+  function renderLetters() {
+    const box = $('#letters');
+    data.unsolved.forEach(u => {
+      const a = document.createElement('article'); a.className = 'letter';
+      a.innerHTML = `<h3>${esc(u.title)}</h3>
+        <p class="meta">${esc(u.meta)}</p>
+        <p class="verdict">${esc(u.summary)}</p>
+        ${u.image ? `<figure><img src="${esc(u.image.src)}" alt="${esc(u.image.alt)}" loading="lazy"><figcaption>${u.image.caption}</figcaption></figure>` : ''}
+        <details><summary>${u.attempts.length} attempt${u.attempts.length === 1 ? '' : 's'} and earlier work</summary>
+          <p class="small" style="margin-top:.8rem">${esc(u.prior)}</p>
+          <ol>${u.attempts.map(t => `<li><span class="v">${esc(t.variant)}</span>: ${esc(t.description)}<br>
+            <span class="muted">${esc(t.verdict)}.</span> ${t.lines.map(esc).join('. ')}.
+            ${t.head ? `<br>Start of the best reading: <span class="mono">${esc(t.head)}</span>` : ''}</li>`).join('')}</ol>
+        </details>`;
+      box.appendChild(a);
+    });
+  }
+
+  function renderFoot() {
+    $('#foot-commit').textContent = data.footer;
+    $('#foot-images').innerHTML = data.image_credits;
+  }
+})();
+</script>
+</body>
+</html>

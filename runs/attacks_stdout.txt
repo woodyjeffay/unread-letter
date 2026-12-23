@@ -1,0 +1,14 @@
+  scan: ca -3.83/-4.21, de -3.90/-4.26, en -4.17/-4.53, la -3.68/-3.99, es -3.80/-4.09, nl -3.73/-3.97, fr -3.40/-3.60, pt -3.64/-3.81, it -3.53/-3.61
+
+## capilupi1546_X / slash_drop  (2026-12-23 12:29, solver d934b40)
+
+1410 tokens, 27 symbols. Verdict: **no signal beyond controls**.
+
+- best language ca (margin over shuffle 0.37; next de 0.36)
+- score -3.83 vs genuine text -1.81 (gap -2.03) and best shuffled control -3.98 (gap 0.14)
+- held-out 25%: -4.18 with frozen key vs control keys -4.34 (gap 0.16), coverage 1.00
+- restart agreement 0.33
+- language scan (real / shuffled): ca -3.83/-4.21, de -3.90/-4.26, en -4.17/-4.53, la -3.68/-3.99, es -3.80/-4.09, nl -3.73/-3.97, fr -3.40/-3.60, pt -3.64/-3.81, it -3.53/-3.61
+- start of best reading (ca): `|totn|eodresetrdesenosdeusdeeoestsirdeuodsioe|seuorerdetnsoesunaasaeteastsenaaeiteelonrsrouoninottonntsdeuusuaeraerinoro`
+- run time 37 min
+

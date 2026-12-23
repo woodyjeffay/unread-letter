@@ -1,0 +1,166 @@
+{
+ "_about": "Period corpora for the language models. Public-domain texts only: Project Gutenberg, Internet Archive OCR of pre-1928 editions, The Latin Library via the CLTK GitHub mirror. Several recipes (Internet Archive ids, Gutenberg ids, Latin Library list) were taken from the corpus registry of dbourdeau/cyphersolver (lang/sources.json, MIT licence).",
+ "fr": {
+  "period": "1562-1650",
+  "ia": [
+   "recueildeslettre01henr",
+   "recueildeslettr02henr",
+   "recueildeslettre03henr",
+   "recueildeslettre04henr",
+   "recueildeslettre05henr"
+  ],
+  "gutenberg": [
+   17258,
+   15739,
+   13846
+  ]
+ },
+ "it": {
+  "period": "1490-1620",
+  "gutenberg": [
+   56498,
+   46599,
+   57780,
+   54167,
+   30839,
+   48352,
+   45334
+  ],
+  "ia": [
+   "nuntiaturberich00romgoog",
+   "nuntiaturberich03romgoog",
+   "nuntiaturberich04romgoog"
+  ],
+  "filter": "it"
+ },
+ "es": {
+  "period": "1500-1650",
+  "gutenberg": [
+   2000,
+   50526,
+   61022,
+   49298,
+   13516,
+   32315
+  ],
+  "ia": [
+   "memoriasparalah00villgoog"
+  ]
+ },
+ "la": {
+  "period": "1350-1650",
+  "url": [
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep1.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep2.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep3.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep4.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep5.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/piccolomini.ep6.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/poggio.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/petrarch.ep1.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/erasmus/ep.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam1.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam2.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam3.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam4.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam5.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam6.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam7.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam8.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam9.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam10.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam11.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam12.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam13.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam14.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam15.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/fam16.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att1.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att2.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att3.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att4.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att5.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att6.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att7.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att8.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att9.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att10.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att11.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att12.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att13.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att14.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att15.txt",
+   "https://raw.githubusercontent.com/cltk/lat_text_latin_library/master/cicero/att16.txt"
+  ],
+  "gutenberg": [
+   17859,
+   23306,
+   58528,
+   60772,
+   16561
+  ]
+ },
+ "en": {
+  "period": "1590-1700",
+  "gutenberg": [
+   575,
+   608,
+   683,
+   131,
+   586,
+   100,
+   654
+  ],
+  "ia": [
+   "narrativeofattem00hilluoft"
+  ]
+ },
+ "de": {
+  "period": "1450-1700",
+  "gutenberg": [
+   22355,
+   53054,
+   34806,
+   48689,
+   47861,
+   47465
+  ]
+ },
+ "nl": {
+  "period": "1580-1700",
+  "gutenberg": [
+   53857,
+   29967,
+   69645,
+   10975,
+   11467,
+   42746,
+   26696,
+   17076
+  ]
+ },
+ "pt": {
+  "period": "1450-1660",
+  "gutenberg": [
+   15674,
+   16571,
+   18167,
+   21911,
+   24508,
+   25987,
+   69459
+  ]
+ },
+ "ca": {
+  "period": "1490-1920",
+  "gutenberg": [
+   17219,
+   19664,
+   26502,
+   27142,
+   29944,
+   30890,
+   35817
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+# private notes for the owner, never published
+BLOCKERS.md
+PRIVATE_EVIDENCE.md
+private/
+# large or regenerable data
+corpora/raw/
+corpora/*.bin
+corpora/cache/
+runs/raw/
+images/raw/
+__pycache__/
+*.pyc
+.venv/
+.vercel
+.DS_Store
+solver/*.so

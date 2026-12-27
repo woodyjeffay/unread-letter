@@ -174,6 +174,36 @@
   "title": "A letter and a note in Johan van Ewsum's register (truce of the Sticht cities; payment of soldiers)"
  },
  {
+  "case": "haga1623_1628",
+  "language": "nl",
+  "lang_picked": "nl",
+  "tokens": 7025,
+  "symbols": 45,
+  "letter_tokens_sure": 6946,
+  "accuracy": 0.9997120644975526,
+  "accuracy_all_letters": 0.9997123543794045,
+  "non_letter_share": 0.010249110320284749,
+  "kinds": {
+   "letter": 6953,
+   "word": 53,
+   "unknown": 19
+  },
+  "top_errors": [
+   [
+    "z->i",
+    2
+   ]
+  ],
+  "per_char": -1.944909116931341,
+  "shuffle_best": -4.087867621907536,
+  "heldout": -1.9401586055755615,
+  "heldout_control": -3.906515598297119,
+  "solver_commit": "e8be08d44874c1053d14822d1c5a80ac73c42c3f",
+  "system": "homophonic+nomenclator",
+  "date": "19 Aug 1623 - 22 Jul 1628",
+  "title": "Cornelis Haga (Constantinople) to the States General, four cipher dispatches"
+ },
+ {
   "case": "haga1632_it",
   "language": "it",
   "lang_picked": "it",
@@ -392,6 +422,40 @@
   "system": "homophonic+nomenclator",
   "date": "31 July 1485",
   "title": "Luigi di Andrea Lotti ('Loisius'), Rome, to Lorenzo de' Medici, letter and enclosed slip"
+ },
+ {
+  "case": "nassau1525",
+  "language": "de",
+  "lang_picked": "de",
+  "tokens": 4189,
+  "symbols": 33,
+  "letter_tokens_sure": 3881,
+  "accuracy": 0.9994846688997681,
+  "accuracy_all_letters": 0.9992376111817026,
+  "non_letter_share": 0.06063499641919312,
+  "kinds": {
+   "letter": 4122,
+   "null": 59,
+   "unknown": 8
+  },
+  "top_errors": [
+   [
+    "k->p",
+    1
+   ],
+   [
+    "g->t",
+    1
+   ]
+  ],
+  "per_char": -2.2936818474716754,
+  "shuffle_best": -4.271301420108106,
+  "heldout": -2.3346734046936035,
+  "heldout_control": -4.357935428619385,
+  "solver_commit": "e8be08d44874c1053d14822d1c5a80ac73c42c3f",
+  "system": "simple",
+  "date": "20 Mar 1523 (Valladolid) and 28 Oct 1525 (Toledo)",
+  "title": "Heinrich III of Nassau-Breda to his brother Wilhelm of Nassau-Dillenburg, two letters in one key"
  },
  {
   "case": "nassau1574",

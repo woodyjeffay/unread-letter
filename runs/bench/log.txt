@@ -10,3 +10,5 @@ prague1611: lang=de pc=-2.42 shuffle=-4.03 heldout=-2.64/-4.27 6544s
 nassau1574: lang=fr pc=-1.95 shuffle=-3.17 heldout=-2.05/-4.08 2468s
 dumas1777: lang=en pc=-2.55 shuffle=-2.66 heldout=-5.29/-5.48 1285s
 hesse1634: lang=de pc=-2.16 shuffle=-3.96 heldout=-2.03/-4.44 1966s
+nassau1525: lang=de pc=-2.29 shuffle=-4.27 heldout=-2.33/-4.36 5542s
+haga1623_1628: lang=nl pc=-1.94 shuffle=-4.09 heldout=-1.94/-3.91 283605s

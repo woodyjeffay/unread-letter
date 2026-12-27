@@ -122,7 +122,9 @@
   "ewsum1535": "Written in Low German, which has no model here; standard German was close enough. o and e confused.",
   "alessandrosforza1452": "Chose Spanish for an Italian letter and still read 91%; 45 code words and 36 syllable signs not scored.",
   "lotti1485": "Failure. Chose English, and vowels came out wrong (e as a, i as e). The cipher has 41 signs for only 582 letters.",
-  "dumas1777": "Failure. 676 different signs for 3,164 letters: too few repeats per sign for this method."
+  "dumas1777": "Failure. 676 different signs for 3,164 letters: too few repeats per sign for this method.",
+  "haga1623_1628": "Two errors in about 7,000 letters: a rare sign for z read as i.",
+  "nassau1525": "Two single-sign errors (k as p, g as t)."
  },
  "_images": {
   "test": {
